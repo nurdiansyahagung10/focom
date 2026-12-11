@@ -1,0 +1,67 @@
+<?php
+
+namespace App\Http\Controllers\Store;
+
+use App\Http\Controllers\Controller;
+use App\Http\Requests\Store\StoreReviewRequest;
+use App\Http\Requests\Store\UpdateReviewRequest;
+use App\Models\Order;
+use App\Models\Product;
+use App\Models\Review;
+use App\Services\ReviewService;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Gate;
+use Illuminate\View\View;
+
+class ReviewController extends Controller
+{
+    public function __construct(
+        private readonly ReviewService $reviewService,
+    ) {}
+
+    public function index(Request $request): View
+    {
+        $user = $request->user();
+
+        $reviews = $user->reviews()
+            ->with(['product.images', 'order'])
+            ->latest('created_at')
+            ->paginate(10);
+
+        $pendingItems = $this->reviewService->pendingReviewItems($user);
+
+        return view('store.reviews.index', [
+            'reviews' => $reviews,
+            'pendingItems' => $pendingItems,
+        ]);
+    }
+
+    public function store(StoreReviewRequest $request, Product $product): RedirectResponse
+    {
+        $order = Order::query()->findOrFail($request->integer('order_id'));
+
+        $this->reviewService->submit(
+            user: $request->user(),
+            order: $order,
+            product: $product,
+            rating: $request->integer('rating'),
+            reviewText: $request->string('review_text')->toString(),
+        );
+
+        return back()->with('success', 'Thank you! Your verified review has been published.');
+    }
+
+    public function update(UpdateReviewRequest $request, Review $review): RedirectResponse
+    {
+        Gate::authorize('update', $review);
+
+        $this->reviewService->update(
+            review: $review,
+            rating: $request->integer('rating'),
+            reviewText: $request->string('review_text')->toString(),
+        );
+
+        return back()->with('success', 'Your review has been updated.');
+    }
+}

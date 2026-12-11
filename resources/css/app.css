@@ -1,0 +1,82 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+@source '../js/**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display: 'Playfair Display', Georgia, Cambria, 'Times New Roman', Times, serif;
+
+    /* FreshMart Brand Palette */
+    --color-brand-50: #F2F7F4;
+    --color-brand-100: #DFECE4;
+    --color-brand-200: #C0DACB;
+    --color-brand-500: #2E8055;
+    --color-brand-600: #246B45;
+    --color-brand-700: #1D5838;
+    --color-brand-800: #174B32;
+    --color-brand-900: #113825;
+
+    --color-lime-fresh: #B8D986;
+    --color-lime-soft: #EBF4DC;
+
+    /* Minimalist + Modern Bento Surfaces */
+    --color-canvas: #F5F7F3;
+    --color-canvas-subtle: #EAEFE7;
+    --color-surface: #FFFFFF;
+    --color-promo: #181D1A;
+    --color-obsidian: #1B1F1C;
+
+    --color-ink: #1F2937;
+    --color-ink-muted: #6B7280;
+    --color-line: #E4E8E1;
+
+    --color-danger: #DC2626;
+    --color-success: #16A34A;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-canvas);
+        color: var(--color-ink);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+@layer utilities {
+    .glass-panel {
+        background: rgba(255, 255, 255, 0.84);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+    }
+
+    .glass-dark {
+        background: rgba(24, 29, 26, 0.72);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+    }
+
+    .bento-shadow {
+        box-shadow: 0 12px 32px -12px rgba(23, 75, 50, 0.08), 0 2px 6px -1px rgba(17, 24, 39, 0.04);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
