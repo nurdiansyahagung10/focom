@@ -53,6 +53,32 @@ class ReviewController extends Controller
         return back()->with('success', 'Thank you! Your verified review has been published.');
     }
 
+    public function storeIndex(Request $request): View
+    {
+        $rating = $request->integer('rating');
+        $sort = $request->string('sort', 'newest')->toString();
+
+        $query = Review::query()
+            ->visible()
+            ->with(['user', 'sentiments' => fn ($q) => $q->latest('id')])
+            ->when($rating >= 1 && $rating <= 5, fn ($q) => $q->where('rating', $rating));
+
+        match ($sort) {
+            'highest' => $query->orderByDesc('rating')->latest('created_at'),
+            'lowest' => $query->orderBy('rating')->latest('created_at'),
+            default => $query->latest('created_at'),
+        };
+
+        return view('store.reviews.store', [
+            'reviews' => $query->paginate(10)->withQueryString(),
+            'analytics' => $this->reviewService->storeAnalytics(),
+            'filters' => [
+                'rating' => $rating >= 1 && $rating <= 5 ? $rating : null,
+                'sort' => $sort,
+            ],
+        ]);
+    }
+
     public function storeShopReview(StoreShopReviewRequest $request): RedirectResponse
     {
         $this->reviewService->submitStoreReview(
@@ -61,9 +87,7 @@ class ReviewController extends Controller
             reviewText: $request->string('review_text')->toString(),
         );
 
-        return redirect()
-            ->to(route('home').'#store-reviews')
-            ->with('success', 'Thank you! Your store review has been published.');
+        return back()->with('success', 'Terima kasih! Ulasan toko Anda berhasil diterbitkan.');
     }
 
     public function update(UpdateReviewRequest $request, Review $review): RedirectResponse

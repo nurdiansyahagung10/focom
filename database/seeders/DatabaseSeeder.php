@@ -21,11 +21,6 @@ class DatabaseSeeder extends Seeder
                 'email' => 'admin@freshmart.test',
                 'phone' => '081200000001',
             ],
-            [
-                'name' => 'Raka Pratama (Seller)',
-                'email' => 'seller@freshmart.test',
-                'phone' => '081200000002',
-            ],
         ];
 
         foreach ($admins as $adminData) {

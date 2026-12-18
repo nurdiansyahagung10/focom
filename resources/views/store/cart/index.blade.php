@@ -1,20 +1,20 @@
-<x-layouts.store title="Shopping Cart — FreshMart">
+<x-layouts.store title="Keranjang Belanja — FreshMart">
     <section class="mx-auto max-w-7xl px-4 py-8 sm:py-12 sm:px-6 lg:px-8 space-y-8">
         {{-- Editorial Header --}}
         <div class="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-6">
             <div class="space-y-1.5">
                 <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">
-                    Your Basket
+                    Keranjang Anda
                 </p>
                 <h1 class="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-                    Shopping Cart
+                    Keranjang Belanja
                     @if ($items->isNotEmpty())
                         <span class="ml-1.5 text-lg font-medium text-ink-muted tabular-nums">({{ $items->sum('quantity') }})</span>
                     @endif
                 </h1>
             </div>
             <a href="{{ route('shop.index') }}" class="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2 text-xs font-semibold text-ink transition hover:border-obsidian hover:bg-obsidian hover:text-[#F5EFE5]">
-                &larr; Continue Shopping
+                &larr; Lanjut Belanja
             </a>
         </div>
 
@@ -24,18 +24,18 @@
 
         @if ($items->isEmpty())
             <x-empty-state
-                title="Your fruit basket is empty"
-                description="Explore our freshly harvested mangoes, crisp apples, citrus, and highland berries."
+                title="Keranjang buah Anda masih kosong"
+                description="Jelajahi mangga manis, apel renyah, jeruk segar, dan beri dataran tinggi hari ini."
             >
-                <x-button :href="route('shop.index')" variant="dark" size="lg">Browse Fresh Fruits</x-button>
+                <x-button :href="route('shop.index')" variant="dark" size="lg">Belanja Buah Segar</x-button>
             </x-empty-state>
         @else
             <div class="grid gap-8 lg:grid-cols-12 lg:items-start">
                 {{-- Unified Clean Cart Sheet --}}
                 <div class="lg:col-span-8 overflow-hidden rounded-3xl border border-line bg-surface">
                     <div class="hidden sm:grid sm:grid-cols-12 gap-4 border-b border-line bg-canvas-subtle/45 px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.14em] text-ink-muted">
-                        <div class="col-span-6">Product</div>
-                        <div class="col-span-3 text-center">Quantity</div>
+                        <div class="col-span-6">Produk</div>
+                        <div class="col-span-3 text-center">Jumlah</div>
                         <div class="col-span-3 text-right">Subtotal</div>
                     </div>
 
@@ -120,21 +120,21 @@
                 <div class="lg:col-span-4">
                     <div class="sticky top-24 rounded-3xl bg-obsidian p-6 sm:p-7 text-[#F5EFE5] border border-obsidian-line space-y-6">
                         <div class="space-y-1">
-                            <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-lime-fresh">Summary</p>
-                            <h2 class="font-display text-2xl font-semibold tracking-tight">Order Summary</h2>
+                            <p class="text-[11px] font-semibold uppercase tracking-[0.16em] text-lime-fresh">Ringkasan</p>
+                            <h2 class="font-display text-2xl font-semibold tracking-tight">Ringkasan Pesanan</h2>
                         </div>
 
                         <dl class="space-y-3.5 text-sm">
                             <div class="flex items-center justify-between">
-                                <dt class="text-[#EAE0D0]/70">Subtotal ({{ $items->sum('quantity') }} items)</dt>
+                                <dt class="text-[#EAE0D0]/70">Subtotal ({{ $items->sum('quantity') }} item)</dt>
                                 <dd class="font-semibold text-[#F5EFE5] tabular-nums">{{ \App\Support\Currency::formatIdr($subtotal) }}</dd>
                             </div>
                             <div class="flex items-center justify-between">
-                                <dt class="text-[#EAE0D0]/70">Estimated Shipping</dt>
+                                <dt class="text-[#EAE0D0]/70">Estimasi Ongkir</dt>
                                 <dd class="font-semibold text-[#F5EFE5] tabular-nums">{{ \App\Support\Currency::formatIdr($estimatedShipping) }}</dd>
                             </div>
                             <div class="flex items-center justify-between border-t border-obsidian-line pt-4">
-                                <dt class="text-sm font-medium text-[#EAE0D0]/85">Estimated Total</dt>
+                                <dt class="text-sm font-medium text-[#EAE0D0]/85">Estimasi Total</dt>
                                 <dd class="font-display text-2xl font-semibold tracking-tight text-[#F5EFE5] tabular-nums">{{ \App\Support\Currency::formatIdr($grandTotal) }}</dd>
                             </div>
                         </dl>
@@ -145,7 +145,7 @@
                                     href="{{ route('checkout.create') }}"
                                     class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#F5EFE5] px-6 py-3.5 text-sm font-semibold text-obsidian transition hover:bg-white"
                                 >
-                                    <span>Proceed to Checkout</span>
+                                    <span>Lanjut ke Checkout</span>
                                     <span>&rarr;</span>
                                 </a>
                             @else
@@ -153,11 +153,11 @@
                                     href="{{ route('login') }}"
                                     class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#F5EFE5] px-6 py-3.5 text-sm font-semibold text-obsidian transition hover:bg-white"
                                 >
-                                    <span>Sign In to Checkout</span>
+                                    <span>Masuk untuk Checkout</span>
                                     <span>&rarr;</span>
                                 </a>
                                 <p class="text-center text-xs text-[#EAE0D0]/60">
-                                    Your cart items will be saved automatically after signing in.
+                                    Isi keranjang Anda tersimpan otomatis setelah masuk.
                                 </p>
                             @endauth
                         </div>
@@ -165,11 +165,11 @@
                         <div class="border-t border-obsidian-line pt-4 space-y-2 text-[11px] text-[#EAE0D0]/65">
                             <p class="flex items-center gap-2">
                                 <svg class="h-3.5 w-3.5 shrink-0 text-lime-fresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
-                                Packed chilled in eco-conscious breathable boxes
+                                Dikemas dingin dalam boks ramah lingkungan
                             </p>
                             <p class="flex items-center gap-2">
                                 <svg class="h-3.5 w-3.5 shrink-0 text-lime-fresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
-                                24-hour freshness replacement guarantee
+                                Garansi ganti buah segar dalam 24 jam
                             </p>
                         </div>
                     </div>

@@ -81,9 +81,6 @@
 
                     <p class="text-xs text-ink-muted">
                         <span class="font-mono">{{ $product->sku }}</span> &middot; {{ $product->sold_count }} sold
-                        @if ($product->seller)
-                            &middot; Sold by <span class="font-semibold text-ink">{{ $product->seller->name }}</span>
-                        @endif
                     </p>
                 </div>
 
@@ -172,22 +169,27 @@
             </div>
         </div>
 
-        {{-- Store Reviews Callout (Reviews are centralized as Store Reviews on Home) --}}
+        {{-- Store Reviews Callout --}}
         <section id="write-review" class="border-t border-line pt-12">
             <div class="flex flex-col gap-6 rounded-3xl border border-line bg-surface p-6 sm:p-8 sm:flex-row sm:items-center sm:justify-between">
                 <div class="max-w-xl space-y-2">
-                    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Store Reviews</p>
+                    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Ulasan Toko</p>
                     <h2 class="font-display text-2xl font-semibold tracking-tight text-ink">
-                        Enjoyed shopping at FreshMart?
+                        Puas berbelanja di FreshMart?
                     </h2>
                     <p class="text-sm leading-relaxed text-ink-muted">
-                        Read honest customer stories or share your own experience with our fruit freshness, packaging, and delivery on the home page.
+                        Baca cerita jujur pelanggan lain atau bagikan pengalaman Anda tentang kesegaran buah, kemasan, dan pengiriman kami.
                     </p>
                 </div>
 
-                <x-button :href="route('home').'#store-reviews'" variant="dark" size="md" class="shrink-0">
-                    Write a Store Review &rarr;
-                </x-button>
+                <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+                    <x-button :href="route('store-reviews.index')" variant="outline" size="md">
+                        Lihat Semua &amp; Analisis
+                    </x-button>
+                    <x-button :href="route('home').'#store-reviews'" variant="dark" size="md">
+                        Tulis Ulasan Toko &rarr;
+                    </x-button>
+                </div>
             </div>
         </section>
 

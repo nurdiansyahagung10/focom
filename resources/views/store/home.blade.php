@@ -1,4 +1,4 @@
-<x-layouts.store title="FreshMart — Fresh Fruits, Delivered to Your Door">
+<x-layouts.store title="FreshMart — Buah Segar Pilihan, Diantar ke Rumah Anda">
     @php
         $heroSlides = $bestSellers->take(3)->values();
     @endphp
@@ -9,12 +9,12 @@
         <div class="grid gap-6 lg:grid-cols-12 lg:items-end pb-8 sm:pb-10 border-b border-line/80">
             <div class="lg:col-span-8">
                 <h1 class="font-display text-3xl font-semibold tracking-tight text-ink sm:text-5xl lg:text-[52px] lg:leading-[1.08]">
-                    Fresh, Orchard-Picked, Naturally Sweet Local Fruits.
+                    Buah Segar Petikan Kebun, Manis Alami Setiap Hari.
                 </h1>
             </div>
             <div class="lg:col-span-4 lg:text-right">
                 <p class="text-sm leading-relaxed text-ink-muted max-w-sm lg:ml-auto">
-                    Hand-selected mangoes, crisp apples, juicy citrus, and highland berries delivered straight from trusted local growers to your kitchen.
+                    Mangga pilihan, apel renyah, jeruk segar, dan beri dataran tinggi yang dipetik langsung dari kebun lokal terpercaya dan dikirim dingin ke dapur Anda.
                 </p>
             </div>
         </div>
@@ -25,10 +25,10 @@
             <div class="lg:col-span-5 flex flex-col justify-between gap-8">
                 <ul class="space-y-4">
                     @foreach ([
-                        ['title' => '100% Local Orchard Harvest', 'desc' => 'Picked at peak ripeness from verified Indonesian growers.'],
-                        ['title' => 'Same-Day Cold Delivery', 'desc' => 'Temperature-conscious couriers deliver within 2–4 hours.'],
-                        ['title' => 'Plastic-Conscious Packing', 'desc' => 'Breathable, protective packaging that keeps fruit bruise-free.'],
-                        ['title' => 'Verified Buyer Reviews', 'desc' => 'Real ratings from shoppers who completed their orders.'],
+                        ['title' => '100% Panen Kebun Lokal', 'desc' => 'Dipetik pada tingkat kematangan terbaik dari petani lokal terpercaya.'],
+                        ['title' => 'Pengiriman Dingin Hari yang Sama', 'desc' => 'Kurir khusus berpendingin mengantar pesanan dalam 2–4 jam.'],
+                        ['title' => 'Kemasan Ramah Lingkungan', 'desc' => 'Boks berventilasi dan bantalan aman agar buah sampai tanpa memar.'],
+                        ['title' => 'Ulasan Pelanggan Transparan', 'desc' => 'Penilaian jujur dari pelanggan yang telah berbelanja di FreshMart.'],
                     ] as $perk)
                         <li class="flex items-start gap-3.5">
                             <span class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-line bg-surface text-ink">
@@ -47,13 +47,13 @@
                         href="{{ route('shop.index') }}"
                         class="inline-flex items-center gap-3 rounded-full bg-obsidian pl-6 pr-2.5 py-2.5 text-sm font-semibold text-[#F5EFE5] transition hover:bg-brand-700"
                     >
-                        <span>Shop Now</span>
+                        <span>Belanja Sekarang</span>
                         <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#F5EFE5] text-obsidian text-xs">
                             &rarr;
                         </span>
                     </a>
                     <x-button :href="route('categories.index')" variant="outline" size="md">
-                        Browse Categories
+                        Lihat Kategori
                     </x-button>
                 </div>
             </div>
@@ -80,11 +80,11 @@
                                         alt="{{ $slide->name }}"
                                         class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                                     >
-                                    <span class="absolute top-3 left-3 rounded-full bg-[#F5EFE5]/95 border border-line px-3 py-1 text-[11px] font-semibold text-ink">
-                                        Today's Pick #{{ $index + 1 }}
+                                    <span class="absolute top-3 left-3 rounded-md bg-[#F5EFE5]/95 border border-line px-2.5 py-1 text-[11px] font-semibold text-ink">
+                                        Pilihan Hari Ini #{{ $index + 1 }}
                                     </span>
                                     @if (($slide->visible_reviews_count ?? 0) > 0)
-                                        <span class="absolute top-3 right-3 inline-flex items-center gap-1 rounded-full bg-white/95 border border-line/70 px-2.5 py-1 text-xs font-semibold text-ink">
+                                        <span class="absolute top-3 right-3 inline-flex items-center gap-1 rounded-md bg-white/95 border border-line/70 px-2.5 py-1 text-xs font-semibold text-ink">
                                             <span class="text-amber-500">&#9733;</span>
                                             {{ number_format((float) $slide->visible_reviews_avg_rating, 1) }}
                                         </span>
@@ -94,7 +94,7 @@
                                 <div class="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-line/80 bg-surface px-5 py-4">
                                     <div class="min-w-0">
                                         <p class="text-[10px] font-semibold uppercase tracking-[0.15em] text-ink-muted">
-                                            {{ $slide->category?->name ?? 'Fresh Harvest' }}
+                                            {{ $slide->category?->name ?? 'Panen Segar' }}
                                         </p>
                                         <a href="{{ route('products.show', $slide) }}" class="mt-0.5 block truncate text-lg font-semibold text-ink transition hover:text-brand-600">
                                             {{ $slide->name }}
@@ -107,7 +107,7 @@
 
                                     <div class="flex items-center gap-2">
                                         <a href="{{ route('products.show', $slide) }}" class="rounded-full border border-line bg-canvas px-4 py-2 text-xs font-semibold text-ink transition hover:border-obsidian">
-                                            Details
+                                            Detail
                                         </a>
                                         @if ($slide->isInStock())
                                             <form method="POST" action="{{ route('cart.store') }}" data-cart-add data-product-image="{{ $slide->primaryImageUrl() }}">
@@ -115,7 +115,7 @@
                                                 <input type="hidden" name="product_id" value="{{ $slide->id }}">
                                                 <input type="hidden" name="quantity" value="1">
                                                 <button type="submit" class="rounded-full bg-obsidian px-4 py-2 text-xs font-semibold text-[#F5EFE5] transition hover:bg-brand-700 cursor-pointer">
-                                                    + Add to Cart
+                                                    + Keranjang
                                                 </button>
                                             </form>
                                         @endif
@@ -134,7 +134,7 @@
                                             @click="active = {{ $index }}"
                                             :class="active === {{ $index }} ? 'w-6 bg-obsidian' : 'w-2 bg-ink-muted/35 hover:bg-ink-muted/65'"
                                             class="h-2 rounded-full transition-all duration-200 cursor-pointer"
-                                            aria-label="Show pick {{ $index + 1 }}"
+                                            aria-label="Tampilkan pilihan {{ $index + 1 }}"
                                         ></button>
                                     @endforeach
                                 </div>
@@ -144,7 +144,7 @@
                                         type="button"
                                         @click="active = (active - 1 + total) % total"
                                         class="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface text-ink transition hover:bg-obsidian hover:text-[#F5EFE5] hover:border-obsidian cursor-pointer"
-                                        aria-label="Previous fruit"
+                                        aria-label="Buah sebelumnya"
                                     >
                                         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m15 18-6-6 6-6"/></svg>
                                     </button>
@@ -152,7 +152,7 @@
                                         type="button"
                                         @click="active = (active + 1) % total"
                                         class="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface text-ink transition hover:bg-obsidian hover:text-[#F5EFE5] hover:border-obsidian cursor-pointer"
-                                        aria-label="Next fruit"
+                                        aria-label="Buah berikutnya"
                                     >
                                         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m9 18 6-6-6-6"/></svg>
                                     </button>
@@ -165,31 +165,31 @@
         </div>
     </section>
 
-    {{-- Matte Charcoal Showcase: Categories + How It Works (ReFiLL Dark Band) --}}
+    {{-- Matte Charcoal Showcase: Categories + How It Works --}}
     <section id="categories" class="bg-obsidian text-[#F5EFE5] py-14 sm:py-20">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14 sm:space-y-16">
             {{-- Header + Stat Callout --}}
             <div class="grid gap-6 lg:grid-cols-12 lg:items-center">
                 <div class="lg:col-span-7 space-y-3">
-                    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-lime-fresh">Browse by Aisle</p>
+                    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-lime-fresh">Jelajahi Kategori</p>
                     <h2 class="font-display text-3xl font-semibold tracking-tight text-[#F5EFE5] sm:text-4xl">
-                        Pick your favorite orchard aisles.
+                        Pilih kategori buah favorit Anda.
                     </h2>
                     <p class="max-w-xl text-sm leading-relaxed text-[#EAE0D0]/70">
-                        From fragrant tropical harvests to crisp highland berries, every category is restocked daily so nothing sits in cold storage for weeks.
+                        Dari buah tropis harum hingga beri segar dataran tinggi, setiap kategori diisi ulang setiap pagi agar kualitas rasa selalu terjaga.
                     </p>
                 </div>
 
                 <div class="lg:col-span-5 grid grid-cols-2 gap-3">
                     <div class="rounded-2xl border border-obsidian-line bg-obsidian-soft p-5 space-y-1.5">
                         <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-[#F5EFE5] tabular-nums">98%</p>
-                        <p class="text-xs font-medium text-lime-fresh">Peak Freshness Score</p>
-                        <p class="text-[11px] leading-relaxed text-[#EAE0D0]/60">Inspected by hand for firmness and aroma before dispatch.</p>
+                        <p class="text-xs font-medium text-lime-fresh">Skor Kesegaran Panen</p>
+                        <p class="text-[11px] leading-relaxed text-[#EAE0D0]/60">Disortir manual untuk tekstur, aroma, dan kemanisan terbaik.</p>
                     </div>
                     <div class="rounded-2xl border border-obsidian-line bg-obsidian-soft p-5 space-y-1.5">
-                        <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-[#F5EFE5] tabular-nums">2–4h</p>
-                        <p class="text-xs font-medium text-lime-fresh">Same-Day Cold Pack</p>
-                        <p class="text-[11px] leading-relaxed text-[#EAE0D0]/60">Delivered chilled from our sorting hub straight to your table.</p>
+                        <p class="text-2xl sm:text-3xl font-semibold tracking-tight text-[#F5EFE5] tabular-nums">2–4j</p>
+                        <p class="text-xs font-medium text-lime-fresh">Pengiriman Dingin</p>
+                        <p class="text-[11px] leading-relaxed text-[#EAE0D0]/60">Diantar dalam kondisi sejuk langsung dari hub sortir ke rumah Anda.</p>
                     </div>
                 </div>
             </div>
@@ -217,7 +217,7 @@
                                 <h3 class="truncate text-sm font-semibold text-[#F5EFE5] transition group-hover:text-lime-fresh">
                                     {{ $category->name }}
                                 </h3>
-                                <p class="text-xs text-[#EAE0D0]/55 tabular-nums">{{ $category->products_count }} items</p>
+                                <p class="text-xs text-[#EAE0D0]/55 tabular-nums">{{ $category->products_count }} produk</p>
                             </div>
                             <span class="text-xs text-[#EAE0D0]/50 transition group-hover:translate-x-0.5 group-hover:text-lime-fresh">&rarr;</span>
                         </div>
@@ -225,21 +225,21 @@
                 @endforeach
             </div>
 
-            {{-- How Does It Work? (Numbered Steps on Dark Charcoal) --}}
+            {{-- How Does It Work? --}}
             <div class="border-t border-obsidian-line pt-12 sm:pt-14">
                 <div class="text-center max-w-xl mx-auto mb-10">
-                    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-lime-fresh">Simple Process</p>
+                    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-lime-fresh">Proses Mudah</p>
                     <h2 class="mt-2 font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#F5EFE5]">
-                        How does it work?
+                        Bagaimana cara kerjanya?
                     </h2>
                 </div>
 
                 <div class="grid grid-cols-2 gap-6 lg:grid-cols-4">
                     @foreach ([
-                        ['num' => '01', 'title' => 'Choose Harvest', 'desc' => 'Browse today’s fresh stock with clear origin notes and honest verified reviews.'],
-                        ['num' => '02', 'title' => 'Hand-Selected', 'desc' => 'Our team inspects every fruit for sweetness, firmness, and natural ripeness.'],
-                        ['num' => '03', 'title' => 'Cold Packed', 'desc' => 'Cushioned in eco-conscious breathable boxes to arrive crisp and bruise-free.'],
-                        ['num' => '04', 'title' => 'Enjoy & Review', 'desc' => 'Delivered to your door in hours. Share your feedback to help other shoppers.'],
+                        ['num' => '01', 'title' => 'Pilih Buah', 'desc' => 'Jelajahi stok segar hari ini dengan informasi asal kebun dan harga transparan.'],
+                        ['num' => '02', 'title' => 'Sortir Manual', 'desc' => 'Tim kami memilih tiap buah berdasarkan tingkat kemanisan dan kematangan ideal.'],
+                        ['num' => '03', 'title' => 'Kemas Dingin', 'desc' => 'Dikemas dalam boks ramah lingkungan berpendingin agar tetap renyah dan bebas memar.'],
+                        ['num' => '04', 'title' => 'Nikmati & Ulas', 'desc' => 'Tiba di rumah dalam hitungan jam. Bagikan ulasan Anda untuk membantu pembeli lain.'],
                     ] as $step)
                         <div class="space-y-3 border-t border-obsidian-line pt-5">
                             <p class="text-sm font-semibold text-lime-fresh tabular-nums">{{ $step['num'] }}</p>
@@ -256,13 +256,13 @@
     <section id="featured-products" class="mx-auto max-w-7xl px-4 py-14 sm:py-20 sm:px-6 lg:px-8">
         <div class="flex flex-wrap items-end justify-between gap-4">
             <div>
-                <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Customer Favorites</p>
+                <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Favorit Pelanggan</p>
                 <h2 class="mt-1.5 font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-                    Best-Selling Fruits
+                    Buah Paling Laris
                 </h2>
             </div>
             <a href="{{ route('shop.index') }}" class="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-5 py-2.5 text-xs font-semibold text-ink transition hover:border-obsidian hover:bg-obsidian hover:text-[#F5EFE5]">
-                <span>Shop all fruits</span>
+                <span>Lihat semua buah</span>
                 <span>&rarr;</span>
             </a>
         </div>
@@ -272,7 +272,7 @@
                 <x-product-card :product="$product" />
             @empty
                 <div class="col-span-2 lg:col-span-4">
-                    <x-empty-state title="No products available yet" description="Fresh fruits will appear here once added to the catalog." />
+                    <x-empty-state title="Belum ada produk tersedia" description="Buah segar akan tampil di sini setelah ditambahkan ke katalog." />
                 </div>
             @endforelse
         </div>
@@ -285,30 +285,30 @@
                 {{-- Left Editorial Quote & Info --}}
                 <div class="lg:col-span-5 space-y-6">
                     <div class="space-y-3">
-                        <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Good to Know</p>
+                        <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Info Penting</p>
                         <h2 class="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink">
-                            How to shop at FreshMart
+                            Cara belanja di FreshMart
                         </h2>
                         <p class="text-sm leading-relaxed text-ink-muted">
-                            Everything you need to know about our orchard sourcing, same-day cold delivery, and freshness guarantee.
+                            Semua yang perlu Anda ketahui tentang sumber kebun kami, pengiriman dingin di hari yang sama, dan garansi kesegaran.
                         </p>
                     </div>
 
                     <div class="rounded-2xl bg-obsidian p-6 text-[#F5EFE5] space-y-3">
                         <p class="text-sm leading-relaxed text-[#EAE0D0]/90">
-                            "Great fruit shouldn't be a guessing game. We grade every batch honestly and let real customer reviews speak for every harvest."
+                            "Membeli buah segar seharusnya tidak seperti menebak. Kami menyortir tiap panen dengan jujur dan membiarkan ulasan pelanggan berbicara."
                         </p>
-                        <p class="text-xs font-semibold text-lime-fresh">FreshMart Quality Team</p>
+                        <p class="text-xs font-semibold text-lime-fresh">Tim Kualitas FreshMart</p>
                     </div>
                 </div>
 
                 {{-- Right Interactive Clean Accordion --}}
                 <div class="lg:col-span-7 divide-y divide-line border-t border-b border-line" x-data="{ openFaq: 0 }">
                     @foreach ([
-                        ['q' => 'How fresh are the fruits when they arrive?', 'a' => 'We receive fresh stock every morning directly from partner orchards. Orders are packed only after checkout and dispatched in insulated cold bags.'],
-                        ['q' => 'How fast is same-day delivery?', 'a' => 'Orders placed before 18:00 WIB are delivered within 2–4 hours across our coverage area, keeping delicate berries and mangoes chilled all the way.'],
-                        ['q' => 'Can I trust the product reviews?', 'a' => 'Yes. Only shoppers with completed orders can submit ratings and reviews, ensuring every review comes from a real tasting experience.'],
-                        ['q' => 'What if a fruit arrives bruised or unripe?', 'a' => 'Reach out to our team within 24 hours with a quick photo and we will replace or refund the affected items immediately.'],
+                        ['q' => 'Seberapa segar buah saat tiba di rumah?', 'a' => 'Kami menerima stok baru setiap pagi langsung dari kebun mitra. Pesanan baru dikemas setelah checkout dan dikirim menggunakan tas berpendingin.'],
+                        ['q' => 'Berapa lama pengiriman hari yang sama?', 'a' => 'Pesanan sebelum pukul 18:00 WIB dikirim dalam 2–4 jam di area jangkauan kami, menjaga buah tetap dingin dan segar sampai di tangan Anda.'],
+                        ['q' => 'Apakah ulasan pelanggan di sini transparan?', 'a' => 'Ya. Semua ulasan pelanggan ditampilkan secara terbuka beserta analisis sentimen keseluruhan toko agar Anda bisa berbelanja dengan tenang.'],
+                        ['q' => 'Bagaimana jika buah tiba dalam kondisi memar?', 'a' => 'Hubungi tim kami dalam 24 jam dengan foto singkat, dan kami akan segera mengganti atau mengembalikan dana untuk item tersebut.'],
                     ] as $i => $faq)
                         <div class="py-4">
                             <button
@@ -332,23 +332,29 @@
         </div>
     </section>
 
-    {{-- Store Reviews ("What do they say?" + Submit Store Review Form) --}}
+    {{-- Store Reviews ("Apa kata mereka?" + Form Ulasan Toko) --}}
     <section id="store-reviews" class="mx-auto max-w-7xl px-4 pb-8 sm:px-6 lg:px-8">
         <div class="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-6">
             <div>
-                <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Store Reviews</p>
+                <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Ulasan Toko</p>
                 <h2 class="mt-1.5 font-display text-2xl sm:text-3xl font-semibold tracking-tight text-ink">
-                    What do they say about FreshMart?
+                    Apa kata mereka tentang FreshMart?
                 </h2>
             </div>
 
-            @if (($storeRatingSummary['total'] ?? 0) > 0)
-                <div class="inline-flex items-center gap-2.5 rounded-full border border-line bg-surface px-4 py-2 text-xs font-medium text-ink">
-                    <span class="text-amber-500">&#9733;</span>
-                    <span class="font-semibold tabular-nums">{{ number_format($storeRatingSummary['average'], 1) }}</span>
-                    <span class="text-ink-muted">&middot; {{ $storeRatingSummary['total'] }} {{ \Illuminate\Support\Str::plural('review', $storeRatingSummary['total']) }}</span>
-                </div>
-            @endif
+            <div class="flex flex-wrap items-center gap-2.5">
+                @if (($storeRatingSummary['total'] ?? 0) > 0)
+                    <div class="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-4 py-2 text-xs font-medium text-ink">
+                        <span class="text-amber-500">&#9733;</span>
+                        <span class="font-semibold tabular-nums">{{ number_format($storeRatingSummary['average'], 1) }}</span>
+                        <span class="text-ink-muted">&middot; {{ $storeRatingSummary['total'] }} ulasan</span>
+                    </div>
+                @endif
+                <a href="{{ route('store-reviews.index') }}" class="inline-flex items-center gap-1.5 rounded-full border border-line bg-surface px-4 py-2 text-xs font-semibold text-ink transition hover:border-obsidian hover:bg-obsidian hover:text-[#F5EFE5]">
+                    <span>Semua Ulasan &amp; Analisis</span>
+                    <span>&rarr;</span>
+                </a>
+            </div>
         </div>
 
         <div class="mt-8 grid gap-8 lg:grid-cols-12 lg:items-start">
@@ -356,7 +362,7 @@
             <div class="lg:col-span-5">
                 <div class="rounded-3xl border border-line bg-surface p-6 sm:p-7 space-y-5">
                     <div class="space-y-1">
-                        <h3 class="text-base font-semibold text-ink">Share your experience</h3>
+                        <h3 class="text-base font-semibold text-ink">Bagikan pengalaman Anda</h3>
                         <p class="text-xs leading-relaxed text-ink-muted">
                             Ceritakan pengalaman belanja Anda di FreshMart — mulai dari kesegaran buah, kecepatan pengiriman, hingga pelayanan kami.
                         </p>
@@ -372,7 +378,7 @@
                             @csrf
 
                             <div class="space-y-1.5">
-                                <label class="block text-xs font-semibold text-ink">Your Rating</label>
+                                <label class="block text-xs font-semibold text-ink">Rating Anda</label>
                                 <div class="flex items-center gap-1" @mouseleave="hoverRating = 0">
                                     @for ($star = 1; $star <= 5; $star++)
                                         <button
@@ -380,7 +386,7 @@
                                             @click="rating = {{ $star }}"
                                             @mouseenter="hoverRating = {{ $star }}"
                                             class="p-0.5 transition hover:scale-110 cursor-pointer"
-                                            aria-label="Rate {{ $star }} out of 5"
+                                            aria-label="Beri nilai {{ $star }} dari 5"
                                         >
                                             <svg
                                                 class="h-6 w-6 transition"
@@ -398,7 +404,7 @@
                             </div>
 
                             <div class="space-y-1.5">
-                                <label for="store-review-text" class="block text-xs font-semibold text-ink">Your Review</label>
+                                <label for="store-review-text" class="block text-xs font-semibold text-ink">Ulasan Anda</label>
                                 <textarea
                                     id="store-review-text"
                                     name="review_text"
@@ -415,21 +421,21 @@
                                 type="submit"
                                 class="inline-flex w-full items-center justify-center gap-2 rounded-full bg-obsidian px-6 py-3 text-xs sm:text-sm font-semibold text-[#F5EFE5] transition hover:bg-brand-700 cursor-pointer"
                             >
-                                <span>Publish Store Review</span>
+                                <span>Kirim Ulasan Toko</span>
                                 <span>&rarr;</span>
                             </button>
                         </form>
                     @else
                         <div class="rounded-2xl border border-line/80 bg-canvas/60 p-5 space-y-4">
                             <p class="text-xs leading-relaxed text-ink-muted">
-                                Sign in to share your review about FreshMart and help other fruit lovers shop with confidence.
+                                Masuk terlebih dahulu untuk membagikan ulasan Anda tentang FreshMart dan membantu pembeli lain.
                             </p>
                             <div class="flex flex-wrap items-center gap-2.5">
                                 <x-button :href="route('login')" variant="dark" size="sm">
-                                    Sign In to Review &rarr;
+                                    Masuk untuk Menulis Ulasan &rarr;
                                 </x-button>
                                 <x-button :href="route('register')" variant="outline" size="sm">
-                                    Create Account
+                                    Daftar Akun
                                 </x-button>
                             </div>
                         </div>
@@ -453,14 +459,20 @@
                                         <span class="text-[11px] text-ink-muted">{{ $review->created_at->format('d M Y') }}</span>
                                     </div>
                                     <p class="text-sm leading-relaxed text-ink">"{{ $review->review_text }}"</p>
+                                    @if ($review->hasReply())
+                                        <div class="rounded-xl border border-line/80 bg-canvas/75 px-3.5 py-2.5 space-y-1">
+                                            <p class="text-[10px] font-semibold uppercase tracking-[0.14em] text-ink-muted">Balasan FreshMart</p>
+                                            <p class="text-xs leading-relaxed text-ink-muted line-clamp-2">{{ $review->admin_reply }}</p>
+                                        </div>
+                                    @endif
                                 </div>
                                 <div class="flex items-center gap-2.5 border-t border-line/80 pt-3.5">
                                     <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-obsidian text-[11px] font-semibold text-[#F5EFE5]">
-                                        {{ strtoupper(substr($review->user?->name ?? 'C', 0, 1)) }}
+                                        {{ strtoupper(substr($review->user?->name ?? 'P', 0, 1)) }}
                                     </span>
                                     <div class="min-w-0">
-                                        <p class="truncate text-xs font-semibold text-ink">{{ $review->user?->name ?? 'FreshMart Customer' }}</p>
-                                        <p class="text-[10px] text-ink-muted">Store Review</p>
+                                        <p class="truncate text-xs font-semibold text-ink">{{ $review->user?->name ?? 'Pelanggan FreshMart' }}</p>
+                                        <p class="text-[10px] text-ink-muted">Ulasan Toko</p>
                                     </div>
                                 </div>
                             </article>

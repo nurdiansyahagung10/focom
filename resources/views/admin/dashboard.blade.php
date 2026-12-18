@@ -46,10 +46,10 @@
                                 datasets: [{
                                     label: 'Monthly Revenue (IDR)',
                                     data: revenue,
-                                    backgroundColor: '#1B1F1C',
-                                    hoverBackgroundColor: '#246B45',
-                                    borderRadius: 14,
-                                    maxBarThickness: 38,
+                                    backgroundColor: '#181A18',
+                                    hoverBackgroundColor: '#2F4536',
+                                    borderRadius: 10,
+                                    maxBarThickness: 36,
                                 }],
                             },
                             options: {
@@ -59,7 +59,7 @@
                                 scales: {
                                     y: {
                                         beginAtZero: true,
-                                        grid: { color: '#E5E7EB' },
+                                        grid: { color: '#DFD5C5' },
                                         ticks: {
                                             callback: (val) => 'Rp ' + Number(val).toLocaleString('id-ID'),
                                         },
@@ -78,12 +78,12 @@
                                 datasets: [{
                                     label: 'Orders',
                                     data: orders,
-                                    borderColor: '#1B1F1C',
-                                    backgroundColor: 'rgba(184, 217, 134, 0.4)',
+                                    borderColor: '#181A18',
+                                    backgroundColor: 'rgba(222, 209, 188, 0.45)',
                                     fill: true,
                                     tension: 0.38,
-                                    pointBackgroundColor: '#B8D986',
-                                    pointBorderColor: '#1B1F1C',
+                                    pointBackgroundColor: '#DED1BC',
+                                    pointBorderColor: '#181A18',
                                     pointBorderWidth: 2,
                                     pointRadius: 5,
                                 }],
@@ -93,7 +93,7 @@
                                 maintainAspectRatio: false,
                                 plugins: { legend: { display: false } },
                                 scales: {
-                                    y: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: '#E5E7EB' } },
+                                    y: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: '#DFD5C5' } },
                                     x: { grid: { display: false } },
                                 },
                             },

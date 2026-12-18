@@ -38,7 +38,7 @@ class CartController extends Controller
 
         $this->cartService->add($product, $request->integer('quantity'));
 
-        $message = "{$product->name} added to your basket.";
+        $message = "{$product->name} ditambahkan ke keranjang.";
 
         if ($request->expectsJson()) {
             return response()->json([
@@ -61,7 +61,7 @@ class CartController extends Controller
 
         return redirect()
             ->route('cart.index')
-            ->with('success', 'Cart updated.');
+            ->with('success', 'Keranjang berhasil diperbarui.');
     }
 
     public function destroy(Product $product): RedirectResponse
@@ -70,6 +70,6 @@ class CartController extends Controller
 
         return redirect()
             ->route('cart.index')
-            ->with('success', "{$product->name} removed from cart.");
+            ->with('success', "{$product->name} dihapus dari keranjang.");
     }
 }

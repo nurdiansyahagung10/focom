@@ -12,15 +12,15 @@
 
         @if (! $product->isInStock())
             <span class="absolute top-2.5 left-2.5 rounded-md bg-obsidian/85 px-2 py-0.5 text-[10px] font-medium tracking-wide text-[#F5EFE5]">
-                Sold Out
+                Habis
             </span>
         @elseif ($product->isLowStock())
             <span class="absolute top-2.5 left-2.5 rounded-md bg-[#F5EFE5]/92 px-2 py-0.5 text-[10px] font-medium tracking-wide text-amber-800 backdrop-blur-xs tabular-nums">
-                {{ $product->stock }} left
+                Sisa {{ $product->stock }}
             </span>
         @elseif ($product->is_featured)
             <span class="absolute top-2.5 left-2.5 rounded-md bg-[#F5EFE5]/92 px-2 py-0.5 text-[10px] font-medium tracking-wide text-ink backdrop-blur-xs">
-                Featured
+                Pilihan
             </span>
         @endif
     </a>
@@ -57,13 +57,13 @@
                     <button
                         type="submit"
                         class="inline-flex h-7 items-center justify-center rounded-full bg-obsidian/[0.07] px-3 text-[11px] font-semibold text-ink transition hover:bg-obsidian hover:text-[#F5EFE5] cursor-pointer"
-                        aria-label="Add {{ $product->name }} to cart"
+                        aria-label="Tambah {{ $product->name }} ke keranjang"
                     >
-                        + Add
+                        + Tambah
                     </button>
                 </form>
             @else
-                <span class="text-[11px] text-ink-muted/70">Unavailable</span>
+                <span class="text-[11px] text-ink-muted/70">Stok habis</span>
             @endif
         </div>
     </div>

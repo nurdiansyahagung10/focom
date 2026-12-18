@@ -37,7 +37,6 @@ class HomeController extends Controller
 
         $storeReviews = Review::query()
             ->visible()
-            ->storeReviews()
             ->with('user')
             ->latest('created_at')
             ->limit(6)
@@ -53,6 +52,24 @@ class HomeController extends Controller
 
     public function about(): View
     {
-        return view('store.about');
+        $showcaseProducts = Product::query()
+            ->active()
+            ->with('images')
+            ->orderByDesc('is_featured')
+            ->orderByDesc('sold_count')
+            ->limit(3)
+            ->get();
+
+        $storeSummary = $this->reviewService->storeRatingSummary();
+
+        return view('store.about', [
+            'showcaseProducts' => $showcaseProducts,
+            'stats' => [
+                'products' => Product::query()->active()->count(),
+                'categories' => Category::query()->active()->count(),
+                'reviews' => $storeSummary['total'],
+                'avg_rating' => $storeSummary['average'],
+            ],
+        ]);
     }
 }

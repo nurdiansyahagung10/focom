@@ -13,6 +13,8 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
     'sentiment_label',
     'model_version',
     'confidence_score',
+    'probabilities',
+    'processed_text',
     'predicted_at',
 ])]
 class ReviewSentiment extends Model
@@ -25,6 +27,7 @@ class ReviewSentiment extends Model
         return [
             'sentiment_label' => SentimentLabel::class,
             'confidence_score' => 'float',
+            'probabilities' => 'array',
             'predicted_at' => 'datetime',
         ];
     }

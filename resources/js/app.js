@@ -212,7 +212,7 @@ document.addEventListener('submit', async (event) => {
         if (!response.ok) {
             const firstError = data?.errors
                 ? Object.values(data.errors).flat()[0]
-                : (data?.message || 'Unable to add item to cart.');
+                : (data?.message || 'Gagal menambahkan produk ke keranjang.');
 
             window.dispatchEvent(new CustomEvent('freshmart:toast', {
                 detail: { type: 'error', message: firstError },
@@ -221,7 +221,7 @@ document.addEventListener('submit', async (event) => {
         }
 
         if (submitBtn) {
-            submitBtn.innerHTML = '&#10003; Added';
+            submitBtn.innerHTML = '&#10003; Masuk';
             submitBtn.classList.add('!bg-obsidian', '!text-[#F5EFE5]');
         }
 
@@ -234,10 +234,10 @@ document.addEventListener('submit', async (event) => {
         window.dispatchEvent(new CustomEvent('freshmart:toast', {
             detail: {
                 type: 'success',
-                message: data.message || 'Added to your basket.',
+                message: data.message || 'Berhasil ditambahkan ke keranjang.',
                 image: data.product?.image || imageUrl,
                 actionUrl: data.cart_url || '/cart',
-                actionLabel: 'View Cart',
+                actionLabel: 'Lihat Keranjang',
             },
         }));
 

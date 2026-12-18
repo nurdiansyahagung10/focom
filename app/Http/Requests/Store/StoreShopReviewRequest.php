@@ -28,7 +28,7 @@ class StoreShopReviewRequest extends FormRequest
     public function messages(): array
     {
         return [
-            'review_text.min' => 'Please write at least 10 characters so your review is helpful to other shoppers.',
+            'review_text.min' => 'Tulis minimal 10 karakter agar ulasan Anda bermanfaat bagi pembeli lain.',
         ];
     }
 }

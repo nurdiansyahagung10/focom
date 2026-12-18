@@ -6,6 +6,7 @@ use App\Enums\SentimentLabel;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Admin\ImportReviewsRequest;
 use App\Http\Requests\Admin\StoreReviewAnnotationRequest;
+use App\Jobs\AnalyzeReviewSentiment;
 use App\Models\Product;
 use App\Models\Review;
 use App\Models\ReviewAnnotation;
@@ -26,16 +27,16 @@ class ReviewAnnotationController extends Controller
 
         $reviews = Review::query()
             ->with(['user:id,name', 'product:id,name', 'order:id,order_number', 'annotations.annotator:id,name'])
-            ->when($status === 'unannotated', fn ($query) => $query->whereDoesntHave(
+            ->when($status === 'unannotated', fn($query) => $query->whereDoesntHave(
                 'annotations',
-                fn ($sub) => $sub->where('annotator_id', $annotatorId)
+                fn($sub) => $sub->where('annotator_id', $annotatorId)
             ))
-            ->when($status === 'annotated', fn ($query) => $query->whereHas(
+            ->when($status === 'annotated', fn($query) => $query->whereHas(
                 'annotations',
-                fn ($sub) => $sub->where('annotator_id', $annotatorId)
+                fn($sub) => $sub->where('annotator_id', $annotatorId)
             ))
-            ->when($search !== '', fn ($query) => $query->where('original_review_text', 'like', "%{$search}%"))
-            ->when($productId > 0, fn ($query) => $query->where('product_id', $productId))
+            ->when($search !== '', fn($query) => $query->where('original_review_text', 'like', "%{$search}%"))
+            ->when($productId > 0, fn($query) => $query->where('product_id', $productId))
             ->latest('created_at')
             ->paginate(10)
             ->withQueryString();
@@ -84,6 +85,9 @@ class ReviewAnnotationController extends Controller
             ],
         );
 
+
+        AnalyzeReviewSentiment::dispatch($review->id);
+
         return back()->with('success', "Review #{$review->id} labeled as {$label->label()}.");
     }
 
@@ -120,7 +124,7 @@ class ReviewAnnotationController extends Controller
 
         return redirect()
             ->route('admin.sentiment.annotations.index', ['status' => 'unannotated'])
-            ->with('success', $message.'.');
+            ->with('success', $message . '.');
     }
 
     public function downloadImportTemplate(): StreamedResponse

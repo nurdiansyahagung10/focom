@@ -9,17 +9,18 @@
         </div>
 
         @if ($lowStockCount > 0 || $outOfStockCount > 0)
-            <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-3.5 text-sm text-amber-900">
+            <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-line bg-canvas-subtle/80 px-5 py-3.5 text-sm text-ink">
                 <div class="flex items-center gap-2.5">
-                    <span class="font-semibold">Inventory Alert:</span>
-                    <span>
+                    <span class="h-2 w-2 shrink-0 rounded-full bg-[#B8832E]"></span>
+                    <span class="font-semibold">Inventory Notice:</span>
+                    <span class="text-ink-muted">
                         {{ $lowStockCount }} low-stock item(s) and {{ $outOfStockCount }} out-of-stock item(s) need attention.
                     </span>
                 </div>
-                <div class="flex items-center gap-2">
-                    <a href="{{ route('admin.products.index', ['stock' => 'low']) }}" class="text-xs font-semibold underline hover:text-amber-700">View Low Stock</a>
-                    <span>&middot;</span>
-                    <a href="{{ route('admin.products.index', ['stock' => 'out']) }}" class="text-xs font-semibold underline hover:text-amber-700">View Out of Stock</a>
+                <div class="flex items-center gap-2.5 text-xs font-semibold">
+                    <a href="{{ route('admin.products.index', ['stock' => 'low']) }}" class="text-ink underline decoration-line underline-offset-4 transition hover:decoration-obsidian">View Low Stock</a>
+                    <span class="text-ink-muted/50">&middot;</span>
+                    <a href="{{ route('admin.products.index', ['stock' => 'out']) }}" class="text-ink underline decoration-line underline-offset-4 transition hover:decoration-obsidian">View Out of Stock</a>
                 </div>
             </div>
         @endif
@@ -68,7 +69,6 @@
                         <tr>
                             <th class="px-6 py-3.5">Product</th>
                             <th class="px-6 py-3.5">Category</th>
-                            <th class="px-6 py-3.5">Seller</th>
                             <th class="px-6 py-3.5">Price</th>
                             <th class="px-6 py-3.5">Stock</th>
                             <th class="px-6 py-3.5">Status</th>
@@ -93,7 +93,6 @@
                                     </div>
                                 </td>
                                 <td class="px-6 py-4 text-ink-muted">{{ $product->category?->name ?? '—' }}</td>
-                                <td class="px-6 py-4 text-xs text-ink-muted">{{ $product->seller?->name ?? '—' }}</td>
                                 <td class="px-6 py-4 font-semibold text-ink tabular-nums">
                                     {{ \App\Support\Currency::formatIdr($product->price) }}
                                     <span class="text-xs font-normal text-ink-muted">/ {{ $product->unit->label() }}</span>

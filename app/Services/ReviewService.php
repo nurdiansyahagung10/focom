@@ -8,7 +8,9 @@ use App\Models\Product;
 use App\Models\Review;
 use App\Models\User;
 use Illuminate\Support\Collection;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Validation\ValidationException;
+use Throwable;
 
 class ReviewService
 {
@@ -116,7 +118,7 @@ class ReviewService
     {
         $cleanText = trim($reviewText);
 
-        return Review::query()->create([
+        $review = Review::query()->create([
             'user_id' => $user->id,
             'product_id' => null,
             'order_id' => null,
@@ -127,10 +129,21 @@ class ReviewService
             'is_edited' => false,
             'is_visible' => true,
         ]);
+
+        try {
+            app(SentimentAnalysisService::class)->predictAndStore($review);
+        } catch (Throwable $exception) {
+            Log::info('Deferred sentiment prediction for store review.', [
+                'review_id' => $review->id,
+                'reason' => $exception->getMessage(),
+            ]);
+        }
+
+        return $review;
     }
 
     /**
-     * Compute average rating and total count for visible store reviews.
+     * Compute average rating and total count for all visible reviews across the store.
      *
      * @return array{average: float, total: int}
      */
@@ -138,7 +151,6 @@ class ReviewService
     {
         $aggregate = Review::query()
             ->visible()
-            ->storeReviews()
             ->selectRaw('COUNT(*) as total_count, AVG(rating) as avg_rating')
             ->first();
 
@@ -147,6 +159,81 @@ class ReviewService
         return [
             'average' => $total > 0 ? round((float) $aggregate->avg_rating, 1) : 0.0,
             'total' => $total,
+        ];
+    }
+
+    /**
+     * Compute full store review analytics: rating summary, 5-to-1 distribution, and overall sentiment breakdown.
+     *
+     * @return array{
+     *     average: float,
+     *     total: int,
+     *     satisfaction_rate: int,
+     *     distribution: array<int, array{count: int, percentage: int}>,
+     *     sentiment: array{
+     *         positive: array{count: int, percentage: int},
+     *         neutral: array{count: int, percentage: int},
+     *         negative: array{count: int, percentage: int}
+     *     }
+     * }
+     */
+    public function storeAnalytics(): array
+    {
+        $reviews = Review::query()
+            ->visible()
+            ->with(['sentiments' => fn ($query) => $query->latest('id')])
+            ->get(['id', 'rating']);
+
+        $total = $reviews->count();
+        $ratingCounts = [5 => 0, 4 => 0, 3 => 0, 2 => 0, 1 => 0];
+        $sentimentCounts = ['positive' => 0, 'neutral' => 0, 'negative' => 0];
+        $weightedSum = 0;
+
+        foreach ($reviews as $review) {
+            $star = max(1, min(5, (int) $review->rating));
+            $ratingCounts[$star]++;
+            $weightedSum += $star;
+
+            $mlSentiment = $review->sentiments->first()?->sentiment_label;
+            $label = match (strtolower((string) ($mlSentiment instanceof \BackedEnum ? $mlSentiment->value : $mlSentiment))) {
+                'positive' => 'positive',
+                'neutral' => 'neutral',
+                'negative' => 'negative',
+                default => $star >= 4 ? 'positive' : ($star === 3 ? 'neutral' : 'negative'),
+            };
+            $sentimentCounts[$label]++;
+        }
+
+        $distribution = [];
+        for ($star = 5; $star >= 1; $star--) {
+            $count = $ratingCounts[$star];
+            $distribution[$star] = [
+                'count' => $count,
+                'percentage' => $total > 0 ? (int) round(($count / $total) * 100) : 0,
+            ];
+        }
+
+        $satisfiedCount = $ratingCounts[5] + $ratingCounts[4];
+
+        return [
+            'average' => $total > 0 ? round($weightedSum / $total, 1) : 0.0,
+            'total' => $total,
+            'satisfaction_rate' => $total > 0 ? (int) round(($satisfiedCount / $total) * 100) : 0,
+            'distribution' => $distribution,
+            'sentiment' => [
+                'positive' => [
+                    'count' => $sentimentCounts['positive'],
+                    'percentage' => $total > 0 ? (int) round(($sentimentCounts['positive'] / $total) * 100) : 0,
+                ],
+                'neutral' => [
+                    'count' => $sentimentCounts['neutral'],
+                    'percentage' => $total > 0 ? (int) round(($sentimentCounts['neutral'] / $total) * 100) : 0,
+                ],
+                'negative' => [
+                    'count' => $sentimentCounts['negative'],
+                    'percentage' => $total > 0 ? (int) round(($sentimentCounts['negative'] / $total) * 100) : 0,
+                ],
+            ],
         ];
     }
 

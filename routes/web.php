@@ -23,6 +23,7 @@ use Illuminate\Support\Facades\Route;
 // Public Storefront
 Route::get('/', [HomeController::class, 'index'])->name('home');
 Route::get('/about', [HomeController::class, 'about'])->name('about');
+Route::get('/store-reviews', [ReviewController::class, 'storeIndex'])->name('store-reviews.index');
 Route::get('/categories', [ProductCatalogController::class, 'categories'])->name('categories.index');
 Route::get('/shop', [ProductCatalogController::class, 'index'])->name('shop.index');
 Route::get('/products/{product:slug}', [ProductCatalogController::class, 'show'])->name('products.show');
@@ -93,8 +94,10 @@ Route::prefix('admin')
         Route::get('/reviews', [AdminReviewController::class, 'index'])->name('reviews.index');
         Route::get('/reviews/{review}', [AdminReviewController::class, 'show'])->name('reviews.show');
         Route::patch('/reviews/{review}/moderate', [AdminReviewController::class, 'moderate'])->name('reviews.moderate');
+        Route::patch('/reviews/{review}/reply', [AdminReviewController::class, 'reply'])->name('reviews.reply');
 
         Route::get('/sentiment', [SentimentDashboardController::class, 'index'])->name('sentiment.index');
+        Route::post('/sentiment/analyze-pending', [SentimentDashboardController::class, 'analyzePending'])->name('sentiment.analyze-pending');
         Route::get('/sentiment/export-csv', [SentimentDashboardController::class, 'exportCsv'])->name('sentiment.export');
         Route::get('/sentiment/export-labeled-csv', [SentimentDashboardController::class, 'exportLabeledCsv'])->name('sentiment.export-labeled');
         Route::get('/sentiment/annotations', [ReviewAnnotationController::class, 'index'])->name('sentiment.annotations.index');

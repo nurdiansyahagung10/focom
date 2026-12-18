@@ -1,21 +1,21 @@
-<x-layouts.store title="Fruit Categories — FreshMart">
+<x-layouts.store title="Kategori Buah — FreshMart">
     <section class="mx-auto max-w-7xl px-4 py-6 sm:py-10 sm:px-6 lg:px-8 space-y-8">
         {{-- Open Minimalist Header --}}
         <div class="flex flex-wrap items-end justify-between gap-4 border-b border-line pb-6">
             <div class="space-y-1.5">
                 <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">
-                    FreshMart Aisles
+                    Etalase FreshMart
                 </p>
                 <h1 class="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-                    Browse by Category
+                    Jelajahi Kategori
                 </h1>
                 <p class="max-w-2xl text-sm leading-relaxed text-ink-muted">
-                    Explore our curated fruit aisles—from fragrant Indonesian tropical harvests to crisp orchard apples and highland berries.
+                    Temukan berbagai kategori buah pilihan—mulai dari buah tropis harum Nusantara hingga apel kebun renyah dan beri dataran tinggi.
                 </p>
             </div>
 
             <x-button :href="route('shop.index')" variant="outline" size="sm">
-                View All Fruits &rarr;
+                Lihat Semua Buah &rarr;
             </x-button>
         </div>
 
@@ -41,7 +41,7 @@
                                     {{ $category->name }}
                                 </a>
                                 <span class="shrink-0 text-xs text-ink-muted tabular-nums">
-                                    {{ $category->products_count }} {{ \Illuminate\Support\Str::plural('fruit', $category->products_count) }}
+                                    {{ $category->products_count }} produk
                                 </span>
                             </div>
 
@@ -63,7 +63,7 @@
 
                             <div class="mt-auto border-t border-line/75 pt-3">
                                 <a href="{{ route('shop.index', ['category' => $category->slug]) }}" class="inline-flex items-center gap-1.5 text-xs font-medium text-ink transition group-hover:text-brand-600">
-                                    <span>Explore {{ $category->name }}</span>
+                                    <span>Lihat {{ $category->name }}</span>
                                     <span class="transition group-hover:translate-x-0.5">&rarr;</span>
                                 </a>
                             </div>

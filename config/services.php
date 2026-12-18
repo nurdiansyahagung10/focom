@@ -34,5 +34,9 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'sentiment' => [
+        'url' => env('SENTIMENT_API_URL', 'http://127.0.0.1:8001'),
+        'timeout' => (int) env('SENTIMENT_API_TIMEOUT', 15),
+    ],
 
 ];

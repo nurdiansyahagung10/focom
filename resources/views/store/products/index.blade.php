@@ -1,4 +1,4 @@
-<x-layouts.store :title="($activeCategory ? $activeCategory->name.' — ' : '').'Shop Fresh Fruits — FreshMart'">
+<x-layouts.store :title="($activeCategory ? $activeCategory->name.' — ' : '').'Belanja Buah Segar — FreshMart'">
     <section
         class="mx-auto max-w-7xl px-4 py-6 sm:py-10 sm:px-6 lg:px-8 space-y-5 sm:space-y-7"
         x-data="{ filtersOpen: {{ $filters['min_price'] !== null || $filters['max_price'] !== null ? 'true' : 'false' }} }"
@@ -7,18 +7,18 @@
         <div class="flex flex-wrap items-end justify-between gap-3 border-b border-line pb-6">
             <div class="space-y-1.5">
                 <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">
-                    FreshMart Marketplace
+                    Katalog FreshMart
                 </p>
                 <h1 class="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-                    {{ $activeCategory ? $activeCategory->name : 'All Fresh Fruits' }}
+                    {{ $activeCategory ? $activeCategory->name : 'Semua Buah Segar' }}
                 </h1>
                 <p class="hidden sm:block max-w-2xl text-sm leading-relaxed text-ink-muted">
-                    {{ $activeCategory?->description ?? 'Browse hand-selected local and seasonal fruits graded daily for sweetness, crunch, and freshness.' }}
+                    {{ $activeCategory?->description ?? 'Pilih buah lokal dan musiman terbaik yang disortir setiap hari untuk kemanisan dan kesegaran optimal.' }}
                 </p>
             </div>
 
             <span class="hidden sm:inline-flex rounded-full border border-line bg-surface px-4 py-2 text-xs font-semibold text-ink tabular-nums">
-                {{ $products->total() }} {{ \Illuminate\Support\Str::plural('fruit', $products->total()) }} available
+                {{ $products->total() }} produk tersedia
             </span>
         </div>
 
@@ -93,7 +93,7 @@
                 href="{{ route('shop.index', array_filter(['search' => $filters['search'], 'sort' => $filters['sort']])) }}"
                 class="shrink-0 rounded-full px-4 py-2 text-xs font-semibold transition {{ $activeCategory === null ? 'bg-obsidian text-[#F5EFE5]' : 'bg-surface text-ink-muted border border-line hover:border-obsidian hover:text-ink' }}"
             >
-                All Fruits
+                Semua Buah
             </a>
             @foreach ($categories as $category)
                 <a
@@ -119,7 +119,7 @@
                         @endif
 
                         <div class="space-y-2">
-                            <label for="catalog-search" class="text-[11px] font-semibold uppercase tracking-widest text-ink-muted">Search</label>
+                            <label for="catalog-search" class="text-[11px] font-semibold uppercase tracking-widest text-ink-muted">Pencarian</label>
                             <div class="relative">
                                 <svg class="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
                                 <input
@@ -127,14 +127,14 @@
                                     type="text"
                                     name="search"
                                     value="{{ $filters['search'] }}"
-                                    placeholder="Mango, apple, berry..."
+                                    placeholder="Mangga, apel, beri..."
                                     class="w-full rounded-full border border-line bg-canvas py-2.5 pl-10 pr-4 text-sm text-ink focus:border-brand-600 focus:outline-none"
                                 >
                             </div>
                         </div>
 
                         <div class="space-y-2">
-                            <p class="text-[11px] font-semibold uppercase tracking-widest text-ink-muted">Price Range (IDR)</p>
+                            <p class="text-[11px] font-semibold uppercase tracking-widest text-ink-muted">Rentang Harga (IDR)</p>
                             <div class="grid grid-cols-2 gap-2">
                                 <input
                                     type="number"
@@ -151,14 +151,14 @@
                                     min="0"
                                     step="5000"
                                     value="{{ $filters['max_price'] }}"
-                                    placeholder="Max"
+                                    placeholder="Maks"
                                     class="w-full rounded-full border border-line bg-canvas px-3.5 py-2 text-xs text-ink focus:border-brand-600 focus:outline-none"
                                 >
                             </div>
                         </div>
 
                         <div class="flex gap-2">
-                            <x-button type="submit" variant="dark" size="sm" class="w-full">Apply</x-button>
+                            <x-button type="submit" variant="dark" size="sm" class="w-full">Terapkan</x-button>
                             @if ($filters['search'] !== '' || $filters['category'] !== '' || $filters['min_price'] !== null || $filters['max_price'] !== null)
                                 <x-button :href="route('shop.index')" variant="outline" size="sm">Reset</x-button>
                             @endif
@@ -189,17 +189,17 @@
                                 <input type="hidden" name="{{ $param }}" value="{{ request($param) }}">
                             @endif
                         @endforeach
-                        <label for="sort-select" class="hidden sm:inline text-xs font-medium text-ink-muted">Sort:</label>
+                        <label for="sort-select" class="hidden sm:inline text-xs font-medium text-ink-muted">Urutkan:</label>
                         <select
                             id="sort-select"
                             name="sort"
                             onchange="this.form.submit()"
                             class="rounded-full border border-line bg-surface px-3.5 py-2 text-xs font-semibold text-ink focus:border-obsidian focus:outline-none cursor-pointer"
                         >
-                            <option value="popular" @selected($filters['sort'] === 'popular')>Most Popular</option>
-                            <option value="newest" @selected($filters['sort'] === 'newest')>Newest Harvest</option>
-                            <option value="price_asc" @selected($filters['sort'] === 'price_asc')>Price: Low to High</option>
-                            <option value="price_desc" @selected($filters['sort'] === 'price_desc')>Price: High to Low</option>
+                            <option value="popular" @selected($filters['sort'] === 'popular')>Paling Populer</option>
+                            <option value="newest" @selected($filters['sort'] === 'newest')>Panen Terbaru</option>
+                            <option value="price_asc" @selected($filters['sort'] === 'price_asc')>Harga: Terendah</option>
+                            <option value="price_desc" @selected($filters['sort'] === 'price_desc')>Harga: Tertinggi</option>
                         </select>
                     </form>
                 </div>

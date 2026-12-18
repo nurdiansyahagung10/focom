@@ -84,6 +84,18 @@
 
                     <p x-show="!editing" class="mt-3 text-sm leading-relaxed text-ink">{{ $review->review_text }}</p>
 
+                    @if ($review->hasReply())
+                        <div x-show="!editing" class="mt-3 rounded-xl border border-line/80 bg-canvas/75 px-4 py-3 space-y-1">
+                            <div class="flex items-center justify-between gap-2 text-[11px]">
+                                <span class="font-semibold text-ink">FreshMart Team</span>
+                                @if ($review->replied_at)
+                                    <span class="text-ink-muted">{{ $review->replied_at->format('d M Y') }}</span>
+                                @endif
+                            </div>
+                            <p class="text-xs sm:text-sm leading-relaxed text-ink-muted">{{ $review->admin_reply }}</p>
+                        </div>
+                    @endif
+
                     @can('update', $review)
                         <form x-cloak x-show="editing" method="POST" action="{{ route('reviews.update', $review) }}" class="mt-4 space-y-4 rounded-2xl border border-brand-200/70 bg-brand-50/40 p-4">
                             @csrf

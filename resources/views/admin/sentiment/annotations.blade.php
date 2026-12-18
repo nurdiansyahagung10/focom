@@ -80,20 +80,20 @@
             </div>
 
             <div class="h-2.5 w-full overflow-hidden rounded-full bg-canvas-subtle">
-                <div class="h-full rounded-full bg-brand-600 transition-all duration-300" style="width: {{ $stats['progress_pct'] }}%"></div>
+                <div class="h-full rounded-full bg-obsidian transition-all duration-300" style="width: {{ $stats['progress_pct'] }}%"></div>
             </div>
         </x-card>
 
         {{-- Queue Tabs + Filter Bar --}}
         <div class="flex flex-wrap items-center justify-between gap-3">
-            <div class="inline-flex items-center gap-1 rounded-full bg-canvas-subtle p-1 text-xs font-semibold">
-                <a href="{{ route('admin.sentiment.annotations.index', ['status' => 'unannotated']) }}" class="rounded-full px-4 py-2 transition {{ $currentStatus === 'unannotated' ? 'bg-brand-600 text-white shadow-xs' : 'text-ink-muted hover:text-ink' }}">
+            <div class="inline-flex items-center gap-1 rounded-full border border-line bg-canvas-subtle/80 p-1 text-xs font-semibold">
+                <a href="{{ route('admin.sentiment.annotations.index', ['status' => 'unannotated']) }}" class="rounded-full px-4 py-2 transition {{ $currentStatus === 'unannotated' ? 'bg-obsidian text-[#F5EFE5]' : 'text-ink-muted hover:text-ink' }}">
                     Unannotated Queue ({{ $stats['remaining'] }})
                 </a>
-                <a href="{{ route('admin.sentiment.annotations.index', ['status' => 'annotated']) }}" class="rounded-full px-4 py-2 transition {{ $currentStatus === 'annotated' ? 'bg-brand-600 text-white shadow-xs' : 'text-ink-muted hover:text-ink' }}">
+                <a href="{{ route('admin.sentiment.annotations.index', ['status' => 'annotated']) }}" class="rounded-full px-4 py-2 transition {{ $currentStatus === 'annotated' ? 'bg-obsidian text-[#F5EFE5]' : 'text-ink-muted hover:text-ink' }}">
                     Annotated ({{ $stats['annotated'] }})
                 </a>
-                <a href="{{ route('admin.sentiment.annotations.index', ['status' => 'all']) }}" class="rounded-full px-4 py-2 transition {{ $currentStatus === 'all' ? 'bg-brand-600 text-white shadow-xs' : 'text-ink-muted hover:text-ink' }}">
+                <a href="{{ route('admin.sentiment.annotations.index', ['status' => 'all']) }}" class="rounded-full px-4 py-2 transition {{ $currentStatus === 'all' ? 'bg-obsidian text-[#F5EFE5]' : 'text-ink-muted hover:text-ink' }}">
                     All ({{ $stats['total'] }})
                 </a>
             </div>
