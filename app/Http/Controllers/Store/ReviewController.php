@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Store;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Store\StoreReviewRequest;
+use App\Http\Requests\Store\StoreShopReviewRequest;
 use App\Http\Requests\Store\UpdateReviewRequest;
 use App\Models\Order;
 use App\Models\Product;
@@ -50,6 +51,19 @@ class ReviewController extends Controller
         );
 
         return back()->with('success', 'Thank you! Your verified review has been published.');
+    }
+
+    public function storeShopReview(StoreShopReviewRequest $request): RedirectResponse
+    {
+        $this->reviewService->submitStoreReview(
+            user: $request->user(),
+            rating: $request->integer('rating'),
+            reviewText: $request->string('review_text')->toString(),
+        );
+
+        return redirect()
+            ->to(route('home').'#store-reviews')
+            ->with('success', 'Thank you! Your store review has been published.');
     }
 
     public function update(UpdateReviewRequest $request, Review $review): RedirectResponse

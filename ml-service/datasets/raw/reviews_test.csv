@@ -1,0 +1,1001 @@
+review_id,user_id,product_id,product_name,order_id,rating,original_review_text,created_at
+1,151,1,Harumanis Mango,,3,"Pengiriman agak lama jadi sebagian mangga harumanis sedikit lembek, untung rasanya masih lumayan. Lumayan untuk konsumsi harian.",2025-12-17T12:35:55+00:00
+2,179,16,Sweet Fuji Apples,,4,Secara keseluruhan apel fuji bagus dan layak banget dibeli lagi. Next time mau coba pesan varian buah lainnya.,2025-12-17T15:00:18+00:00
+3,131,17,Malang Green Apples,,2,Apel malangnya banyak yang belum matang dan terasa asam sekali. Kurang sepadan dengan harga yang dibayarkan.,2025-12-17T17:45:27+00:00
+4,109,10,Fresh Organic Key Limes,,1,"Menyesal beli jeruk nipis organik ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Tolong sangat diperhatikan kontrol kualitasnya.",2025-12-18T00:16:23+00:00
+5,117,16,Sweet Fuji Apples,,5,"Mantap jiwa, apel fuji segar semua tanpa ada yang busuk sedikit pun. Cocok banget buat sarapan sehat setiap hari.",2025-12-18T12:19:52+00:00
+6,123,7,Sunkist Navel Oranges,,4,"Lumayan puas dengan jeruk sunkist ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2025-12-18T13:46:52+00:00
+7,102,13,Fresh Red Raspberries,,5,"Sangat puas beli raspberry merah di sini, kualitasnya premium dan daging buahnya tebal. Worth it banget dengan harganya.",2025-12-18T17:32:54+00:00
+8,144,5,California Sweet Papaya,,3,"Pengiriman agak lama jadi sebagian pepaya california sedikit lembek, untung rasanya masih lumayan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2025-12-19T15:10:22+00:00
+9,103,22,Seedless Red Watermelon,,4,"Kualitas semangka merah tanpa biji cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Secara umum oke dan memuaskan.",2025-12-21T14:02:04+00:00
+10,195,11,Lembang Highland Strawberries,,4,"Kualitas stroberi lembang cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2025-12-21T17:01:03+00:00
+11,182,13,Fresh Red Raspberries,,5,"Recommended banget! Raspberry merahnya renyah, juicy, dan pengemasan sangat rapi. Pasti bakal repeat order lagi.",2025-12-21T21:04:53+00:00
+12,178,4,Honey Pineapple Subang,,2,Pengemasan kurang tebal sehingga nanas madu subang tergencet dan beberapa bagian mulai berair. Semoga ke depannya pengemasan bisa lebih aman lagi.,2025-12-21T23:11:45+00:00
+13,200,20,Packham Green Pears,,4,"Kualitas pir packham cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Packaging sudah cukup rapi dan aman.",2025-12-22T01:20:44+00:00
+14,183,3,Cavendish Sunpride Banana,,3,"Sebagian pisang cavendish segar, sebagian lagi kulitnya agak kusam. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2025-12-22T04:45:03+00:00
+15,115,14,Sweet Blackberries,,3,"Blackberry sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2025-12-22T21:21:13+00:00
+16,177,14,Sweet Blackberries,,4,Pelayanan ramah dan blackberry datang dalam kondisi baik. Packaging sudah cukup rapi dan aman.,2025-12-23T07:10:08+00:00
+17,114,8,Santang Honey Mandarins,,3,"Rasa jeruk santang madu standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Lumayan untuk konsumsi harian.",2025-12-23T11:35:13+00:00
+18,179,23,Japanese Rock Melon,,5,"Mantap jiwa, rock melon jepang segar semua tanpa ada yang busuk sedikit pun. Pasti bakal repeat order lagi.",2025-12-24T20:04:18+00:00
+19,119,11,Lembang Highland Strawberries,,3,"Sebagian stroberi lembang segar, sebagian lagi kulitnya agak kusam. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2025-12-25T15:49:32+00:00
+20,169,19,Golden Sweet Pears,,5,"Baru pertama kali order pir golden dan langsung jatuh cinta, rasanya mantap sekali. Bakal jadi toko buah langganan.",2025-12-25T23:29:28+00:00
+21,120,13,Fresh Red Raspberries,,4,Pelayanan ramah dan raspberry merah datang dalam kondisi baik. Harga cukup terjangkau untuk kualitas seperti ini.,2025-12-26T01:31:39+00:00
+22,155,15,Mixed Berry Breakfast Box,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan paket mix berry masih kurang konsisten. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2025-12-26T08:25:27+00:00
+23,146,8,Santang Honey Mandarins,,4,Secara keseluruhan jeruk santang madu bagus dan layak banget dibeli lagi. Next time mau coba pesan varian buah lainnya.,2025-12-26T08:28:45+00:00
+24,119,14,Sweet Blackberries,,4,"Lumayan puas dengan blackberry ini, manisnya pas dan tidak mengecewakan. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2025-12-26T13:39:20+00:00
+25,167,24,Sweet Butter Avocado Mentega,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan alpukat mentega masih kurang konsisten. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2025-12-26T14:43:52+00:00
+26,154,20,Packham Green Pears,,4,Pelayanan ramah dan pir packham datang dalam kondisi baik. Next time mau coba pesan varian buah lainnya.,2025-12-27T07:11:16+00:00
+27,104,1,Harumanis Mango,,3,"Pengiriman agak lama jadi sebagian mangga harumanis sedikit lembek, untung rasanya masih lumayan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2025-12-27T11:39:03+00:00
+28,156,10,Fresh Organic Key Limes,,4,"Buah jeruk nipis organik masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Secara umum oke dan memuaskan.",2025-12-28T02:57:43+00:00
+29,168,11,Lembang Highland Strawberries,,4,"Rasa stroberi lembang manis segar, pengiriman lumayan cepat sampai rumah. Secara umum oke dan memuaskan.",2025-12-28T09:31:55+00:00
+30,121,15,Mixed Berry Breakfast Box,,3,"Paket mix berry sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2025-12-28T10:17:23+00:00
+31,156,22,Seedless Red Watermelon,,3,"Semangka merah tanpa biji sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2025-12-28T18:35:16+00:00
+32,110,3,Cavendish Sunpride Banana,,1,Pengiriman sangat lambat sampai pisang cavendish rusak semua di dalam dus. Sangat merugikan pembeli kalau barang rusak tetap dikirim.,2025-12-29T01:15:16+00:00
+33,199,24,Sweet Butter Avocado Mentega,,3,"Alpukat menteganya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Lumayan untuk konsumsi harian.",2025-12-29T13:29:27+00:00
+34,140,18,Washington Red Delicious Apples,,4,"Buah apel merah washington masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2025-12-29T18:29:59+00:00
+35,137,2,Red Dragon Fruit,,1,"Parah banget, hampir semua buah naga merah memar parah dan baunya sudah asam. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2025-12-29T23:14:03+00:00
+36,142,2,Red Dragon Fruit,,4,"Rasa buah naga merah manis segar, pengiriman lumayan cepat sampai rumah. Secara umum oke dan memuaskan.",2025-12-30T07:11:50+00:00
+37,129,3,Cavendish Sunpride Banana,,4,Pisang cavendishnya segar dan rasanya manis enak. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2025-12-30T13:03:06+00:00
+38,194,16,Sweet Fuji Apples,,3,"Apel fuji sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2025-12-30T18:42:44+00:00
+39,133,12,Jumbo Fresh Blueberries,,5,"Sangat puas beli blueberry jumbo di sini, kualitasnya premium dan daging buahnya tebal. Terima kasih penjual, pertahankan kualitasnya!",2025-12-30T19:53:36+00:00
+40,120,17,Malang Green Apples,,4,"Lumayan puas dengan apel malang ini, manisnya pas dan tidak mengecewakan. Harga cukup terjangkau untuk kualitas seperti ini.",2025-12-30T23:25:42+00:00
+41,160,23,Japanese Rock Melon,,5,"Baru pertama kali order rock melon jepang dan langsung jatuh cinta, rasanya mantap sekali. Bakal jadi toko buah langganan.",2025-12-31T01:01:42+00:00
+42,143,7,Sunkist Navel Oranges,,5,"Recommended banget! Jeruk sunkistnya renyah, juicy, dan pengemasan sangat rapi. Terima kasih penjual, pertahankan kualitasnya!",2025-12-31T06:24:08+00:00
+43,158,17,Malang Green Apples,,3,"Sebagian apel malang segar, sebagian lagi kulitnya agak kusam. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2025-12-31T07:07:44+00:00
+44,108,3,Cavendish Sunpride Banana,,5,Pengiriman super cepat dan pisang cavendish diterima dalam kondisi dingin dan segar. Worth it banget dengan harganya.,2026-01-01T07:14:35+00:00
+45,116,18,Washington Red Delicious Apples,,4,"Lumayan puas dengan apel merah washington ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2026-01-01T08:03:51+00:00
+46,200,21,Autumn Crisp Seedless Grapes,,3,"Tidak buruk tapi juga tidak spesial, anggur hijau tanpa biji masih bisa dinikmati kalau dibuat jus. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-01-02T02:52:39+00:00
+47,160,7,Sunkist Navel Oranges,,5,"Rasa jeruk sunkist luar biasa manis alami, keluarga di rumah suka banget. Anak-anak di rumah doyan banget.",2026-01-02T05:42:35+00:00
+48,115,13,Fresh Red Raspberries,,5,Raspberry merahnya manis banget dan masih segar pas sampai. Cocok banget buat sarapan sehat setiap hari.,2026-01-02T19:47:45+00:00
+49,117,12,Jumbo Fresh Blueberries,,3,"Sebagian blueberry jumbo segar, sebagian lagi kulitnya agak kusam. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-01-02T21:22:26+00:00
+50,120,3,Cavendish Sunpride Banana,,5,"Kualitas pisang cavendish benar-benar top, ukuran besar dan matang merata. Kurir ramah dan pengiriman tepat waktu.",2026-01-03T06:54:20+00:00
+51,189,2,Red Dragon Fruit,,4,"Buah naga merahnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-01-03T20:02:50+00:00
+52,145,13,Fresh Red Raspberries,,1,"Parah banget, hampir semua raspberry merah memar parah dan baunya sudah asam. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-01-03T23:55:42+00:00
+53,139,5,California Sweet Papaya,,5,"Sangat puas beli pepaya california di sini, kualitasnya premium dan daging buahnya tebal. Terima kasih penjual, pertahankan kualitasnya!",2026-01-04T08:31:59+00:00
+54,198,13,Fresh Red Raspberries,,5,"Mantap jiwa, raspberry merah segar semua tanpa ada yang busuk sedikit pun. Pasti bakal repeat order lagi.",2026-01-05T00:36:53+00:00
+55,194,12,Jumbo Fresh Blueberries,,4,"Blueberry jumbonya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Next time mau coba pesan varian buah lainnya.",2026-01-05T01:07:11+00:00
+56,166,18,Washington Red Delicious Apples,,4,Pelayanan ramah dan apel merah washington datang dalam kondisi baik. Packaging sudah cukup rapi dan aman.,2026-01-05T04:28:24+00:00
+57,161,9,California Yellow Lemons,,3,"Lemon california sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-01-05T06:47:56+00:00
+58,116,6,Valencia Sweet Oranges,,3,"Jeruk valencia sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-01-05T11:51:00+00:00
+59,101,8,Santang Honey Mandarins,,5,"Kualitas jeruk santang madu benar-benar top, ukuran besar dan matang merata. Pasti bakal repeat order lagi.",2026-01-05T16:33:41+00:00
+60,174,17,Malang Green Apples,,4,Secara keseluruhan apel malang bagus dan layak banget dibeli lagi. Harga cukup terjangkau untuk kualitas seperti ini.,2026-01-06T14:33:44+00:00
+61,168,1,Harumanis Mango,,4,"Buah mangga harumanis masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Harga cukup terjangkau untuk kualitas seperti ini.",2026-01-07T07:10:11+00:00
+62,185,17,Malang Green Apples,,5,"Kualitas apel malang benar-benar top, ukuran besar dan matang merata. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-01-07T12:08:06+00:00
+63,155,14,Sweet Blackberries,,3,"Sebagian blackberry segar, sebagian lagi kulitnya agak kusam. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-01-07T13:04:49+00:00
+64,170,20,Packham Green Pears,,4,"Kualitas pir packham cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-01-07T15:20:44+00:00
+65,194,17,Malang Green Apples,,4,Pelayanan ramah dan apel malang datang dalam kondisi baik. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-01-07T22:56:52+00:00
+66,160,6,Valencia Sweet Oranges,,2,"Kurang puas, berat jeruk valencia terasa kurang dan tampilannya tidak sesegar di foto. Harap lebih selektif memilih buah yang masih fresh.",2026-01-08T08:45:35+00:00
+67,178,8,Santang Honey Mandarins,,5,"Mantap jiwa, jeruk santang madu segar semua tanpa ada yang busuk sedikit pun. Anak-anak di rumah doyan banget.",2026-01-08T18:00:37+00:00
+68,119,15,Mixed Berry Breakfast Box,,5,"Harga sepadan dengan kualitas, paket mix berry manis banget dan cocok untuk jus maupun dimakan langsung. Pasti bakal repeat order lagi.",2026-01-10T12:22:26+00:00
+69,177,8,Santang Honey Mandarins,,5,"Rasa jeruk santang madu luar biasa manis alami, keluarga di rumah suka banget. Cocok banget buat sarapan sehat setiap hari.",2026-01-10T14:33:26+00:00
+70,101,1,Harumanis Mango,,5,Pengiriman super cepat dan mangga harumanis diterima dalam kondisi dingin dan segar. Anak-anak di rumah doyan banget.,2026-01-10T22:57:28+00:00
+71,118,6,Valencia Sweet Oranges,,5,"Kualitas jeruk valencia benar-benar top, ukuran besar dan matang merata. Pasti bakal repeat order lagi.",2026-01-11T12:26:11+00:00
+72,192,9,California Yellow Lemons,,5,"Rasa lemon california luar biasa manis alami, keluarga di rumah suka banget. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-01-11T12:38:50+00:00
+73,107,2,Red Dragon Fruit,,4,"Buah naga merahnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-01-11T17:03:23+00:00
+74,161,16,Sweet Fuji Apples,,5,"Baru pertama kali order apel fuji dan langsung jatuh cinta, rasanya mantap sekali. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-01-11T22:22:29+00:00
+75,120,7,Sunkist Navel Oranges,,4,Pelayanan ramah dan jeruk sunkist datang dalam kondisi baik. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-01-13T00:21:52+00:00
+76,111,1,Harumanis Mango,,2,Mangga harumanisnya banyak yang belum matang dan terasa asam sekali. Agak kapok kalau kualitasnya seperti ini terus.,2026-01-13T01:45:01+00:00
+77,103,8,Santang Honey Mandarins,,3,"Jeruk santang madu sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-01-13T02:21:06+00:00
+78,161,18,Washington Red Delicious Apples,,2,Pengemasan kurang tebal sehingga apel merah washington tergencet dan beberapa bagian mulai berair. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-01-13T02:56:59+00:00
+79,116,2,Red Dragon Fruit,,5,"Rasa buah naga merah luar biasa manis alami, keluarga di rumah suka banget. Cocok banget buat sarapan sehat setiap hari.",2026-01-13T10:52:41+00:00
+80,167,11,Lembang Highland Strawberries,,2,Pengemasan kurang tebal sehingga stroberi lembang tergencet dan beberapa bagian mulai berair. Harap lebih selektif memilih buah yang masih fresh.,2026-01-14T01:01:03+00:00
+81,136,15,Mixed Berry Breakfast Box,,3,"Rasa paket mix berry standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-01-14T14:08:06+00:00
+82,154,24,Sweet Butter Avocado Mentega,,4,"Buah alpukat mentega masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-01-14T22:18:01+00:00
+83,138,14,Sweet Blackberries,,5,"Rasa blackberry luar biasa manis alami, keluarga di rumah suka banget. Cocok banget buat sarapan sehat setiap hari.",2026-01-14T22:46:23+00:00
+84,112,12,Jumbo Fresh Blueberries,,2,"Kurang puas, berat blueberry jumbo terasa kurang dan tampilannya tidak sesegar di foto. Agak kapok kalau kualitasnya seperti ini terus.",2026-01-15T12:16:51+00:00
+85,107,5,California Sweet Papaya,,5,"Baru pertama kali order pepaya california dan langsung jatuh cinta, rasanya mantap sekali. Worth it banget dengan harganya.",2026-01-15T18:19:14+00:00
+86,101,21,Autumn Crisp Seedless Grapes,,3,"Pengiriman agak lama jadi sebagian anggur hijau tanpa biji sedikit lembek, untung rasanya masih lumayan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-01-15T19:23:24+00:00
+87,161,15,Mixed Berry Breakfast Box,,2,Pengemasan kurang tebal sehingga paket mix berry tergencet dan beberapa bagian mulai berair. Kurang sepadan dengan harga yang dibayarkan.,2026-01-15T20:43:53+00:00
+88,129,13,Fresh Red Raspberries,,5,"Sangat puas beli raspberry merah di sini, kualitasnya premium dan daging buahnya tebal. Worth it banget dengan harganya.",2026-01-16T00:33:33+00:00
+89,184,1,Harumanis Mango,,4,"Kualitas mangga harumanis cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-01-16T07:22:49+00:00
+90,102,8,Santang Honey Mandarins,,5,"Kualitas jeruk santang madu benar-benar top, ukuran besar dan matang merata. Cocok banget buat sarapan sehat setiap hari.",2026-01-16T08:44:56+00:00
+91,199,2,Red Dragon Fruit,,3,"Tidak buruk tapi juga tidak spesial, buah naga merah masih bisa dinikmati kalau dibuat jus. Lumayan untuk konsumsi harian.",2026-01-17T11:16:53+00:00
+92,180,7,Sunkist Navel Oranges,,5,"Rasa jeruk sunkist luar biasa manis alami, keluarga di rumah suka banget. Pasti bakal repeat order lagi.",2026-01-18T03:47:13+00:00
+93,148,5,California Sweet Papaya,,4,Pelayanan ramah dan pepaya california datang dalam kondisi baik. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-01-18T12:35:01+00:00
+94,196,21,Autumn Crisp Seedless Grapes,,4,"Rasa anggur hijau tanpa biji manis segar, pengiriman lumayan cepat sampai rumah. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-01-19T00:26:54+00:00
+95,150,24,Sweet Butter Avocado Mentega,,5,"Harga sepadan dengan kualitas, alpukat mentega manis banget dan cocok untuk jus maupun dimakan langsung. Cocok banget buat sarapan sehat setiap hari.",2026-01-19T01:00:34+00:00
+96,172,4,Honey Pineapple Subang,,1,"Parah banget, hampir semua nanas madu subang memar parah dan baunya sudah asam. Tolong sangat diperhatikan kontrol kualitasnya.",2026-01-19T11:40:47+00:00
+97,123,12,Jumbo Fresh Blueberries,,4,"Blueberry jumbonya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Harga cukup terjangkau untuk kualitas seperti ini.",2026-01-20T03:48:15+00:00
+98,187,11,Lembang Highland Strawberries,,3,"Sebagian stroberi lembang segar, sebagian lagi kulitnya agak kusam. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-01-20T05:41:39+00:00
+99,159,17,Malang Green Apples,,5,"Sudah langganan pesan apel malang, selalu fresh, wangi, dan tidak ada yang memar. Terima kasih penjual, pertahankan kualitasnya!",2026-01-20T09:22:28+00:00
+100,191,12,Jumbo Fresh Blueberries,,2,Sayang sekali ada beberapa blueberry jumbo yang sudah terlalu lembek dan hampir busuk. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-01-21T08:44:57+00:00
+101,172,20,Packham Green Pears,,3,"Tidak buruk tapi juga tidak spesial, pir packham masih bisa dinikmati kalau dibuat jus. Lumayan untuk konsumsi harian.",2026-01-21T08:56:25+00:00
+102,171,16,Sweet Fuji Apples,,5,"Kualitas apel fuji benar-benar top, ukuran besar dan matang merata. Worth it banget dengan harganya.",2026-01-21T16:51:21+00:00
+103,131,4,Honey Pineapple Subang,,1,"Parah banget, hampir semua nanas madu subang memar parah dan baunya sudah asam. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-01-21T22:12:52+00:00
+104,190,1,Harumanis Mango,,1,Pengiriman sangat lambat sampai mangga harumanis rusak semua di dalam dus. Tolong sangat diperhatikan kontrol kualitasnya.,2026-01-22T03:35:02+00:00
+105,194,21,Autumn Crisp Seedless Grapes,,3,"Anggur hijau tanpa bijinya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Lumayan untuk konsumsi harian.",2026-01-22T06:17:12+00:00
+106,157,8,Santang Honey Mandarins,,1,"Parah banget, hampir semua jeruk santang madu memar parah dan baunya sudah asam. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-01-22T13:29:12+00:00
+107,177,15,Mixed Berry Breakfast Box,,1,"Pengiriman sangat lambat sampai paket mix berry rusak semua di dalam dus. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-01-22T13:39:21+00:00
+108,136,6,Valencia Sweet Oranges,,3,"Rasa jeruk valencia standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Lumayan untuk konsumsi harian.",2026-01-23T15:24:33+00:00
+109,156,18,Washington Red Delicious Apples,,5,"Kualitas apel merah washington benar-benar top, ukuran besar dan matang merata. Pasti bakal repeat order lagi.",2026-01-23T18:15:42+00:00
+110,116,4,Honey Pineapple Subang,,4,Pelayanan ramah dan nanas madu subang datang dalam kondisi baik. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-01-24T00:09:44+00:00
+111,159,23,Japanese Rock Melon,,2,"Agak kecewa dengan rock melon jepang kali ini, beberapa buah memar dan rasanya hambar. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-01-24T02:41:14+00:00
+112,102,3,Cavendish Sunpride Banana,,5,"Baru pertama kali order pisang cavendish dan langsung jatuh cinta, rasanya mantap sekali. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-01-24T18:40:45+00:00
+113,200,3,Cavendish Sunpride Banana,,4,"Pisang cavendishnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Secara umum oke dan memuaskan.",2026-01-24T21:38:32+00:00
+114,152,18,Washington Red Delicious Apples,,5,Apel merah washingtonnya manis banget dan masih segar pas sampai. Anak-anak di rumah doyan banget.,2026-01-26T12:25:14+00:00
+115,196,24,Sweet Butter Avocado Mentega,,4,"Kualitas alpukat mentega cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-01-26T14:45:10+00:00
+116,130,18,Washington Red Delicious Apples,,2,"Kurang puas, berat apel merah washington terasa kurang dan tampilannya tidak sesegar di foto. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-01-26T20:21:57+00:00
+117,165,15,Mixed Berry Breakfast Box,,5,"Kualitas paket mix berry benar-benar top, ukuran besar dan matang merata. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-01-27T01:22:10+00:00
+118,173,6,Valencia Sweet Oranges,,4,"Buah jeruk valencia masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-01-27T02:02:33+00:00
+119,189,17,Malang Green Apples,,5,"Kualitas apel malang benar-benar top, ukuran besar dan matang merata. Anak-anak di rumah doyan banget.",2026-01-27T06:45:16+00:00
+120,175,8,Santang Honey Mandarins,,5,"Mantap jiwa, jeruk santang madu segar semua tanpa ada yang busuk sedikit pun. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-01-27T08:36:38+00:00
+121,134,7,Sunkist Navel Oranges,,4,"Buah jeruk sunkist masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Packaging sudah cukup rapi dan aman.",2026-01-27T09:53:17+00:00
+122,188,21,Autumn Crisp Seedless Grapes,,4,Pelayanan ramah dan anggur hijau tanpa biji datang dalam kondisi baik. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-01-27T20:24:40+00:00
+123,126,7,Sunkist Navel Oranges,,3,"Kualitas jeruk sunkist biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-01-28T04:05:13+00:00
+124,108,16,Sweet Fuji Apples,,5,"Rasa apel fuji luar biasa manis alami, keluarga di rumah suka banget. Worth it banget dengan harganya.",2026-01-28T10:51:52+00:00
+125,178,1,Harumanis Mango,,4,"Lumayan puas dengan mangga harumanis ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2026-01-30T06:29:20+00:00
+126,139,3,Cavendish Sunpride Banana,,5,"Mantap jiwa, pisang cavendish segar semua tanpa ada yang busuk sedikit pun. Terima kasih penjual, pertahankan kualitasnya!",2026-01-30T09:11:39+00:00
+127,192,14,Sweet Blackberries,,2,"Kondisi blackberry kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-01-30T19:16:02+00:00
+128,180,20,Packham Green Pears,,3,"Pir packham sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-01-31T02:56:27+00:00
+129,133,16,Sweet Fuji Apples,,1,"Sangat kecewa, apel fuji datang dalam kondisi busuk dan berair, tidak layak makan. Tolong sangat diperhatikan kontrol kualitasnya.",2026-01-31T21:32:25+00:00
+130,170,6,Valencia Sweet Oranges,,4,"Rasa jeruk valencia manis segar, pengiriman lumayan cepat sampai rumah. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-02-01T01:25:14+00:00
+131,159,13,Fresh Red Raspberries,,2,"Kualitas raspberry merah menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Kurang sepadan dengan harga yang dibayarkan.",2026-02-02T02:13:53+00:00
+132,188,7,Sunkist Navel Oranges,,2,"Kualitas jeruk sunkist menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Agak kapok kalau kualitasnya seperti ini terus.",2026-02-02T03:07:22+00:00
+133,191,5,California Sweet Papaya,,2,"Kondisi pepaya california kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Kurang sepadan dengan harga yang dibayarkan.",2026-02-02T13:32:12+00:00
+134,112,24,Sweet Butter Avocado Mentega,,4,"Rasa alpukat mentega manis segar, pengiriman lumayan cepat sampai rumah. Packaging sudah cukup rapi dan aman.",2026-02-03T12:47:17+00:00
+135,183,5,California Sweet Papaya,,4,Pelayanan ramah dan pepaya california datang dalam kondisi baik. Secara umum oke dan memuaskan.,2026-02-03T13:50:23+00:00
+136,172,10,Fresh Organic Key Limes,,3,"Jeruk nipis organik sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-02-03T16:41:07+00:00
+137,170,12,Jumbo Fresh Blueberries,,5,"Mantap jiwa, blueberry jumbo segar semua tanpa ada yang busuk sedikit pun. Anak-anak di rumah doyan banget.",2026-02-04T15:32:33+00:00
+138,197,20,Packham Green Pears,,5,"Baru pertama kali order pir packham dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-02-05T00:52:15+00:00
+139,172,1,Harumanis Mango,,4,Pelayanan ramah dan mangga harumanis datang dalam kondisi baik. Secara umum oke dan memuaskan.,2026-02-05T01:02:08+00:00
+140,153,16,Sweet Fuji Apples,,3,"Kualitas apel fuji biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-02-05T06:26:28+00:00
+141,102,2,Red Dragon Fruit,,2,Pengemasan kurang tebal sehingga buah naga merah tergencet dan beberapa bagian mulai berair. Agak kapok kalau kualitasnya seperti ini terus.,2026-02-05T20:12:33+00:00
+142,139,15,Mixed Berry Breakfast Box,,1,"Sangat kecewa, paket mix berry datang dalam kondisi busuk dan berair, tidak layak makan. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-02-06T05:57:43+00:00
+143,117,18,Washington Red Delicious Apples,,1,"Parah banget, hampir semua apel merah washington memar parah dan baunya sudah asam. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-02-07T03:57:27+00:00
+144,151,8,Santang Honey Mandarins,,5,"Mantap jiwa, jeruk santang madu segar semua tanpa ada yang busuk sedikit pun. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-02-07T10:57:03+00:00
+145,173,2,Red Dragon Fruit,,3,"Pengiriman agak lama jadi sebagian buah naga merah sedikit lembek, untung rasanya masih lumayan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-02-07T12:20:01+00:00
+146,130,15,Mixed Berry Breakfast Box,,4,"Rasa paket mix berry manis segar, pengiriman lumayan cepat sampai rumah. Harga cukup terjangkau untuk kualitas seperti ini.",2026-02-09T00:52:43+00:00
+147,155,4,Honey Pineapple Subang,,4,"Rasa nanas madu subang manis segar, pengiriman lumayan cepat sampai rumah. Secara umum oke dan memuaskan.",2026-02-09T04:43:39+00:00
+148,167,9,California Yellow Lemons,,4,"Lemon californianya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Packaging sudah cukup rapi dan aman.",2026-02-09T09:59:48+00:00
+149,163,9,California Yellow Lemons,,5,"Recommended banget! Lemon californianya renyah, juicy, dan pengemasan sangat rapi. Terima kasih penjual, pertahankan kualitasnya!",2026-02-09T17:26:56+00:00
+150,157,11,Lembang Highland Strawberries,,3,"Stroberi lembang sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-02-10T00:16:56+00:00
+151,140,24,Sweet Butter Avocado Mentega,,3,"Rasa alpukat mentega standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-02-10T07:00:22+00:00
+152,137,7,Sunkist Navel Oranges,,1,"Menyesal beli jeruk sunkist ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-02-10T08:51:02+00:00
+153,156,3,Cavendish Sunpride Banana,,4,Pisang cavendishnya segar dan rasanya manis enak. Next time mau coba pesan varian buah lainnya.,2026-02-10T09:00:56+00:00
+154,154,12,Jumbo Fresh Blueberries,,4,Secara keseluruhan blueberry jumbo bagus dan layak banget dibeli lagi. Next time mau coba pesan varian buah lainnya.,2026-02-11T17:20:53+00:00
+155,131,11,Lembang Highland Strawberries,,3,"Pengiriman agak lama jadi sebagian stroberi lembang sedikit lembek, untung rasanya masih lumayan. Lumayan untuk konsumsi harian.",2026-02-12T00:24:51+00:00
+156,179,8,Santang Honey Mandarins,,4,Pelayanan ramah dan jeruk santang madu datang dalam kondisi baik. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-02-12T04:02:01+00:00
+157,135,9,California Yellow Lemons,,5,"Sudah langganan pesan lemon california, selalu fresh, wangi, dan tidak ada yang memar. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-02-12T13:52:42+00:00
+158,165,12,Jumbo Fresh Blueberries,,5,"Recommended banget! Blueberry jumbonya renyah, juicy, dan pengemasan sangat rapi. Kurir ramah dan pengiriman tepat waktu.",2026-02-12T18:30:43+00:00
+159,152,19,Golden Sweet Pears,,3,"Kualitas pir golden biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Lumayan untuk konsumsi harian.",2026-02-12T18:46:26+00:00
+160,123,8,Santang Honey Mandarins,,3,"Jeruk santang madunya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Lumayan untuk konsumsi harian.",2026-02-12T21:17:15+00:00
+161,175,24,Sweet Butter Avocado Mentega,,4,"Lumayan puas dengan alpukat mentega ini, manisnya pas dan tidak mengecewakan. Harga cukup terjangkau untuk kualitas seperti ini.",2026-02-13T11:41:31+00:00
+162,136,24,Sweet Butter Avocado Mentega,,5,Pengiriman super cepat dan alpukat mentega diterima dalam kondisi dingin dan segar. Pengemasan rapi pakai kardus tebal dan bubble wrap.,2026-02-14T16:23:03+00:00
+163,133,2,Red Dragon Fruit,,3,"Pengiriman agak lama jadi sebagian buah naga merah sedikit lembek, untung rasanya masih lumayan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-02-14T16:55:03+00:00
+164,194,15,Mixed Berry Breakfast Box,,4,"Kualitas paket mix berry cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-02-15T04:01:33+00:00
+165,161,21,Autumn Crisp Seedless Grapes,,1,"Parah banget, hampir semua anggur hijau tanpa biji memar parah dan baunya sudah asam. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-02-15T13:39:29+00:00
+166,161,13,Fresh Red Raspberries,,3,"Tidak buruk tapi juga tidak spesial, raspberry merah masih bisa dinikmati kalau dibuat jus. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-02-15T13:49:31+00:00
+167,101,19,Golden Sweet Pears,,4,"Rasa pir golden manis segar, pengiriman lumayan cepat sampai rumah. Packaging sudah cukup rapi dan aman.",2026-02-16T09:24:53+00:00
+168,135,19,Golden Sweet Pears,,2,Pengemasan kurang tebal sehingga pir golden tergencet dan beberapa bagian mulai berair. Harap lebih selektif memilih buah yang masih fresh.,2026-02-18T10:58:23+00:00
+169,116,7,Sunkist Navel Oranges,,4,Jeruk sunkistnya segar dan rasanya manis enak. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-02-18T14:47:08+00:00
+170,115,11,Lembang Highland Strawberries,,5,"Harga sepadan dengan kualitas, stroberi lembang manis banget dan cocok untuk jus maupun dimakan langsung. Cocok banget buat sarapan sehat setiap hari.",2026-02-18T17:37:37+00:00
+171,148,11,Lembang Highland Strawberries,,2,Pengemasan kurang tebal sehingga stroberi lembang tergencet dan beberapa bagian mulai berair. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-02-18T17:38:34+00:00
+172,152,12,Jumbo Fresh Blueberries,,4,"Buah blueberry jumbo masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-02-19T01:24:19+00:00
+173,165,14,Sweet Blackberries,,4,"Lumayan puas dengan blackberry ini, manisnya pas dan tidak mengecewakan. Packaging sudah cukup rapi dan aman.",2026-02-19T03:43:00+00:00
+174,110,21,Autumn Crisp Seedless Grapes,,5,"Rasa anggur hijau tanpa biji luar biasa manis alami, keluarga di rumah suka banget. Worth it banget dengan harganya.",2026-02-19T12:54:22+00:00
+175,187,1,Harumanis Mango,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan mangga harumanis masih kurang konsisten. Lumayan untuk konsumsi harian.",2026-02-19T16:58:27+00:00
+176,102,12,Jumbo Fresh Blueberries,,3,"Sebagian blueberry jumbo segar, sebagian lagi kulitnya agak kusam. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-02-20T06:50:34+00:00
+177,106,8,Santang Honey Mandarins,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan jeruk santang madu masih kurang konsisten. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-02-20T08:19:18+00:00
+178,175,20,Packham Green Pears,,5,"Mantap jiwa, pir packham segar semua tanpa ada yang busuk sedikit pun. Cocok banget buat sarapan sehat setiap hari.",2026-02-21T01:17:39+00:00
+179,183,24,Sweet Butter Avocado Mentega,,3,"Pengiriman agak lama jadi sebagian alpukat mentega sedikit lembek, untung rasanya masih lumayan. Lumayan untuk konsumsi harian.",2026-02-21T02:42:55+00:00
+180,144,22,Seedless Red Watermelon,,1,"Pelayanan kurang responsif padahal semangka merah tanpa biji yang dikirim sudah bonyok dan berjamur. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-02-21T03:31:32+00:00
+181,139,21,Autumn Crisp Seedless Grapes,,5,"Recommended banget! Anggur hijau tanpa bijinya renyah, juicy, dan pengemasan sangat rapi. Cocok banget buat sarapan sehat setiap hari.",2026-02-21T08:16:30+00:00
+182,137,24,Sweet Butter Avocado Mentega,,5,"Sudah langganan pesan alpukat mentega, selalu fresh, wangi, dan tidak ada yang memar. Kurir ramah dan pengiriman tepat waktu.",2026-02-21T14:39:37+00:00
+183,167,13,Fresh Red Raspberries,,5,"Rasa raspberry merah luar biasa manis alami, keluarga di rumah suka banget. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-02-22T13:24:10+00:00
+184,155,11,Lembang Highland Strawberries,,5,"Sudah langganan pesan stroberi lembang, selalu fresh, wangi, dan tidak ada yang memar. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-02-22T14:55:23+00:00
+185,118,12,Jumbo Fresh Blueberries,,5,"Sangat puas beli blueberry jumbo di sini, kualitasnya premium dan daging buahnya tebal. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-02-23T08:31:13+00:00
+186,125,23,Japanese Rock Melon,,4,Pelayanan ramah dan rock melon jepang datang dalam kondisi baik. Harga cukup terjangkau untuk kualitas seperti ini.,2026-02-24T12:58:30+00:00
+187,118,17,Malang Green Apples,,1,"Parah banget, hampir semua apel malang memar parah dan baunya sudah asam. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-02-24T15:25:43+00:00
+188,149,1,Harumanis Mango,,2,"Kualitas mangga harumanis menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Kurang sepadan dengan harga yang dibayarkan.",2026-02-25T07:14:43+00:00
+189,122,17,Malang Green Apples,,2,"Kualitas apel malang menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Agak kapok kalau kualitasnya seperti ini terus.",2026-02-26T14:16:36+00:00
+190,125,13,Fresh Red Raspberries,,4,"Raspberry merahnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Packaging sudah cukup rapi dan aman.",2026-02-27T03:25:14+00:00
+191,180,16,Sweet Fuji Apples,,5,"Sudah langganan pesan apel fuji, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-02-27T07:48:03+00:00
+192,168,5,California Sweet Papaya,,5,"Rasa pepaya california luar biasa manis alami, keluarga di rumah suka banget. Kurir ramah dan pengiriman tepat waktu.",2026-02-27T13:25:00+00:00
+193,173,16,Sweet Fuji Apples,,5,"Recommended banget! Apel fujinya renyah, juicy, dan pengemasan sangat rapi. Kurir ramah dan pengiriman tepat waktu.",2026-02-27T13:49:43+00:00
+194,107,1,Harumanis Mango,,4,"Kualitas mangga harumanis cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Packaging sudah cukup rapi dan aman.",2026-02-27T17:11:00+00:00
+195,102,6,Valencia Sweet Oranges,,4,"Rasa jeruk valencia manis segar, pengiriman lumayan cepat sampai rumah. Next time mau coba pesan varian buah lainnya.",2026-02-27T20:48:01+00:00
+196,176,20,Packham Green Pears,,3,"Sebagian pir packham segar, sebagian lagi kulitnya agak kusam. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-02-28T20:40:37+00:00
+197,121,23,Japanese Rock Melon,,3,"Rasa rock melon jepang standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Lumayan untuk konsumsi harian.",2026-02-28T23:13:38+00:00
+198,198,6,Valencia Sweet Oranges,,5,"Mantap jiwa, jeruk valencia segar semua tanpa ada yang busuk sedikit pun. Bakal jadi toko buah langganan.",2026-03-01T15:28:47+00:00
+199,105,1,Harumanis Mango,,5,"Mantap jiwa, mangga harumanis segar semua tanpa ada yang busuk sedikit pun. Pasti bakal repeat order lagi.",2026-03-01T22:43:46+00:00
+200,171,21,Autumn Crisp Seedless Grapes,,4,"Buah anggur hijau tanpa biji masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Next time mau coba pesan varian buah lainnya.",2026-03-02T05:55:27+00:00
+201,148,14,Sweet Blackberries,,2,"Kualitas blackberry menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-03-02T09:43:57+00:00
+202,132,4,Honey Pineapple Subang,,5,"Baru pertama kali order nanas madu subang dan langsung jatuh cinta, rasanya mantap sekali. Terima kasih penjual, pertahankan kualitasnya!",2026-03-02T17:42:31+00:00
+203,193,5,California Sweet Papaya,,5,"Harga sepadan dengan kualitas, pepaya california manis banget dan cocok untuk jus maupun dimakan langsung. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-03-02T17:57:59+00:00
+204,121,17,Malang Green Apples,,4,Apel malangnya segar dan rasanya manis enak. Next time mau coba pesan varian buah lainnya.,2026-03-02T18:19:46+00:00
+205,113,24,Sweet Butter Avocado Mentega,,1,"Sangat kecewa, alpukat mentega datang dalam kondisi busuk dan berair, tidak layak makan. Tolong sangat diperhatikan kontrol kualitasnya.",2026-03-03T06:40:38+00:00
+206,109,23,Japanese Rock Melon,,5,"Sangat puas beli rock melon jepang di sini, kualitasnya premium dan daging buahnya tebal. Worth it banget dengan harganya.",2026-03-04T08:19:23+00:00
+207,164,5,California Sweet Papaya,,1,"Pelayanan kurang responsif padahal pepaya california yang dikirim sudah bonyok dan berjamur. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-03-04T11:41:30+00:00
+208,185,1,Harumanis Mango,,5,"Recommended banget! Mangga harumanisnya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-03-04T12:25:52+00:00
+209,104,10,Fresh Organic Key Limes,,3,"Pengiriman agak lama jadi sebagian jeruk nipis organik sedikit lembek, untung rasanya masih lumayan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-03-04T21:50:28+00:00
+210,182,5,California Sweet Papaya,,5,Pengiriman super cepat dan pepaya california diterima dalam kondisi dingin dan segar. Cocok banget buat sarapan sehat setiap hari.,2026-03-05T04:28:08+00:00
+211,160,21,Autumn Crisp Seedless Grapes,,1,"Sangat kecewa, anggur hijau tanpa biji datang dalam kondisi busuk dan berair, tidak layak makan. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-03-05T13:26:08+00:00
+212,168,19,Golden Sweet Pears,,4,Pir goldennya segar dan rasanya manis enak. Next time mau coba pesan varian buah lainnya.,2026-03-06T13:41:05+00:00
+213,148,6,Valencia Sweet Oranges,,3,"Tidak buruk tapi juga tidak spesial, jeruk valencia masih bisa dinikmati kalau dibuat jus. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-03-07T05:24:19+00:00
+214,137,12,Jumbo Fresh Blueberries,,5,"Recommended banget! Blueberry jumbonya renyah, juicy, dan pengemasan sangat rapi. Worth it banget dengan harganya.",2026-03-08T02:22:46+00:00
+215,114,22,Seedless Red Watermelon,,3,"Kualitas semangka merah tanpa biji biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-03-08T14:07:06+00:00
+216,164,21,Autumn Crisp Seedless Grapes,,2,"Kondisi anggur hijau tanpa biji kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-03-08T15:47:26+00:00
+217,176,15,Mixed Berry Breakfast Box,,4,Paket mix berrynya segar dan rasanya manis enak. Harga cukup terjangkau untuk kualitas seperti ini.,2026-03-09T09:46:47+00:00
+218,127,13,Fresh Red Raspberries,,4,Pelayanan ramah dan raspberry merah datang dalam kondisi baik. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-03-09T23:15:57+00:00
+219,186,14,Sweet Blackberries,,2,"Kualitas blackberry menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Agak kapok kalau kualitasnya seperti ini terus.",2026-03-10T02:30:41+00:00
+220,155,5,California Sweet Papaya,,4,Secara keseluruhan pepaya california bagus dan layak banget dibeli lagi. Harga cukup terjangkau untuk kualitas seperti ini.,2026-03-10T08:02:16+00:00
+221,163,19,Golden Sweet Pears,,5,"Recommended banget! Pir goldennya renyah, juicy, dan pengemasan sangat rapi. Terima kasih penjual, pertahankan kualitasnya!",2026-03-10T10:02:29+00:00
+222,156,16,Sweet Fuji Apples,,4,"Buah apel fuji masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Packaging sudah cukup rapi dan aman.",2026-03-10T17:24:08+00:00
+223,128,15,Mixed Berry Breakfast Box,,5,"Rasa paket mix berry luar biasa manis alami, keluarga di rumah suka banget. Pasti bakal repeat order lagi.",2026-03-10T18:07:31+00:00
+224,165,23,Japanese Rock Melon,,5,"Baru pertama kali order rock melon jepang dan langsung jatuh cinta, rasanya mantap sekali. Cocok banget buat sarapan sehat setiap hari.",2026-03-10T22:57:46+00:00
+225,105,15,Mixed Berry Breakfast Box,,2,"Kualitas paket mix berry menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Kurang sepadan dengan harga yang dibayarkan.",2026-03-11T02:54:12+00:00
+226,119,13,Fresh Red Raspberries,,5,"Mantap jiwa, raspberry merah segar semua tanpa ada yang busuk sedikit pun. Worth it banget dengan harganya.",2026-03-11T09:20:13+00:00
+227,191,2,Red Dragon Fruit,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan buah naga merah masih kurang konsisten. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-03-11T11:59:38+00:00
+228,148,24,Sweet Butter Avocado Mentega,,5,"Sangat puas beli alpukat mentega di sini, kualitasnya premium dan daging buahnya tebal. Kurir ramah dan pengiriman tepat waktu.",2026-03-11T16:59:43+00:00
+229,193,17,Malang Green Apples,,2,Apel malangnya banyak yang belum matang dan terasa asam sekali. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-03-12T02:47:54+00:00
+230,109,14,Sweet Blackberries,,4,"Buah blackberry masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-03-12T08:54:03+00:00
+231,182,16,Sweet Fuji Apples,,5,"Mantap jiwa, apel fuji segar semua tanpa ada yang busuk sedikit pun. Anak-anak di rumah doyan banget.",2026-03-12T14:01:53+00:00
+232,182,20,Packham Green Pears,,1,Pengiriman sangat lambat sampai pir packham rusak semua di dalam dus. Sangat merugikan pembeli kalau barang rusak tetap dikirim.,2026-03-13T01:15:37+00:00
+233,109,24,Sweet Butter Avocado Mentega,,3,"Tidak buruk tapi juga tidak spesial, alpukat mentega masih bisa dinikmati kalau dibuat jus. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-03-13T03:04:31+00:00
+234,118,14,Sweet Blackberries,,4,"Blackberrynya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Next time mau coba pesan varian buah lainnya.",2026-03-13T16:21:04+00:00
+235,194,5,California Sweet Papaya,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan pepaya california masih kurang konsisten. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-03-13T16:26:50+00:00
+236,101,2,Red Dragon Fruit,,5,"Harga sepadan dengan kualitas, buah naga merah manis banget dan cocok untuk jus maupun dimakan langsung. Anak-anak di rumah doyan banget.",2026-03-13T21:53:27+00:00
+237,119,17,Malang Green Apples,,3,"Rasa apel malang standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-03-13T22:38:35+00:00
+238,119,19,Golden Sweet Pears,,3,"Pir golden sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-03-14T11:17:21+00:00
+239,186,24,Sweet Butter Avocado Mentega,,4,Alpukat menteganya segar dan rasanya manis enak. Next time mau coba pesan varian buah lainnya.,2026-03-14T12:48:44+00:00
+240,123,2,Red Dragon Fruit,,5,"Kualitas buah naga merah benar-benar top, ukuran besar dan matang merata. Worth it banget dengan harganya.",2026-03-14T20:55:38+00:00
+241,133,9,California Yellow Lemons,,3,"Pengiriman agak lama jadi sebagian lemon california sedikit lembek, untung rasanya masih lumayan. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-03-15T00:44:52+00:00
+242,161,11,Lembang Highland Strawberries,,2,Pengemasan kurang tebal sehingga stroberi lembang tergencet dan beberapa bagian mulai berair. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-03-15T10:29:07+00:00
+243,175,9,California Yellow Lemons,,4,"Lumayan puas dengan lemon california ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2026-03-16T01:42:10+00:00
+244,129,16,Sweet Fuji Apples,,4,"Kualitas apel fuji cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Packaging sudah cukup rapi dan aman.",2026-03-16T02:20:32+00:00
+245,107,17,Malang Green Apples,,5,"Baru pertama kali order apel malang dan langsung jatuh cinta, rasanya mantap sekali. Bakal jadi toko buah langganan.",2026-03-16T16:35:12+00:00
+246,140,8,Santang Honey Mandarins,,5,Pengiriman super cepat dan jeruk santang madu diterima dalam kondisi dingin dan segar. Pasti bakal repeat order lagi.,2026-03-16T20:09:13+00:00
+247,130,19,Golden Sweet Pears,,5,"Baru pertama kali order pir golden dan langsung jatuh cinta, rasanya mantap sekali. Pasti bakal repeat order lagi.",2026-03-17T01:29:24+00:00
+248,195,15,Mixed Berry Breakfast Box,,4,"Buah paket mix berry masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Harga cukup terjangkau untuk kualitas seperti ini.",2026-03-17T04:50:54+00:00
+249,103,17,Malang Green Apples,,5,Pengiriman super cepat dan apel malang diterima dalam kondisi dingin dan segar. Anak-anak di rumah doyan banget.,2026-03-17T16:25:29+00:00
+250,178,2,Red Dragon Fruit,,5,"Sudah langganan pesan buah naga merah, selalu fresh, wangi, dan tidak ada yang memar. Cocok banget buat sarapan sehat setiap hari.",2026-03-18T13:18:45+00:00
+251,141,23,Japanese Rock Melon,,5,"Mantap jiwa, rock melon jepang segar semua tanpa ada yang busuk sedikit pun. Terima kasih penjual, pertahankan kualitasnya!",2026-03-19T03:59:42+00:00
+252,194,3,Cavendish Sunpride Banana,,4,"Lumayan puas dengan pisang cavendish ini, manisnya pas dan tidak mengecewakan. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-03-19T04:44:23+00:00
+253,183,4,Honey Pineapple Subang,,5,"Sudah langganan pesan nanas madu subang, selalu fresh, wangi, dan tidak ada yang memar. Terima kasih penjual, pertahankan kualitasnya!",2026-03-19T09:57:52+00:00
+254,126,16,Sweet Fuji Apples,,5,"Baru pertama kali order apel fuji dan langsung jatuh cinta, rasanya mantap sekali. Pasti bakal repeat order lagi.",2026-03-19T11:47:07+00:00
+255,167,1,Harumanis Mango,,5,"Sangat puas beli mangga harumanis di sini, kualitasnya premium dan daging buahnya tebal. Bakal jadi toko buah langganan.",2026-03-20T01:45:58+00:00
+256,158,4,Honey Pineapple Subang,,3,"Pengiriman agak lama jadi sebagian nanas madu subang sedikit lembek, untung rasanya masih lumayan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-03-20T22:59:11+00:00
+257,199,6,Valencia Sweet Oranges,,5,"Rasa jeruk valencia luar biasa manis alami, keluarga di rumah suka banget. Terima kasih penjual, pertahankan kualitasnya!",2026-03-21T01:08:14+00:00
+258,156,17,Malang Green Apples,,3,"Tidak buruk tapi juga tidak spesial, apel malang masih bisa dinikmati kalau dibuat jus. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-03-22T11:33:39+00:00
+259,153,19,Golden Sweet Pears,,2,"Kondisi pir golden kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Agak kapok kalau kualitasnya seperti ini terus.",2026-03-23T03:59:30+00:00
+260,170,1,Harumanis Mango,,5,"Recommended banget! Mangga harumanisnya renyah, juicy, dan pengemasan sangat rapi. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-03-23T15:17:43+00:00
+261,139,22,Seedless Red Watermelon,,3,"Tidak buruk tapi juga tidak spesial, semangka merah tanpa biji masih bisa dinikmati kalau dibuat jus. Lumayan untuk konsumsi harian.",2026-03-25T19:19:09+00:00
+262,143,3,Cavendish Sunpride Banana,,3,"Tidak buruk tapi juga tidak spesial, pisang cavendish masih bisa dinikmati kalau dibuat jus. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-03-26T16:57:16+00:00
+263,200,24,Sweet Butter Avocado Mentega,,2,"Kualitas alpukat mentega menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Harap lebih selektif memilih buah yang masih fresh.",2026-03-26T22:50:51+00:00
+264,195,13,Fresh Red Raspberries,,4,"Lumayan puas dengan raspberry merah ini, manisnya pas dan tidak mengecewakan. Harga cukup terjangkau untuk kualitas seperti ini.",2026-03-28T02:33:40+00:00
+265,200,9,California Yellow Lemons,,4,Pelayanan ramah dan lemon california datang dalam kondisi baik. Packaging sudah cukup rapi dan aman.,2026-03-28T10:19:41+00:00
+266,189,24,Sweet Butter Avocado Mentega,,2,Pengemasan kurang tebal sehingga alpukat mentega tergencet dan beberapa bagian mulai berair. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-03-29T06:12:44+00:00
+267,198,20,Packham Green Pears,,5,"Recommended banget! Pir packhamnya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-03-29T06:53:22+00:00
+268,134,6,Valencia Sweet Oranges,,3,"Pengiriman agak lama jadi sebagian jeruk valencia sedikit lembek, untung rasanya masih lumayan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-03-29T07:39:17+00:00
+269,191,19,Golden Sweet Pears,,1,"Menyesal beli pir golden ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Kecewa berat, padahal belinya untuk acara keluarga.",2026-03-29T09:00:07+00:00
+270,124,13,Fresh Red Raspberries,,4,"Kualitas raspberry merah cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Next time mau coba pesan varian buah lainnya.",2026-03-30T06:48:49+00:00
+271,116,21,Autumn Crisp Seedless Grapes,,5,"Harga sepadan dengan kualitas, anggur hijau tanpa biji manis banget dan cocok untuk jus maupun dimakan langsung. Bakal jadi toko buah langganan.",2026-03-30T10:13:04+00:00
+272,162,2,Red Dragon Fruit,,5,"Rasa buah naga merah luar biasa manis alami, keluarga di rumah suka banget. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-03-30T13:30:38+00:00
+273,176,13,Fresh Red Raspberries,,5,"Baru pertama kali order raspberry merah dan langsung jatuh cinta, rasanya mantap sekali. Cocok banget buat sarapan sehat setiap hari.",2026-03-30T22:53:18+00:00
+274,141,14,Sweet Blackberries,,4,"Rasa blackberry manis segar, pengiriman lumayan cepat sampai rumah. Secara umum oke dan memuaskan.",2026-03-31T04:36:07+00:00
+275,177,2,Red Dragon Fruit,,5,Pengiriman super cepat dan buah naga merah diterima dalam kondisi dingin dan segar. Bakal jadi toko buah langganan.,2026-03-31T09:16:04+00:00
+276,138,17,Malang Green Apples,,5,Apel malangnya manis banget dan masih segar pas sampai. Bakal jadi toko buah langganan.,2026-03-31T19:46:40+00:00
+277,146,10,Fresh Organic Key Limes,,4,Jeruk nipis organiknya segar dan rasanya manis enak. Secara umum oke dan memuaskan.,2026-04-02T01:04:13+00:00
+278,117,4,Honey Pineapple Subang,,5,Pengiriman super cepat dan nanas madu subang diterima dalam kondisi dingin dan segar. Pasti bakal repeat order lagi.,2026-04-02T18:54:50+00:00
+279,188,14,Sweet Blackberries,,5,"Kualitas blackberry benar-benar top, ukuran besar dan matang merata. Bakal jadi toko buah langganan.",2026-04-02T21:59:42+00:00
+280,172,15,Mixed Berry Breakfast Box,,4,"Rasa paket mix berry manis segar, pengiriman lumayan cepat sampai rumah. Next time mau coba pesan varian buah lainnya.",2026-04-03T07:08:21+00:00
+281,101,14,Sweet Blackberries,,5,"Recommended banget! Blackberrynya renyah, juicy, dan pengemasan sangat rapi. Anak-anak di rumah doyan banget.",2026-04-03T14:34:02+00:00
+282,152,13,Fresh Red Raspberries,,3,"Pengiriman agak lama jadi sebagian raspberry merah sedikit lembek, untung rasanya masih lumayan. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-04-04T10:04:57+00:00
+283,175,3,Cavendish Sunpride Banana,,5,"Recommended banget! Pisang cavendishnya renyah, juicy, dan pengemasan sangat rapi. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-04-04T17:25:00+00:00
+284,141,9,California Yellow Lemons,,4,Pelayanan ramah dan lemon california datang dalam kondisi baik. Next time mau coba pesan varian buah lainnya.,2026-04-05T12:46:06+00:00
+285,169,14,Sweet Blackberries,,5,"Baru pertama kali order blackberry dan langsung jatuh cinta, rasanya mantap sekali. Bakal jadi toko buah langganan.",2026-04-05T19:43:22+00:00
+286,192,18,Washington Red Delicious Apples,,2,"Kualitas apel merah washington menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-04-06T12:12:42+00:00
+287,147,24,Sweet Butter Avocado Mentega,,5,Pengiriman super cepat dan alpukat mentega diterima dalam kondisi dingin dan segar. Bakal jadi toko buah langganan.,2026-04-06T19:25:37+00:00
+288,181,1,Harumanis Mango,,4,Mangga harumanisnya segar dan rasanya manis enak. Secara umum oke dan memuaskan.,2026-04-07T01:14:15+00:00
+289,102,21,Autumn Crisp Seedless Grapes,,2,Pengemasan kurang tebal sehingga anggur hijau tanpa biji tergencet dan beberapa bagian mulai berair. Agak kapok kalau kualitasnya seperti ini terus.,2026-04-07T04:26:18+00:00
+290,103,20,Packham Green Pears,,3,"Pir packhamnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Lumayan untuk konsumsi harian.",2026-04-07T04:46:03+00:00
+291,124,2,Red Dragon Fruit,,4,"Buah buah naga merah masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Harga cukup terjangkau untuk kualitas seperti ini.",2026-04-07T10:55:36+00:00
+292,151,20,Packham Green Pears,,5,"Baru pertama kali order pir packham dan langsung jatuh cinta, rasanya mantap sekali. Worth it banget dengan harganya.",2026-04-07T21:57:02+00:00
+293,113,11,Lembang Highland Strawberries,,4,"Buah stroberi lembang masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-04-08T02:13:23+00:00
+294,165,9,California Yellow Lemons,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan lemon california masih kurang konsisten. Lumayan untuk konsumsi harian.",2026-04-08T05:58:41+00:00
+295,178,9,California Yellow Lemons,,4,Lemon californianya segar dan rasanya manis enak. Secara umum oke dan memuaskan.,2026-04-08T22:12:42+00:00
+296,101,3,Cavendish Sunpride Banana,,2,Pengemasan kurang tebal sehingga pisang cavendish tergencet dan beberapa bagian mulai berair. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-04-09T04:53:06+00:00
+297,149,22,Seedless Red Watermelon,,5,Pengiriman super cepat dan semangka merah tanpa biji diterima dalam kondisi dingin dan segar. Pengemasan rapi pakai kardus tebal dan bubble wrap.,2026-04-09T06:53:12+00:00
+298,118,7,Sunkist Navel Oranges,,5,"Jeruk sunkistnya manis banget dan masih segar pas sampai. Terima kasih penjual, pertahankan kualitasnya!",2026-04-09T15:08:59+00:00
+299,136,13,Fresh Red Raspberries,,4,"Raspberry merahnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-04-10T09:49:10+00:00
+300,160,9,California Yellow Lemons,,4,"Kualitas lemon california cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Harga cukup terjangkau untuk kualitas seperti ini.",2026-04-10T14:22:18+00:00
+301,179,13,Fresh Red Raspberries,,5,"Sudah langganan pesan raspberry merah, selalu fresh, wangi, dan tidak ada yang memar. Worth it banget dengan harganya.",2026-04-11T05:54:38+00:00
+302,183,2,Red Dragon Fruit,,4,"Kualitas buah naga merah cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Packaging sudah cukup rapi dan aman.",2026-04-11T06:49:26+00:00
+303,183,14,Sweet Blackberries,,4,Secara keseluruhan blackberry bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-04-11T23:57:15+00:00
+304,121,24,Sweet Butter Avocado Mentega,,5,Pengiriman super cepat dan alpukat mentega diterima dalam kondisi dingin dan segar. Worth it banget dengan harganya.,2026-04-12T03:33:45+00:00
+305,124,14,Sweet Blackberries,,4,Pelayanan ramah dan blackberry datang dalam kondisi baik. Harga cukup terjangkau untuk kualitas seperti ini.,2026-04-12T10:24:13+00:00
+306,159,9,California Yellow Lemons,,3,"Rasa lemon california standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Lumayan untuk konsumsi harian.",2026-04-12T17:11:42+00:00
+307,135,17,Malang Green Apples,,4,Apel malangnya segar dan rasanya manis enak. Packaging sudah cukup rapi dan aman.,2026-04-12T23:28:27+00:00
+308,168,4,Honey Pineapple Subang,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan nanas madu subang masih kurang konsisten. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-04-13T15:17:08+00:00
+309,122,1,Harumanis Mango,,4,Pelayanan ramah dan mangga harumanis datang dalam kondisi baik. Secara umum oke dan memuaskan.,2026-04-13T17:29:32+00:00
+310,195,17,Malang Green Apples,,5,"Mantap jiwa, apel malang segar semua tanpa ada yang busuk sedikit pun. Anak-anak di rumah doyan banget.",2026-04-13T18:13:41+00:00
+311,125,3,Cavendish Sunpride Banana,,4,Pisang cavendishnya segar dan rasanya manis enak. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-04-13T22:56:12+00:00
+312,199,3,Cavendish Sunpride Banana,,4,Secara keseluruhan pisang cavendish bagus dan layak banget dibeli lagi. Harga cukup terjangkau untuk kualitas seperti ini.,2026-04-14T10:52:18+00:00
+313,104,24,Sweet Butter Avocado Mentega,,4,"Rasa alpukat mentega manis segar, pengiriman lumayan cepat sampai rumah. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-04-14T23:24:42+00:00
+314,179,2,Red Dragon Fruit,,3,"Kualitas buah naga merah biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-04-15T09:40:33+00:00
+315,187,24,Sweet Butter Avocado Mentega,,5,"Sudah langganan pesan alpukat mentega, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-04-15T14:46:51+00:00
+316,122,7,Sunkist Navel Oranges,,2,Sayang sekali ada beberapa jeruk sunkist yang sudah terlalu lembek dan hampir busuk. Harap lebih selektif memilih buah yang masih fresh.,2026-04-15T14:57:14+00:00
+317,128,4,Honey Pineapple Subang,,3,"Tidak buruk tapi juga tidak spesial, nanas madu subang masih bisa dinikmati kalau dibuat jus. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-04-15T16:10:29+00:00
+318,169,5,California Sweet Papaya,,2,"Kurang puas, berat pepaya california terasa kurang dan tampilannya tidak sesegar di foto. Harap lebih selektif memilih buah yang masih fresh.",2026-04-15T19:08:54+00:00
+319,131,10,Fresh Organic Key Limes,,5,"Kualitas jeruk nipis organik benar-benar top, ukuran besar dan matang merata. Pasti bakal repeat order lagi.",2026-04-16T09:46:48+00:00
+320,139,6,Valencia Sweet Oranges,,4,Secara keseluruhan jeruk valencia bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-04-16T22:02:38+00:00
+321,169,21,Autumn Crisp Seedless Grapes,,4,"Anggur hijau tanpa bijinya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-04-17T09:09:45+00:00
+322,124,15,Mixed Berry Breakfast Box,,1,"Menyesal beli paket mix berry ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Tolong sangat diperhatikan kontrol kualitasnya.",2026-04-17T09:25:17+00:00
+323,190,15,Mixed Berry Breakfast Box,,2,"Agak kecewa dengan paket mix berry kali ini, beberapa buah memar dan rasanya hambar. Harap lebih selektif memilih buah yang masih fresh.",2026-04-17T11:58:31+00:00
+324,115,12,Jumbo Fresh Blueberries,,5,"Baru pertama kali order blueberry jumbo dan langsung jatuh cinta, rasanya mantap sekali. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-04-17T15:33:45+00:00
+325,192,16,Sweet Fuji Apples,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan apel fuji masih kurang konsisten. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-04-18T01:07:09+00:00
+326,141,7,Sunkist Navel Oranges,,5,Jeruk sunkistnya manis banget dan masih segar pas sampai. Worth it banget dengan harganya.,2026-04-18T14:37:57+00:00
+327,186,22,Seedless Red Watermelon,,3,"Kualitas semangka merah tanpa biji biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Lumayan untuk konsumsi harian.",2026-04-19T06:18:31+00:00
+328,192,12,Jumbo Fresh Blueberries,,4,"Lumayan puas dengan blueberry jumbo ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2026-04-19T06:25:30+00:00
+329,198,1,Harumanis Mango,,2,Sayang sekali ada beberapa mangga harumanis yang sudah terlalu lembek dan hampir busuk. Agak kapok kalau kualitasnya seperti ini terus.,2026-04-19T07:10:58+00:00
+330,141,22,Seedless Red Watermelon,,5,"Baru pertama kali order semangka merah tanpa biji dan langsung jatuh cinta, rasanya mantap sekali. Cocok banget buat sarapan sehat setiap hari.",2026-04-19T07:47:41+00:00
+331,131,8,Santang Honey Mandarins,,5,Jeruk santang madunya manis banget dan masih segar pas sampai. Bakal jadi toko buah langganan.,2026-04-19T10:38:10+00:00
+332,103,3,Cavendish Sunpride Banana,,5,"Sangat puas beli pisang cavendish di sini, kualitasnya premium dan daging buahnya tebal. Anak-anak di rumah doyan banget.",2026-04-19T12:11:31+00:00
+333,155,17,Malang Green Apples,,2,"Kondisi apel malang kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Kurang sepadan dengan harga yang dibayarkan.",2026-04-19T18:11:34+00:00
+334,140,17,Malang Green Apples,,4,"Apel malangnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-04-20T07:20:31+00:00
+335,149,9,California Yellow Lemons,,2,"Kualitas lemon california menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Agak kapok kalau kualitasnya seperti ini terus.",2026-04-20T09:20:33+00:00
+336,150,14,Sweet Blackberries,,1,"Tidak sesuai harapan sama sekali, blackberry kering, hambar, dan banyak yang rusak. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-04-21T10:02:45+00:00
+337,188,3,Cavendish Sunpride Banana,,4,"Pisang cavendishnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Secara umum oke dan memuaskan.",2026-04-23T01:43:18+00:00
+338,170,13,Fresh Red Raspberries,,4,Raspberry merahnya segar dan rasanya manis enak. Next time mau coba pesan varian buah lainnya.,2026-04-23T06:21:50+00:00
+339,150,6,Valencia Sweet Oranges,,5,Jeruk valencianya manis banget dan masih segar pas sampai. Kurir ramah dan pengiriman tepat waktu.,2026-04-23T17:36:33+00:00
+340,174,16,Sweet Fuji Apples,,5,Apel fujinya manis banget dan masih segar pas sampai. Cocok banget buat sarapan sehat setiap hari.,2026-04-24T02:21:05+00:00
+341,109,8,Santang Honey Mandarins,,4,Secara keseluruhan jeruk santang madu bagus dan layak banget dibeli lagi. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-04-24T07:42:43+00:00
+342,116,5,California Sweet Papaya,,5,"Rasa pepaya california luar biasa manis alami, keluarga di rumah suka banget. Terima kasih penjual, pertahankan kualitasnya!",2026-04-24T12:31:42+00:00
+343,197,11,Lembang Highland Strawberries,,5,"Kualitas stroberi lembang benar-benar top, ukuran besar dan matang merata. Terima kasih penjual, pertahankan kualitasnya!",2026-04-25T10:09:23+00:00
+344,117,13,Fresh Red Raspberries,,5,"Kualitas raspberry merah benar-benar top, ukuran besar dan matang merata. Kurir ramah dan pengiriman tepat waktu.",2026-04-26T02:49:31+00:00
+345,175,4,Honey Pineapple Subang,,3,"Nanas madu subangnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-04-26T12:01:35+00:00
+346,117,11,Lembang Highland Strawberries,,3,"Sebagian stroberi lembang segar, sebagian lagi kulitnya agak kusam. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-04-26T12:53:11+00:00
+347,102,16,Sweet Fuji Apples,,4,"Kualitas apel fuji cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Secara umum oke dan memuaskan.",2026-04-27T06:47:08+00:00
+348,193,2,Red Dragon Fruit,,5,Buah naga merahnya manis banget dan masih segar pas sampai. Worth it banget dengan harganya.,2026-04-27T08:54:32+00:00
+349,104,2,Red Dragon Fruit,,3,"Buah naga merahnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Lumayan untuk konsumsi harian.",2026-04-27T17:03:25+00:00
+350,113,13,Fresh Red Raspberries,,2,"Kondisi raspberry merah kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Harap lebih selektif memilih buah yang masih fresh.",2026-04-28T01:13:20+00:00
+351,162,9,California Yellow Lemons,,1,"Parah banget, hampir semua lemon california memar parah dan baunya sudah asam. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-04-28T11:42:36+00:00
+352,124,17,Malang Green Apples,,3,"Apel malangnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Lumayan untuk konsumsi harian.",2026-04-28T11:58:32+00:00
+353,162,15,Mixed Berry Breakfast Box,,3,"Kualitas paket mix berry biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-04-28T13:42:26+00:00
+354,153,5,California Sweet Papaya,,5,"Kualitas pepaya california benar-benar top, ukuran besar dan matang merata. Kurir ramah dan pengiriman tepat waktu.",2026-04-28T18:13:52+00:00
+355,188,1,Harumanis Mango,,5,"Rasa mangga harumanis luar biasa manis alami, keluarga di rumah suka banget. Terima kasih penjual, pertahankan kualitasnya!",2026-04-28T23:54:48+00:00
+356,115,1,Harumanis Mango,,5,"Sudah langganan pesan mangga harumanis, selalu fresh, wangi, dan tidak ada yang memar. Pasti bakal repeat order lagi.",2026-04-29T10:18:34+00:00
+357,147,6,Valencia Sweet Oranges,,2,Pengemasan kurang tebal sehingga jeruk valencia tergencet dan beberapa bagian mulai berair. Harap lebih selektif memilih buah yang masih fresh.,2026-04-29T15:45:31+00:00
+358,137,20,Packham Green Pears,,2,"Agak kecewa dengan pir packham kali ini, beberapa buah memar dan rasanya hambar. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-04-30T00:46:30+00:00
+359,148,9,California Yellow Lemons,,5,"Baru pertama kali order lemon california dan langsung jatuh cinta, rasanya mantap sekali. Terima kasih penjual, pertahankan kualitasnya!",2026-04-30T07:08:39+00:00
+360,196,9,California Yellow Lemons,,3,"Sebagian lemon california segar, sebagian lagi kulitnya agak kusam. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-04-30T07:50:55+00:00
+361,149,18,Washington Red Delicious Apples,,1,"Tidak sesuai harapan sama sekali, apel merah washington kering, hambar, dan banyak yang rusak. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-04-30T08:16:08+00:00
+362,196,2,Red Dragon Fruit,,4,Pelayanan ramah dan buah naga merah datang dalam kondisi baik. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-04-30T09:15:02+00:00
+363,172,21,Autumn Crisp Seedless Grapes,,4,Anggur hijau tanpa bijinya segar dan rasanya manis enak. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-04-30T13:03:17+00:00
+364,185,11,Lembang Highland Strawberries,,5,"Sudah langganan pesan stroberi lembang, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-04-30T19:01:54+00:00
+365,177,7,Sunkist Navel Oranges,,4,"Lumayan puas dengan jeruk sunkist ini, manisnya pas dan tidak mengecewakan. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-05-01T00:02:44+00:00
+366,175,5,California Sweet Papaya,,2,Sayang sekali ada beberapa pepaya california yang sudah terlalu lembek dan hampir busuk. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-05-02T05:42:21+00:00
+367,105,13,Fresh Red Raspberries,,2,Pengemasan kurang tebal sehingga raspberry merah tergencet dan beberapa bagian mulai berair. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-05-02T08:47:44+00:00
+368,164,20,Packham Green Pears,,4,"Kualitas pir packham cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Packaging sudah cukup rapi dan aman.",2026-05-02T22:56:20+00:00
+369,101,22,Seedless Red Watermelon,,1,"Pengiriman sangat lambat sampai semangka merah tanpa biji rusak semua di dalam dus. Kecewa berat, padahal belinya untuk acara keluarga.",2026-05-03T03:14:58+00:00
+370,170,19,Golden Sweet Pears,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan pir golden masih kurang konsisten. Lumayan untuk konsumsi harian.",2026-05-03T05:32:04+00:00
+371,199,23,Japanese Rock Melon,,5,"Kualitas rock melon jepang benar-benar top, ukuran besar dan matang merata. Bakal jadi toko buah langganan.",2026-05-03T06:12:11+00:00
+372,145,11,Lembang Highland Strawberries,,2,"Kualitas stroberi lembang menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-05-03T06:35:19+00:00
+373,155,12,Jumbo Fresh Blueberries,,5,"Mantap jiwa, blueberry jumbo segar semua tanpa ada yang busuk sedikit pun. Pasti bakal repeat order lagi.",2026-05-03T15:08:12+00:00
+374,114,19,Golden Sweet Pears,,2,"Kurang puas, berat pir golden terasa kurang dan tampilannya tidak sesegar di foto. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-05-04T07:18:40+00:00
+375,135,24,Sweet Butter Avocado Mentega,,5,"Mantap jiwa, alpukat mentega segar semua tanpa ada yang busuk sedikit pun. Pasti bakal repeat order lagi.",2026-05-05T03:47:17+00:00
+376,191,23,Japanese Rock Melon,,2,Rock melon jepangnya banyak yang belum matang dan terasa asam sekali. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-05-05T16:06:29+00:00
+377,172,22,Seedless Red Watermelon,,2,Sayang sekali ada beberapa semangka merah tanpa biji yang sudah terlalu lembek dan hampir busuk. Kurang sepadan dengan harga yang dibayarkan.,2026-05-05T19:04:04+00:00
+378,186,19,Golden Sweet Pears,,5,Pir goldennya manis banget dan masih segar pas sampai. Worth it banget dengan harganya.,2026-05-06T10:19:35+00:00
+379,174,5,California Sweet Papaya,,5,"Kualitas pepaya california benar-benar top, ukuran besar dan matang merata. Worth it banget dengan harganya.",2026-05-06T20:43:16+00:00
+380,119,16,Sweet Fuji Apples,,2,Sayang sekali ada beberapa apel fuji yang sudah terlalu lembek dan hampir busuk. Agak kapok kalau kualitasnya seperti ini terus.,2026-05-08T01:55:36+00:00
+381,193,19,Golden Sweet Pears,,1,"Tidak sesuai harapan sama sekali, pir golden kering, hambar, dan banyak yang rusak. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-05-09T06:16:49+00:00
+382,102,5,California Sweet Papaya,,5,Pepaya californianya manis banget dan masih segar pas sampai. Anak-anak di rumah doyan banget.,2026-05-09T07:14:28+00:00
+383,145,3,Cavendish Sunpride Banana,,5,"Baru pertama kali order pisang cavendish dan langsung jatuh cinta, rasanya mantap sekali. Pasti bakal repeat order lagi.",2026-05-09T07:46:38+00:00
+384,172,16,Sweet Fuji Apples,,4,Secara keseluruhan apel fuji bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-05-09T14:41:48+00:00
+385,163,5,California Sweet Papaya,,1,"Sangat kecewa, pepaya california datang dalam kondisi busuk dan berair, tidak layak makan. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-05-09T21:37:07+00:00
+386,121,20,Packham Green Pears,,5,"Kualitas pir packham benar-benar top, ukuran besar dan matang merata. Anak-anak di rumah doyan banget.",2026-05-10T12:12:07+00:00
+387,117,17,Malang Green Apples,,4,Apel malangnya segar dan rasanya manis enak. Harga cukup terjangkau untuk kualitas seperti ini.,2026-05-11T12:08:05+00:00
+388,146,12,Jumbo Fresh Blueberries,,5,"Mantap jiwa, blueberry jumbo segar semua tanpa ada yang busuk sedikit pun. Terima kasih penjual, pertahankan kualitasnya!",2026-05-12T00:32:58+00:00
+389,163,12,Jumbo Fresh Blueberries,,5,"Baru pertama kali order blueberry jumbo dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-05-12T01:50:17+00:00
+390,187,10,Fresh Organic Key Limes,,5,"Sangat puas beli jeruk nipis organik di sini, kualitasnya premium dan daging buahnya tebal. Terima kasih penjual, pertahankan kualitasnya!",2026-05-12T04:17:13+00:00
+391,140,23,Japanese Rock Melon,,5,"Sangat puas beli rock melon jepang di sini, kualitasnya premium dan daging buahnya tebal. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-05-12T04:38:02+00:00
+392,114,23,Japanese Rock Melon,,2,"Kondisi rock melon jepang kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Agak kapok kalau kualitasnya seperti ini terus.",2026-05-13T07:46:49+00:00
+393,165,5,California Sweet Papaya,,5,"Mantap jiwa, pepaya california segar semua tanpa ada yang busuk sedikit pun. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-05-13T08:48:35+00:00
+394,181,9,California Yellow Lemons,,5,Lemon californianya manis banget dan masih segar pas sampai. Cocok banget buat sarapan sehat setiap hari.,2026-05-15T12:22:35+00:00
+395,189,13,Fresh Red Raspberries,,5,"Mantap jiwa, raspberry merah segar semua tanpa ada yang busuk sedikit pun. Anak-anak di rumah doyan banget.",2026-05-15T23:56:14+00:00
+396,175,11,Lembang Highland Strawberries,,4,"Stroberi lembangnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Next time mau coba pesan varian buah lainnya.",2026-05-16T08:19:25+00:00
+397,137,8,Santang Honey Mandarins,,5,Pengiriman super cepat dan jeruk santang madu diterima dalam kondisi dingin dan segar. Pengemasan rapi pakai kardus tebal dan bubble wrap.,2026-05-16T13:49:38+00:00
+398,139,1,Harumanis Mango,,4,"Buah mangga harumanis masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-05-16T16:30:10+00:00
+399,150,9,California Yellow Lemons,,4,"Kualitas lemon california cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Secara umum oke dan memuaskan.",2026-05-17T04:44:17+00:00
+400,196,11,Lembang Highland Strawberries,,1,"Parah banget, hampir semua stroberi lembang memar parah dan baunya sudah asam. Tolong sangat diperhatikan kontrol kualitasnya.",2026-05-17T07:54:12+00:00
+401,167,2,Red Dragon Fruit,,2,Buah naga merahnya banyak yang belum matang dan terasa asam sekali. Agak kapok kalau kualitasnya seperti ini terus.,2026-05-17T08:10:49+00:00
+402,188,19,Golden Sweet Pears,,5,"Rasa pir golden luar biasa manis alami, keluarga di rumah suka banget. Pasti bakal repeat order lagi.",2026-05-17T13:58:25+00:00
+403,146,2,Red Dragon Fruit,,4,"Lumayan puas dengan buah naga merah ini, manisnya pas dan tidak mengecewakan. Packaging sudah cukup rapi dan aman.",2026-05-17T14:29:30+00:00
+404,182,8,Santang Honey Mandarins,,5,"Sangat puas beli jeruk santang madu di sini, kualitasnya premium dan daging buahnya tebal. Pasti bakal repeat order lagi.",2026-05-17T19:49:23+00:00
+405,141,6,Valencia Sweet Oranges,,1,"Tidak sesuai harapan sama sekali, jeruk valencia kering, hambar, dan banyak yang rusak. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-05-18T00:37:00+00:00
+406,108,14,Sweet Blackberries,,5,Pengiriman super cepat dan blackberry diterima dalam kondisi dingin dan segar. Worth it banget dengan harganya.,2026-05-18T19:50:24+00:00
+407,177,19,Golden Sweet Pears,,5,"Baru pertama kali order pir golden dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-05-18T20:34:42+00:00
+408,194,11,Lembang Highland Strawberries,,3,"Pengiriman agak lama jadi sebagian stroberi lembang sedikit lembek, untung rasanya masih lumayan. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-05-18T22:20:26+00:00
+409,164,15,Mixed Berry Breakfast Box,,2,"Kurang puas, berat paket mix berry terasa kurang dan tampilannya tidak sesegar di foto. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-05-19T06:33:07+00:00
+410,105,3,Cavendish Sunpride Banana,,4,Pisang cavendishnya segar dan rasanya manis enak. Packaging sudah cukup rapi dan aman.,2026-05-19T12:28:57+00:00
+411,106,4,Honey Pineapple Subang,,4,"Rasa nanas madu subang manis segar, pengiriman lumayan cepat sampai rumah. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-05-19T22:26:17+00:00
+412,104,5,California Sweet Papaya,,5,"Mantap jiwa, pepaya california segar semua tanpa ada yang busuk sedikit pun. Bakal jadi toko buah langganan.",2026-05-20T10:01:54+00:00
+413,134,9,California Yellow Lemons,,2,"Kualitas lemon california menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Harap lebih selektif memilih buah yang masih fresh.",2026-05-20T13:34:10+00:00
+414,178,6,Valencia Sweet Oranges,,5,"Recommended banget! Jeruk valencianya renyah, juicy, dan pengemasan sangat rapi. Anak-anak di rumah doyan banget.",2026-05-20T15:57:01+00:00
+415,165,20,Packham Green Pears,,4,"Lumayan puas dengan pir packham ini, manisnya pas dan tidak mengecewakan. Harga cukup terjangkau untuk kualitas seperti ini.",2026-05-21T15:16:08+00:00
+416,136,4,Honey Pineapple Subang,,5,"Rasa nanas madu subang luar biasa manis alami, keluarga di rumah suka banget. Worth it banget dengan harganya.",2026-05-21T17:18:44+00:00
+417,156,20,Packham Green Pears,,5,"Sudah langganan pesan pir packham, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-05-21T18:05:49+00:00
+418,196,8,Santang Honey Mandarins,,5,"Harga sepadan dengan kualitas, jeruk santang madu manis banget dan cocok untuk jus maupun dimakan langsung. Terima kasih penjual, pertahankan kualitasnya!",2026-05-22T08:06:21+00:00
+419,134,5,California Sweet Papaya,,4,"Lumayan puas dengan pepaya california ini, manisnya pas dan tidak mengecewakan. Packaging sudah cukup rapi dan aman.",2026-05-22T11:07:47+00:00
+420,160,12,Jumbo Fresh Blueberries,,3,"Blueberry jumbo sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-05-22T21:52:20+00:00
+421,147,1,Harumanis Mango,,1,Pelayanan kurang responsif padahal mangga harumanis yang dikirim sudah bonyok dan berjamur. Sangat merugikan pembeli kalau barang rusak tetap dikirim.,2026-05-23T14:31:03+00:00
+422,111,18,Washington Red Delicious Apples,,4,"Apel merah washingtonnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Harga cukup terjangkau untuk kualitas seperti ini.",2026-05-23T20:14:03+00:00
+423,141,20,Packham Green Pears,,2,"Kualitas pir packham menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-05-23T21:51:49+00:00
+424,125,24,Sweet Butter Avocado Mentega,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan alpukat mentega masih kurang konsisten. Lumayan untuk konsumsi harian.",2026-05-24T17:13:38+00:00
+425,126,20,Packham Green Pears,,2,Pengemasan kurang tebal sehingga pir packham tergencet dan beberapa bagian mulai berair. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-05-24T20:22:47+00:00
+426,136,21,Autumn Crisp Seedless Grapes,,4,"Buah anggur hijau tanpa biji masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-05-24T20:59:14+00:00
+427,155,7,Sunkist Navel Oranges,,4,"Jeruk sunkistnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Harga cukup terjangkau untuk kualitas seperti ini.",2026-05-25T03:26:39+00:00
+428,160,2,Red Dragon Fruit,,3,"Rasa buah naga merah standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-05-25T06:45:45+00:00
+429,146,21,Autumn Crisp Seedless Grapes,,4,"Lumayan puas dengan anggur hijau tanpa biji ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2026-05-25T07:03:41+00:00
+430,136,11,Lembang Highland Strawberries,,4,Stroberi lembangnya segar dan rasanya manis enak. Harga cukup terjangkau untuk kualitas seperti ini.,2026-05-25T08:39:09+00:00
+431,130,6,Valencia Sweet Oranges,,4,"Buah jeruk valencia masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Packaging sudah cukup rapi dan aman.",2026-05-25T22:26:50+00:00
+432,164,23,Japanese Rock Melon,,5,"Sudah langganan pesan rock melon jepang, selalu fresh, wangi, dan tidak ada yang memar. Terima kasih penjual, pertahankan kualitasnya!",2026-05-26T09:29:26+00:00
+433,112,9,California Yellow Lemons,,2,"Kurang puas, berat lemon california terasa kurang dan tampilannya tidak sesegar di foto. Agak kapok kalau kualitasnya seperti ini terus.",2026-05-26T19:22:41+00:00
+434,153,20,Packham Green Pears,,3,"Pir packhamnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-05-27T12:51:56+00:00
+435,101,9,California Yellow Lemons,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan lemon california masih kurang konsisten. Lumayan untuk konsumsi harian.",2026-05-27T15:54:02+00:00
+436,159,20,Packham Green Pears,,4,Secara keseluruhan pir packham bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-05-27T17:33:18+00:00
+437,197,13,Fresh Red Raspberries,,5,"Mantap jiwa, raspberry merah segar semua tanpa ada yang busuk sedikit pun. Terima kasih penjual, pertahankan kualitasnya!",2026-05-28T04:04:09+00:00
+438,111,8,Santang Honey Mandarins,,5,"Sudah langganan pesan jeruk santang madu, selalu fresh, wangi, dan tidak ada yang memar. Pasti bakal repeat order lagi.",2026-05-28T13:13:21+00:00
+439,123,1,Harumanis Mango,,2,"Kondisi mangga harumanis kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Agak kapok kalau kualitasnya seperti ini terus.",2026-05-29T15:10:57+00:00
+440,154,19,Golden Sweet Pears,,5,Pengiriman super cepat dan pir golden diterima dalam kondisi dingin dan segar. Pasti bakal repeat order lagi.,2026-05-29T16:26:35+00:00
+441,161,24,Sweet Butter Avocado Mentega,,4,"Kualitas alpukat mentega cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Harga cukup terjangkau untuk kualitas seperti ini.",2026-05-30T00:07:18+00:00
+442,179,7,Sunkist Navel Oranges,,5,"Sangat puas beli jeruk sunkist di sini, kualitasnya premium dan daging buahnya tebal. Bakal jadi toko buah langganan.",2026-05-30T15:20:19+00:00
+443,120,11,Lembang Highland Strawberries,,4,"Stroberi lembangnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-05-31T03:52:11+00:00
+444,149,6,Valencia Sweet Oranges,,3,"Rasa jeruk valencia standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-06-01T07:41:34+00:00
+445,166,24,Sweet Butter Avocado Mentega,,4,"Buah alpukat mentega masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-06-01T15:44:37+00:00
+446,153,23,Japanese Rock Melon,,4,"Rasa rock melon jepang manis segar, pengiriman lumayan cepat sampai rumah. Secara umum oke dan memuaskan.",2026-06-01T16:58:25+00:00
+447,155,9,California Yellow Lemons,,2,"Kondisi lemon california kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Agak kapok kalau kualitasnya seperti ini terus.",2026-06-01T18:53:59+00:00
+448,197,18,Washington Red Delicious Apples,,1,"Menyesal beli apel merah washington ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Tolong sangat diperhatikan kontrol kualitasnya.",2026-06-01T23:04:56+00:00
+449,164,7,Sunkist Navel Oranges,,5,"Harga sepadan dengan kualitas, jeruk sunkist manis banget dan cocok untuk jus maupun dimakan langsung. Pasti bakal repeat order lagi.",2026-06-03T02:39:29+00:00
+450,140,11,Lembang Highland Strawberries,,3,"Pengiriman agak lama jadi sebagian stroberi lembang sedikit lembek, untung rasanya masih lumayan. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-06-03T06:35:16+00:00
+451,126,22,Seedless Red Watermelon,,5,"Baru pertama kali order semangka merah tanpa biji dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-06-03T10:11:33+00:00
+452,192,21,Autumn Crisp Seedless Grapes,,4,Secara keseluruhan anggur hijau tanpa biji bagus dan layak banget dibeli lagi. Harga cukup terjangkau untuk kualitas seperti ini.,2026-06-03T23:12:04+00:00
+453,170,10,Fresh Organic Key Limes,,2,"Kualitas jeruk nipis organik menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Agak kapok kalau kualitasnya seperti ini terus.",2026-06-04T07:00:13+00:00
+454,148,19,Golden Sweet Pears,,4,"Pir goldennya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Packaging sudah cukup rapi dan aman.",2026-06-04T20:27:57+00:00
+455,194,23,Japanese Rock Melon,,4,"Buah rock melon jepang masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-06-04T21:36:52+00:00
+456,175,21,Autumn Crisp Seedless Grapes,,5,"Recommended banget! Anggur hijau tanpa bijinya renyah, juicy, dan pengemasan sangat rapi. Cocok banget buat sarapan sehat setiap hari.",2026-06-04T21:53:23+00:00
+457,127,22,Seedless Red Watermelon,,3,"Kualitas semangka merah tanpa biji biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Lumayan untuk konsumsi harian.",2026-06-04T22:33:02+00:00
+458,168,12,Jumbo Fresh Blueberries,,5,"Baru pertama kali order blueberry jumbo dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-06-04T22:55:31+00:00
+459,102,1,Harumanis Mango,,3,"Mangga harumanis sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-06-05T06:42:32+00:00
+460,115,7,Sunkist Navel Oranges,,1,"Pengiriman sangat lambat sampai jeruk sunkist rusak semua di dalam dus. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-06-05T07:52:20+00:00
+461,143,1,Harumanis Mango,,4,Secara keseluruhan mangga harumanis bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-06-05T22:56:38+00:00
+462,145,16,Sweet Fuji Apples,,5,"Recommended banget! Apel fujinya renyah, juicy, dan pengemasan sangat rapi. Terima kasih penjual, pertahankan kualitasnya!",2026-06-06T07:30:01+00:00
+463,129,5,California Sweet Papaya,,4,"Buah pepaya california masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Harga cukup terjangkau untuk kualitas seperti ini.",2026-06-07T10:31:14+00:00
+464,127,5,California Sweet Papaya,,5,"Baru pertama kali order pepaya california dan langsung jatuh cinta, rasanya mantap sekali. Cocok banget buat sarapan sehat setiap hari.",2026-06-07T23:18:14+00:00
+465,101,18,Washington Red Delicious Apples,,5,Pengiriman super cepat dan apel merah washington diterima dalam kondisi dingin dan segar. Worth it banget dengan harganya.,2026-06-08T06:08:30+00:00
+466,164,3,Cavendish Sunpride Banana,,4,Secara keseluruhan pisang cavendish bagus dan layak banget dibeli lagi. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-06-08T08:18:26+00:00
+467,185,12,Jumbo Fresh Blueberries,,5,"Recommended banget! Blueberry jumbonya renyah, juicy, dan pengemasan sangat rapi. Anak-anak di rumah doyan banget.",2026-06-08T17:16:29+00:00
+468,137,22,Seedless Red Watermelon,,3,"Semangka merah tanpa bijinya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-06-08T21:35:49+00:00
+469,179,3,Cavendish Sunpride Banana,,5,"Rasa pisang cavendish luar biasa manis alami, keluarga di rumah suka banget. Cocok banget buat sarapan sehat setiap hari.",2026-06-09T08:07:45+00:00
+470,119,24,Sweet Butter Avocado Mentega,,5,Pengiriman super cepat dan alpukat mentega diterima dalam kondisi dingin dan segar. Anak-anak di rumah doyan banget.,2026-06-09T09:57:13+00:00
+471,134,12,Jumbo Fresh Blueberries,,1,"Pengiriman sangat lambat sampai blueberry jumbo rusak semua di dalam dus. Kecewa berat, padahal belinya untuk acara keluarga.",2026-06-09T11:29:15+00:00
+472,178,10,Fresh Organic Key Limes,,5,"Baru pertama kali order jeruk nipis organik dan langsung jatuh cinta, rasanya mantap sekali. Worth it banget dengan harganya.",2026-06-09T11:35:39+00:00
+473,195,4,Honey Pineapple Subang,,4,"Buah nanas madu subang masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Next time mau coba pesan varian buah lainnya.",2026-06-10T02:30:48+00:00
+474,185,15,Mixed Berry Breakfast Box,,4,Pelayanan ramah dan paket mix berry datang dalam kondisi baik. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-06-10T07:39:10+00:00
+475,189,1,Harumanis Mango,,5,"Mantap jiwa, mangga harumanis segar semua tanpa ada yang busuk sedikit pun. Worth it banget dengan harganya.",2026-06-11T03:28:47+00:00
+476,153,24,Sweet Butter Avocado Mentega,,3,"Rasa alpukat mentega standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Lumayan untuk konsumsi harian.",2026-06-11T14:27:26+00:00
+477,122,18,Washington Red Delicious Apples,,3,"Sebagian apel merah washington segar, sebagian lagi kulitnya agak kusam. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-06-11T14:34:40+00:00
+478,197,7,Sunkist Navel Oranges,,2,"Agak kecewa dengan jeruk sunkist kali ini, beberapa buah memar dan rasanya hambar. Kurang sepadan dengan harga yang dibayarkan.",2026-06-12T01:06:17+00:00
+479,154,6,Valencia Sweet Oranges,,3,"Sebagian jeruk valencia segar, sebagian lagi kulitnya agak kusam. Lumayan untuk konsumsi harian.",2026-06-12T04:41:38+00:00
+480,186,21,Autumn Crisp Seedless Grapes,,3,"Anggur hijau tanpa biji sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-06-12T06:16:22+00:00
+481,174,14,Sweet Blackberries,,5,"Pengiriman super cepat dan blackberry diterima dalam kondisi dingin dan segar. Terima kasih penjual, pertahankan kualitasnya!",2026-06-12T12:18:53+00:00
+482,127,14,Sweet Blackberries,,5,"Kualitas blackberry benar-benar top, ukuran besar dan matang merata. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-06-12T16:06:28+00:00
+483,152,9,California Yellow Lemons,,1,Pengiriman sangat lambat sampai lemon california rusak semua di dalam dus. Sangat merugikan pembeli kalau barang rusak tetap dikirim.,2026-06-13T17:43:00+00:00
+484,116,19,Golden Sweet Pears,,4,Pir goldennya segar dan rasanya manis enak. Packaging sudah cukup rapi dan aman.,2026-06-13T22:03:23+00:00
+485,126,3,Cavendish Sunpride Banana,,3,"Pisang cavendish sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-06-14T09:21:34+00:00
+486,138,11,Lembang Highland Strawberries,,5,"Rasa stroberi lembang luar biasa manis alami, keluarga di rumah suka banget. Anak-anak di rumah doyan banget.",2026-06-16T00:28:40+00:00
+487,135,6,Valencia Sweet Oranges,,4,"Buah jeruk valencia masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Next time mau coba pesan varian buah lainnya.",2026-06-16T02:53:01+00:00
+488,185,9,California Yellow Lemons,,1,"Menyesal beli lemon california ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-06-16T07:06:37+00:00
+489,173,15,Mixed Berry Breakfast Box,,2,"Kualitas paket mix berry menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-06-16T11:51:40+00:00
+490,106,12,Jumbo Fresh Blueberries,,4,Secara keseluruhan blueberry jumbo bagus dan layak banget dibeli lagi. Harga cukup terjangkau untuk kualitas seperti ini.,2026-06-16T17:41:33+00:00
+491,167,23,Japanese Rock Melon,,3,"Tidak buruk tapi juga tidak spesial, rock melon jepang masih bisa dinikmati kalau dibuat jus. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-06-16T20:03:48+00:00
+492,200,19,Golden Sweet Pears,,4,"Buah pir golden masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Secara umum oke dan memuaskan.",2026-06-17T04:26:25+00:00
+493,146,22,Seedless Red Watermelon,,5,"Recommended banget! Semangka merah tanpa bijinya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-06-17T05:08:23+00:00
+494,163,14,Sweet Blackberries,,5,"Mantap jiwa, blackberry segar semua tanpa ada yang busuk sedikit pun. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-06-17T21:34:24+00:00
+495,185,21,Autumn Crisp Seedless Grapes,,5,"Baru pertama kali order anggur hijau tanpa biji dan langsung jatuh cinta, rasanya mantap sekali. Kurir ramah dan pengiriman tepat waktu.",2026-06-18T03:52:20+00:00
+496,162,1,Harumanis Mango,,4,Pelayanan ramah dan mangga harumanis datang dalam kondisi baik. Packaging sudah cukup rapi dan aman.,2026-06-18T07:19:55+00:00
+497,106,6,Valencia Sweet Oranges,,4,"Kualitas jeruk valencia cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-06-19T15:31:41+00:00
+498,186,3,Cavendish Sunpride Banana,,4,"Lumayan puas dengan pisang cavendish ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2026-06-20T16:07:12+00:00
+499,135,3,Cavendish Sunpride Banana,,5,Pengiriman super cepat dan pisang cavendish diterima dalam kondisi dingin dan segar. Pengemasan rapi pakai kardus tebal dan bubble wrap.,2026-06-21T02:39:20+00:00
+500,197,24,Sweet Butter Avocado Mentega,,4,"Rasa alpukat mentega manis segar, pengiriman lumayan cepat sampai rumah. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-06-21T04:14:35+00:00
+501,154,10,Fresh Organic Key Limes,,1,"Tidak sesuai harapan sama sekali, jeruk nipis organik kering, hambar, dan banyak yang rusak. Kecewa berat, padahal belinya untuk acara keluarga.",2026-06-22T03:56:48+00:00
+502,141,17,Malang Green Apples,,3,"Rasa apel malang standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-06-22T12:50:46+00:00
+503,198,18,Washington Red Delicious Apples,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan apel merah washington masih kurang konsisten. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-06-22T16:57:29+00:00
+504,160,18,Washington Red Delicious Apples,,5,"Baru pertama kali order apel merah washington dan langsung jatuh cinta, rasanya mantap sekali. Pasti bakal repeat order lagi.",2026-06-23T00:22:01+00:00
+505,142,9,California Yellow Lemons,,5,"Pengiriman super cepat dan lemon california diterima dalam kondisi dingin dan segar. Terima kasih penjual, pertahankan kualitasnya!",2026-06-23T21:02:24+00:00
+506,140,14,Sweet Blackberries,,5,"Sudah langganan pesan blackberry, selalu fresh, wangi, dan tidak ada yang memar. Kurir ramah dan pengiriman tepat waktu.",2026-06-24T04:17:28+00:00
+507,122,23,Japanese Rock Melon,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan rock melon jepang masih kurang konsisten. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-06-24T06:02:48+00:00
+508,126,8,Santang Honey Mandarins,,5,"Kualitas jeruk santang madu benar-benar top, ukuran besar dan matang merata. Anak-anak di rumah doyan banget.",2026-06-24T18:09:12+00:00
+509,160,20,Packham Green Pears,,4,"Rasa pir packham manis segar, pengiriman lumayan cepat sampai rumah. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-06-25T01:17:23+00:00
+510,120,23,Japanese Rock Melon,,4,"Rock melon jepangnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Harga cukup terjangkau untuk kualitas seperti ini.",2026-06-25T05:20:31+00:00
+511,162,11,Lembang Highland Strawberries,,2,"Kualitas stroberi lembang menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Agak kapok kalau kualitasnya seperti ini terus.",2026-06-25T05:48:24+00:00
+512,133,18,Washington Red Delicious Apples,,5,"Recommended banget! Apel merah washingtonnya renyah, juicy, dan pengemasan sangat rapi. Worth it banget dengan harganya.",2026-06-25T10:14:15+00:00
+513,159,7,Sunkist Navel Oranges,,4,"Lumayan puas dengan jeruk sunkist ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2026-06-25T22:46:16+00:00
+514,162,21,Autumn Crisp Seedless Grapes,,4,Anggur hijau tanpa bijinya segar dan rasanya manis enak. Secara umum oke dan memuaskan.,2026-06-25T23:04:12+00:00
+515,130,5,California Sweet Papaya,,5,"Recommended banget! Pepaya californianya renyah, juicy, dan pengemasan sangat rapi. Cocok banget buat sarapan sehat setiap hari.",2026-06-26T05:32:20+00:00
+516,129,6,Valencia Sweet Oranges,,5,"Rasa jeruk valencia luar biasa manis alami, keluarga di rumah suka banget. Worth it banget dengan harganya.",2026-06-27T16:04:23+00:00
+517,135,12,Jumbo Fresh Blueberries,,4,"Buah blueberry jumbo masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-06-27T20:12:39+00:00
+518,114,9,California Yellow Lemons,,5,"Baru pertama kali order lemon california dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-06-28T01:00:48+00:00
+519,173,9,California Yellow Lemons,,4,Secara keseluruhan lemon california bagus dan layak banget dibeli lagi. Next time mau coba pesan varian buah lainnya.,2026-06-28T01:56:01+00:00
+520,124,10,Fresh Organic Key Limes,,5,"Sangat puas beli jeruk nipis organik di sini, kualitasnya premium dan daging buahnya tebal. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-06-28T19:44:20+00:00
+521,146,23,Japanese Rock Melon,,2,Rock melon jepangnya banyak yang belum matang dan terasa asam sekali. Agak kapok kalau kualitasnya seperti ini terus.,2026-06-28T20:22:08+00:00
+522,121,1,Harumanis Mango,,2,Sayang sekali ada beberapa mangga harumanis yang sudah terlalu lembek dan hampir busuk. Harap lebih selektif memilih buah yang masih fresh.,2026-06-29T11:56:49+00:00
+523,105,5,California Sweet Papaya,,1,"Sangat kecewa, pepaya california datang dalam kondisi busuk dan berair, tidak layak makan. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-06-29T13:01:30+00:00
+524,123,3,Cavendish Sunpride Banana,,4,Secara keseluruhan pisang cavendish bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-06-30T13:38:25+00:00
+525,199,21,Autumn Crisp Seedless Grapes,,5,"Harga sepadan dengan kualitas, anggur hijau tanpa biji manis banget dan cocok untuk jus maupun dimakan langsung. Bakal jadi toko buah langganan.",2026-06-30T22:51:50+00:00
+526,138,23,Japanese Rock Melon,,5,Pengiriman super cepat dan rock melon jepang diterima dalam kondisi dingin dan segar. Pengemasan rapi pakai kardus tebal dan bubble wrap.,2026-07-01T01:52:22+00:00
+527,187,4,Honey Pineapple Subang,,1,"Parah banget, hampir semua nanas madu subang memar parah dan baunya sudah asam. Kecewa berat, padahal belinya untuk acara keluarga.",2026-07-01T03:21:01+00:00
+528,132,19,Golden Sweet Pears,,4,Pelayanan ramah dan pir golden datang dalam kondisi baik. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-07-01T03:27:43+00:00
+529,133,14,Sweet Blackberries,,5,"Rasa blackberry luar biasa manis alami, keluarga di rumah suka banget. Terima kasih penjual, pertahankan kualitasnya!",2026-07-01T04:30:59+00:00
+530,116,8,Santang Honey Mandarins,,2,"Agak kecewa dengan jeruk santang madu kali ini, beberapa buah memar dan rasanya hambar. Kurang sepadan dengan harga yang dibayarkan.",2026-07-01T10:37:15+00:00
+531,188,9,California Yellow Lemons,,2,"Kondisi lemon california kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Kurang sepadan dengan harga yang dibayarkan.",2026-07-02T14:48:42+00:00
+532,142,10,Fresh Organic Key Limes,,3,"Rasa jeruk nipis organik standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Lumayan untuk konsumsi harian.",2026-07-02T21:46:27+00:00
+533,166,5,California Sweet Papaya,,3,"Kualitas pepaya california biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-07-03T06:35:59+00:00
+534,199,12,Jumbo Fresh Blueberries,,3,"Pengiriman agak lama jadi sebagian blueberry jumbo sedikit lembek, untung rasanya masih lumayan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-07-04T01:56:38+00:00
+535,137,14,Sweet Blackberries,,5,"Rasa blackberry luar biasa manis alami, keluarga di rumah suka banget. Bakal jadi toko buah langganan.",2026-07-04T14:16:06+00:00
+536,148,10,Fresh Organic Key Limes,,2,Jeruk nipis organiknya banyak yang belum matang dan terasa asam sekali. Harap lebih selektif memilih buah yang masih fresh.,2026-07-05T01:40:29+00:00
+537,109,18,Washington Red Delicious Apples,,3,"Sebagian apel merah washington segar, sebagian lagi kulitnya agak kusam. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-07-05T07:01:56+00:00
+538,136,19,Golden Sweet Pears,,4,"Lumayan puas dengan pir golden ini, manisnya pas dan tidak mengecewakan. Secara umum oke dan memuaskan.",2026-07-05T07:47:54+00:00
+539,159,16,Sweet Fuji Apples,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan apel fuji masih kurang konsisten. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-07-05T08:14:31+00:00
+540,184,16,Sweet Fuji Apples,,2,Apel fujinya banyak yang belum matang dan terasa asam sekali. Kurang sepadan dengan harga yang dibayarkan.,2026-07-05T09:49:54+00:00
+541,198,24,Sweet Butter Avocado Mentega,,5,Alpukat menteganya manis banget dan masih segar pas sampai. Pasti bakal repeat order lagi.,2026-07-05T16:39:57+00:00
+542,172,11,Lembang Highland Strawberries,,5,Pengiriman super cepat dan stroberi lembang diterima dalam kondisi dingin dan segar. Bakal jadi toko buah langganan.,2026-07-05T21:51:35+00:00
+543,174,9,California Yellow Lemons,,5,Lemon californianya manis banget dan masih segar pas sampai. Pengemasan rapi pakai kardus tebal dan bubble wrap.,2026-07-06T02:11:27+00:00
+544,113,23,Japanese Rock Melon,,4,"Lumayan puas dengan rock melon jepang ini, manisnya pas dan tidak mengecewakan. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-07-06T03:13:46+00:00
+545,115,5,California Sweet Papaya,,5,"Recommended banget! Pepaya californianya renyah, juicy, dan pengemasan sangat rapi. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-07-07T02:07:26+00:00
+546,109,22,Seedless Red Watermelon,,4,"Kualitas semangka merah tanpa biji cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Harga cukup terjangkau untuk kualitas seperti ini.",2026-07-07T02:29:34+00:00
+547,138,4,Honey Pineapple Subang,,5,Pengiriman super cepat dan nanas madu subang diterima dalam kondisi dingin dan segar. Cocok banget buat sarapan sehat setiap hari.,2026-07-07T18:18:38+00:00
+548,143,8,Santang Honey Mandarins,,5,"Kualitas jeruk santang madu benar-benar top, ukuran besar dan matang merata. Worth it banget dengan harganya.",2026-07-07T19:30:57+00:00
+549,109,1,Harumanis Mango,,3,"Kualitas mangga harumanis biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-07-07T22:56:14+00:00
+550,151,4,Honey Pineapple Subang,,1,Pengiriman sangat lambat sampai nanas madu subang rusak semua di dalam dus. Tolong sangat diperhatikan kontrol kualitasnya.,2026-07-08T20:24:21+00:00
+551,102,17,Malang Green Apples,,3,"Tidak buruk tapi juga tidak spesial, apel malang masih bisa dinikmati kalau dibuat jus. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-07-09T05:26:01+00:00
+552,140,5,California Sweet Papaya,,4,"Pepaya californianya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-07-09T07:40:41+00:00
+553,145,19,Golden Sweet Pears,,4,Secara keseluruhan pir golden bagus dan layak banget dibeli lagi. Harga cukup terjangkau untuk kualitas seperti ini.,2026-07-09T11:23:07+00:00
+554,184,10,Fresh Organic Key Limes,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan jeruk nipis organik masih kurang konsisten. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-07-09T15:50:41+00:00
+555,141,24,Sweet Butter Avocado Mentega,,5,"Sudah langganan pesan alpukat mentega, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-07-09T21:11:58+00:00
+556,123,21,Autumn Crisp Seedless Grapes,,5,"Kualitas anggur hijau tanpa biji benar-benar top, ukuran besar dan matang merata. Pasti bakal repeat order lagi.",2026-07-10T03:02:14+00:00
+557,104,23,Japanese Rock Melon,,5,"Harga sepadan dengan kualitas, rock melon jepang manis banget dan cocok untuk jus maupun dimakan langsung. Terima kasih penjual, pertahankan kualitasnya!",2026-07-11T00:05:01+00:00
+558,116,20,Packham Green Pears,,2,Pengemasan kurang tebal sehingga pir packham tergencet dan beberapa bagian mulai berair. Kurang sepadan dengan harga yang dibayarkan.,2026-07-11T07:18:21+00:00
+559,120,5,California Sweet Papaya,,5,"Kualitas pepaya california benar-benar top, ukuran besar dan matang merata. Pasti bakal repeat order lagi.",2026-07-11T12:02:28+00:00
+560,196,20,Packham Green Pears,,5,"Harga sepadan dengan kualitas, pir packham manis banget dan cocok untuk jus maupun dimakan langsung. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-07-12T09:07:23+00:00
+561,135,15,Mixed Berry Breakfast Box,,3,"Rasa paket mix berry standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-07-12T21:31:44+00:00
+562,184,18,Washington Red Delicious Apples,,1,Pengiriman sangat lambat sampai apel merah washington rusak semua di dalam dus. Tolong sangat diperhatikan kontrol kualitasnya.,2026-07-13T01:16:38+00:00
+563,165,13,Fresh Red Raspberries,,5,Raspberry merahnya manis banget dan masih segar pas sampai. Kurir ramah dan pengiriman tepat waktu.,2026-07-13T08:12:56+00:00
+564,137,13,Fresh Red Raspberries,,2,Sayang sekali ada beberapa raspberry merah yang sudah terlalu lembek dan hampir busuk. Harap lebih selektif memilih buah yang masih fresh.,2026-07-13T18:16:12+00:00
+565,163,1,Harumanis Mango,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan mangga harumanis masih kurang konsisten. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-07-14T03:28:31+00:00
+566,134,21,Autumn Crisp Seedless Grapes,,1,"Parah banget, hampir semua anggur hijau tanpa biji memar parah dan baunya sudah asam. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-07-14T04:21:08+00:00
+567,148,20,Packham Green Pears,,4,Pelayanan ramah dan pir packham datang dalam kondisi baik. Next time mau coba pesan varian buah lainnya.,2026-07-14T05:55:09+00:00
+568,200,5,California Sweet Papaya,,5,"Recommended banget! Pepaya californianya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-07-14T13:19:40+00:00
+569,141,18,Washington Red Delicious Apples,,4,"Apel merah washingtonnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Secara umum oke dan memuaskan.",2026-07-14T17:29:32+00:00
+570,153,8,Santang Honey Mandarins,,5,"Mantap jiwa, jeruk santang madu segar semua tanpa ada yang busuk sedikit pun. Terima kasih penjual, pertahankan kualitasnya!",2026-07-15T00:40:44+00:00
+571,127,19,Golden Sweet Pears,,5,"Baru pertama kali order pir golden dan langsung jatuh cinta, rasanya mantap sekali. Cocok banget buat sarapan sehat setiap hari.",2026-07-15T17:02:39+00:00
+572,173,17,Malang Green Apples,,5,"Mantap jiwa, apel malang segar semua tanpa ada yang busuk sedikit pun. Bakal jadi toko buah langganan.",2026-07-16T16:03:18+00:00
+573,187,23,Japanese Rock Melon,,1,"Sangat kecewa, rock melon jepang datang dalam kondisi busuk dan berair, tidak layak makan. Kecewa berat, padahal belinya untuk acara keluarga.",2026-07-16T19:52:01+00:00
+574,176,21,Autumn Crisp Seedless Grapes,,2,Pengemasan kurang tebal sehingga anggur hijau tanpa biji tergencet dan beberapa bagian mulai berair. Agak kapok kalau kualitasnya seperti ini terus.,2026-07-17T12:24:34+00:00
+575,180,22,Seedless Red Watermelon,,5,"Pengiriman super cepat dan semangka merah tanpa biji diterima dalam kondisi dingin dan segar. Terima kasih penjual, pertahankan kualitasnya!",2026-07-18T01:24:41+00:00
+576,151,11,Lembang Highland Strawberries,,5,"Sudah langganan pesan stroberi lembang, selalu fresh, wangi, dan tidak ada yang memar. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-07-18T03:21:05+00:00
+577,128,3,Cavendish Sunpride Banana,,1,"Pelayanan kurang responsif padahal pisang cavendish yang dikirim sudah bonyok dan berjamur. Kecewa berat, padahal belinya untuk acara keluarga.",2026-07-18T05:08:32+00:00
+578,192,20,Packham Green Pears,,5,"Harga sepadan dengan kualitas, pir packham manis banget dan cocok untuk jus maupun dimakan langsung. Cocok banget buat sarapan sehat setiap hari.",2026-07-18T12:16:43+00:00
+579,170,9,California Yellow Lemons,,5,"Sangat puas beli lemon california di sini, kualitasnya premium dan daging buahnya tebal. Cocok banget buat sarapan sehat setiap hari.",2026-07-18T12:28:26+00:00
+580,125,20,Packham Green Pears,,5,Pir packhamnya manis banget dan masih segar pas sampai. Pasti bakal repeat order lagi.,2026-07-18T17:50:10+00:00
+581,188,6,Valencia Sweet Oranges,,1,"Pelayanan kurang responsif padahal jeruk valencia yang dikirim sudah bonyok dan berjamur. Kecewa berat, padahal belinya untuk acara keluarga.",2026-07-19T06:09:40+00:00
+582,136,3,Cavendish Sunpride Banana,,5,Pengiriman super cepat dan pisang cavendish diterima dalam kondisi dingin dan segar. Anak-anak di rumah doyan banget.,2026-07-19T13:14:29+00:00
+583,118,19,Golden Sweet Pears,,2,"Kondisi pir golden kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-07-19T19:39:33+00:00
+584,186,8,Santang Honey Mandarins,,5,"Rasa jeruk santang madu luar biasa manis alami, keluarga di rumah suka banget. Pasti bakal repeat order lagi.",2026-07-20T04:02:48+00:00
+585,123,10,Fresh Organic Key Limes,,4,Pelayanan ramah dan jeruk nipis organik datang dalam kondisi baik. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-07-20T08:26:47+00:00
+586,117,7,Sunkist Navel Oranges,,3,"Tidak buruk tapi juga tidak spesial, jeruk sunkist masih bisa dinikmati kalau dibuat jus. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-07-20T11:16:09+00:00
+587,166,20,Packham Green Pears,,3,"Tidak buruk tapi juga tidak spesial, pir packham masih bisa dinikmati kalau dibuat jus. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-07-20T15:28:21+00:00
+588,103,1,Harumanis Mango,,5,"Rasa mangga harumanis luar biasa manis alami, keluarga di rumah suka banget. Kurir ramah dan pengiriman tepat waktu.",2026-07-21T09:01:01+00:00
+589,172,23,Japanese Rock Melon,,4,"Lumayan puas dengan rock melon jepang ini, manisnya pas dan tidak mengecewakan. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-07-21T10:48:35+00:00
+590,124,18,Washington Red Delicious Apples,,2,Sayang sekali ada beberapa apel merah washington yang sudah terlalu lembek dan hampir busuk. Harap lebih selektif memilih buah yang masih fresh.,2026-07-21T15:08:51+00:00
+591,197,19,Golden Sweet Pears,,3,"Tidak buruk tapi juga tidak spesial, pir golden masih bisa dinikmati kalau dibuat jus. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-07-21T22:53:06+00:00
+592,140,9,California Yellow Lemons,,4,Pelayanan ramah dan lemon california datang dalam kondisi baik. Packaging sudah cukup rapi dan aman.,2026-07-22T09:32:51+00:00
+593,153,2,Red Dragon Fruit,,3,"Tidak buruk tapi juga tidak spesial, buah naga merah masih bisa dinikmati kalau dibuat jus. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-07-23T13:06:52+00:00
+594,165,17,Malang Green Apples,,3,"Apel malang sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-07-23T16:29:54+00:00
+595,153,7,Sunkist Navel Oranges,,4,"Lumayan puas dengan jeruk sunkist ini, manisnya pas dan tidak mengecewakan. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-07-23T20:37:17+00:00
+596,166,10,Fresh Organic Key Limes,,3,"Sebagian jeruk nipis organik segar, sebagian lagi kulitnya agak kusam. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-07-24T13:26:39+00:00
+597,165,4,Honey Pineapple Subang,,4,"Lumayan puas dengan nanas madu subang ini, manisnya pas dan tidak mengecewakan. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-07-25T11:00:03+00:00
+598,172,9,California Yellow Lemons,,5,"Sangat puas beli lemon california di sini, kualitasnya premium dan daging buahnya tebal. Worth it banget dengan harganya.",2026-07-25T11:01:25+00:00
+599,162,12,Jumbo Fresh Blueberries,,5,"Harga sepadan dengan kualitas, blueberry jumbo manis banget dan cocok untuk jus maupun dimakan langsung. Worth it banget dengan harganya.",2026-07-25T20:03:53+00:00
+600,107,3,Cavendish Sunpride Banana,,4,"Rasa pisang cavendish manis segar, pengiriman lumayan cepat sampai rumah. Packaging sudah cukup rapi dan aman.",2026-07-26T01:07:59+00:00
+601,161,3,Cavendish Sunpride Banana,,2,Pisang cavendishnya banyak yang belum matang dan terasa asam sekali. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-07-26T18:06:03+00:00
+602,111,3,Cavendish Sunpride Banana,,5,"Pisang cavendishnya manis banget dan masih segar pas sampai. Terima kasih penjual, pertahankan kualitasnya!",2026-07-27T06:54:10+00:00
+603,199,13,Fresh Red Raspberries,,5,"Rasa raspberry merah luar biasa manis alami, keluarga di rumah suka banget. Terima kasih penjual, pertahankan kualitasnya!",2026-07-27T22:33:46+00:00
+604,142,23,Japanese Rock Melon,,1,"Tidak sesuai harapan sama sekali, rock melon jepang kering, hambar, dan banyak yang rusak. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-07-28T08:57:23+00:00
+605,146,19,Golden Sweet Pears,,4,Secara keseluruhan pir golden bagus dan layak banget dibeli lagi. Next time mau coba pesan varian buah lainnya.,2026-07-28T12:31:49+00:00
+606,179,15,Mixed Berry Breakfast Box,,5,"Harga sepadan dengan kualitas, paket mix berry manis banget dan cocok untuk jus maupun dimakan langsung. Terima kasih penjual, pertahankan kualitasnya!",2026-07-29T02:29:31+00:00
+607,143,23,Japanese Rock Melon,,5,"Sudah langganan pesan rock melon jepang, selalu fresh, wangi, dan tidak ada yang memar. Terima kasih penjual, pertahankan kualitasnya!",2026-07-29T20:34:11+00:00
+608,135,11,Lembang Highland Strawberries,,2,Sayang sekali ada beberapa stroberi lembang yang sudah terlalu lembek dan hampir busuk. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-07-29T21:30:51+00:00
+609,186,15,Mixed Berry Breakfast Box,,2,Sayang sekali ada beberapa paket mix berry yang sudah terlalu lembek dan hampir busuk. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-07-29T22:35:20+00:00
+610,174,3,Cavendish Sunpride Banana,,5,"Baru pertama kali order pisang cavendish dan langsung jatuh cinta, rasanya mantap sekali. Bakal jadi toko buah langganan.",2026-07-30T01:48:39+00:00
+611,161,1,Harumanis Mango,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan mangga harumanis masih kurang konsisten. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-07-30T03:48:50+00:00
+612,197,14,Sweet Blackberries,,5,"Kualitas blackberry benar-benar top, ukuran besar dan matang merata. Kurir ramah dan pengiriman tepat waktu.",2026-07-30T04:22:36+00:00
+613,128,8,Santang Honey Mandarins,,5,"Sudah langganan pesan jeruk santang madu, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-07-30T16:55:38+00:00
+614,110,24,Sweet Butter Avocado Mentega,,2,"Kurang puas, berat alpukat mentega terasa kurang dan tampilannya tidak sesegar di foto. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-07-30T21:57:24+00:00
+615,119,18,Washington Red Delicious Apples,,4,Secara keseluruhan apel merah washington bagus dan layak banget dibeli lagi. Harga cukup terjangkau untuk kualitas seperti ini.,2026-07-31T03:29:41+00:00
+616,151,13,Fresh Red Raspberries,,4,Pelayanan ramah dan raspberry merah datang dalam kondisi baik. Next time mau coba pesan varian buah lainnya.,2026-07-31T13:19:29+00:00
+617,102,22,Seedless Red Watermelon,,2,"Agak kecewa dengan semangka merah tanpa biji kali ini, beberapa buah memar dan rasanya hambar. Kurang sepadan dengan harga yang dibayarkan.",2026-08-01T05:27:12+00:00
+618,147,10,Fresh Organic Key Limes,,1,Pelayanan kurang responsif padahal jeruk nipis organik yang dikirim sudah bonyok dan berjamur. Mohon segera evaluasi pengemasan dan pemilihan stok buah.,2026-08-01T12:16:36+00:00
+619,103,2,Red Dragon Fruit,,5,"Harga sepadan dengan kualitas, buah naga merah manis banget dan cocok untuk jus maupun dimakan langsung. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-08-01T13:08:32+00:00
+620,167,22,Seedless Red Watermelon,,5,"Mantap jiwa, semangka merah tanpa biji segar semua tanpa ada yang busuk sedikit pun. Worth it banget dengan harganya.",2026-08-01T15:27:24+00:00
+621,144,3,Cavendish Sunpride Banana,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan pisang cavendish masih kurang konsisten. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-08-01T22:26:24+00:00
+622,161,8,Santang Honey Mandarins,,4,"Kualitas jeruk santang madu cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-08-02T17:16:15+00:00
+623,195,8,Santang Honey Mandarins,,2,Jeruk santang madunya banyak yang belum matang dan terasa asam sekali. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-08-03T19:05:47+00:00
+624,146,3,Cavendish Sunpride Banana,,4,"Buah pisang cavendish masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Harga cukup terjangkau untuk kualitas seperti ini.",2026-08-03T22:03:14+00:00
+625,103,21,Autumn Crisp Seedless Grapes,,5,Anggur hijau tanpa bijinya manis banget dan masih segar pas sampai. Anak-anak di rumah doyan banget.,2026-08-04T13:11:08+00:00
+626,168,2,Red Dragon Fruit,,4,Buah naga merahnya segar dan rasanya manis enak. Next time mau coba pesan varian buah lainnya.,2026-08-04T14:55:58+00:00
+627,111,7,Sunkist Navel Oranges,,5,"Baru pertama kali order jeruk sunkist dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-08-04T16:57:11+00:00
+628,158,11,Lembang Highland Strawberries,,3,"Kualitas stroberi lembang biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-08-04T23:18:32+00:00
+629,118,22,Seedless Red Watermelon,,3,"Semangka merah tanpa biji sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-08-05T03:45:46+00:00
+630,153,11,Lembang Highland Strawberries,,3,"Kualitas stroberi lembang biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-08-05T04:08:43+00:00
+631,134,16,Sweet Fuji Apples,,5,"Recommended banget! Apel fujinya renyah, juicy, dan pengemasan sangat rapi. Terima kasih penjual, pertahankan kualitasnya!",2026-08-06T00:31:52+00:00
+632,166,19,Golden Sweet Pears,,5,"Baru pertama kali order pir golden dan langsung jatuh cinta, rasanya mantap sekali. Kurir ramah dan pengiriman tepat waktu.",2026-08-06T05:40:11+00:00
+633,112,19,Golden Sweet Pears,,4,Pelayanan ramah dan pir golden datang dalam kondisi baik. Harga cukup terjangkau untuk kualitas seperti ini.,2026-08-06T15:38:47+00:00
+634,164,14,Sweet Blackberries,,2,Pengemasan kurang tebal sehingga blackberry tergencet dan beberapa bagian mulai berair. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-08-06T20:45:38+00:00
+635,187,5,California Sweet Papaya,,2,"Kualitas pepaya california menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-08-07T00:21:30+00:00
+636,173,24,Sweet Butter Avocado Mentega,,3,"Alpukat menteganya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Lumayan untuk konsumsi harian.",2026-08-07T08:42:33+00:00
+637,173,18,Washington Red Delicious Apples,,4,"Lumayan puas dengan apel merah washington ini, manisnya pas dan tidak mengecewakan. Packaging sudah cukup rapi dan aman.",2026-08-07T09:16:12+00:00
+638,172,24,Sweet Butter Avocado Mentega,,4,"Lumayan puas dengan alpukat mentega ini, manisnya pas dan tidak mengecewakan. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-08-08T13:45:35+00:00
+639,183,8,Santang Honey Mandarins,,2,Jeruk santang madunya banyak yang belum matang dan terasa asam sekali. Agak kapok kalau kualitasnya seperti ini terus.,2026-08-09T08:15:13+00:00
+640,123,17,Malang Green Apples,,3,"Rasa apel malang standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-08-10T04:55:30+00:00
+641,119,3,Cavendish Sunpride Banana,,5,Pengiriman super cepat dan pisang cavendish diterima dalam kondisi dingin dan segar. Cocok banget buat sarapan sehat setiap hari.,2026-08-10T15:40:51+00:00
+642,176,1,Harumanis Mango,,5,"Sangat puas beli mangga harumanis di sini, kualitasnya premium dan daging buahnya tebal. Anak-anak di rumah doyan banget.",2026-08-11T08:25:29+00:00
+643,197,21,Autumn Crisp Seedless Grapes,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan anggur hijau tanpa biji masih kurang konsisten. Lumayan untuk konsumsi harian.",2026-08-11T13:02:06+00:00
+644,138,16,Sweet Fuji Apples,,4,"Kualitas apel fuji cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Packaging sudah cukup rapi dan aman.",2026-08-11T20:50:41+00:00
+645,101,24,Sweet Butter Avocado Mentega,,4,"Kualitas alpukat mentega cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-08-12T06:40:32+00:00
+646,195,6,Valencia Sweet Oranges,,2,Pengemasan kurang tebal sehingga jeruk valencia tergencet dan beberapa bagian mulai berair. Kurang sepadan dengan harga yang dibayarkan.,2026-08-12T12:05:04+00:00
+647,110,13,Fresh Red Raspberries,,5,"Baru pertama kali order raspberry merah dan langsung jatuh cinta, rasanya mantap sekali. Cocok banget buat sarapan sehat setiap hari.",2026-08-12T21:42:08+00:00
+648,184,19,Golden Sweet Pears,,5,"Harga sepadan dengan kualitas, pir golden manis banget dan cocok untuk jus maupun dimakan langsung. Cocok banget buat sarapan sehat setiap hari.",2026-08-13T01:09:39+00:00
+649,167,14,Sweet Blackberries,,3,"Kualitas blackberry biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-08-13T12:26:00+00:00
+650,149,12,Jumbo Fresh Blueberries,,5,"Mantap jiwa, blueberry jumbo segar semua tanpa ada yang busuk sedikit pun. Pasti bakal repeat order lagi.",2026-08-14T08:51:40+00:00
+651,131,9,California Yellow Lemons,,4,"Buah lemon california masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-08-14T19:06:33+00:00
+652,108,15,Mixed Berry Breakfast Box,,4,"Lumayan puas dengan paket mix berry ini, manisnya pas dan tidak mengecewakan. Packaging sudah cukup rapi dan aman.",2026-08-15T22:26:21+00:00
+653,151,5,California Sweet Papaya,,2,Pepaya californianya banyak yang belum matang dan terasa asam sekali. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-08-16T02:17:46+00:00
+654,151,18,Washington Red Delicious Apples,,5,"Kualitas apel merah washington benar-benar top, ukuran besar dan matang merata. Bakal jadi toko buah langganan.",2026-08-16T09:55:59+00:00
+655,154,16,Sweet Fuji Apples,,4,"Kualitas apel fuji cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-08-17T09:53:31+00:00
+656,124,1,Harumanis Mango,,1,"Parah banget, hampir semua mangga harumanis memar parah dan baunya sudah asam. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-08-17T14:25:38+00:00
+657,144,15,Mixed Berry Breakfast Box,,4,"Lumayan puas dengan paket mix berry ini, manisnya pas dan tidak mengecewakan. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-08-17T17:23:53+00:00
+658,117,1,Harumanis Mango,,5,"Sangat puas beli mangga harumanis di sini, kualitasnya premium dan daging buahnya tebal. Anak-anak di rumah doyan banget.",2026-08-17T20:42:54+00:00
+659,117,3,Cavendish Sunpride Banana,,2,Pengemasan kurang tebal sehingga pisang cavendish tergencet dan beberapa bagian mulai berair. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-08-18T01:22:50+00:00
+660,177,13,Fresh Red Raspberries,,5,"Harga sepadan dengan kualitas, raspberry merah manis banget dan cocok untuk jus maupun dimakan langsung. Kurir ramah dan pengiriman tepat waktu.",2026-08-19T08:21:27+00:00
+661,156,7,Sunkist Navel Oranges,,3,"Jeruk sunkistnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-08-19T16:16:59+00:00
+662,163,13,Fresh Red Raspberries,,2,Pengemasan kurang tebal sehingga raspberry merah tergencet dan beberapa bagian mulai berair. Harap lebih selektif memilih buah yang masih fresh.,2026-08-20T17:04:35+00:00
+663,118,23,Japanese Rock Melon,,5,Rock melon jepangnya manis banget dan masih segar pas sampai. Cocok banget buat sarapan sehat setiap hari.,2026-08-21T22:03:11+00:00
+664,136,7,Sunkist Navel Oranges,,4,"Kualitas jeruk sunkist cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Packaging sudah cukup rapi dan aman.",2026-08-22T17:28:28+00:00
+665,147,18,Washington Red Delicious Apples,,3,"Kualitas apel merah washington biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-08-23T02:34:59+00:00
+666,157,20,Packham Green Pears,,3,"Pir packham sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-08-23T07:06:26+00:00
+667,174,2,Red Dragon Fruit,,5,Pengiriman super cepat dan buah naga merah diterima dalam kondisi dingin dan segar. Pengemasan rapi pakai kardus tebal dan bubble wrap.,2026-08-23T17:05:16+00:00
+668,174,19,Golden Sweet Pears,,5,"Harga sepadan dengan kualitas, pir golden manis banget dan cocok untuk jus maupun dimakan langsung. Cocok banget buat sarapan sehat setiap hari.",2026-08-23T23:27:46+00:00
+669,177,12,Jumbo Fresh Blueberries,,1,"Menyesal beli blueberry jumbo ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-08-24T12:26:21+00:00
+670,142,5,California Sweet Papaya,,5,"Sangat puas beli pepaya california di sini, kualitasnya premium dan daging buahnya tebal. Cocok banget buat sarapan sehat setiap hari.",2026-08-24T15:57:26+00:00
+671,137,1,Harumanis Mango,,4,"Buah mangga harumanis masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-08-24T23:40:59+00:00
+672,103,23,Japanese Rock Melon,,3,"Sebagian rock melon jepang segar, sebagian lagi kulitnya agak kusam. Lumayan untuk konsumsi harian.",2026-08-25T00:17:01+00:00
+673,103,14,Sweet Blackberries,,5,"Kualitas blackberry benar-benar top, ukuran besar dan matang merata. Anak-anak di rumah doyan banget.",2026-08-25T00:49:10+00:00
+674,124,3,Cavendish Sunpride Banana,,1,"Sangat kecewa, pisang cavendish datang dalam kondisi busuk dan berair, tidak layak makan. Kecewa berat, padahal belinya untuk acara keluarga.",2026-08-25T02:48:39+00:00
+675,103,18,Washington Red Delicious Apples,,4,Apel merah washingtonnya segar dan rasanya manis enak. Secara umum oke dan memuaskan.,2026-08-25T07:13:23+00:00
+676,115,17,Malang Green Apples,,4,"Apel malangnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Packaging sudah cukup rapi dan aman.",2026-08-25T12:40:05+00:00
+677,119,2,Red Dragon Fruit,,5,Buah naga merahnya manis banget dan masih segar pas sampai. Worth it banget dengan harganya.,2026-08-25T13:32:24+00:00
+678,102,23,Japanese Rock Melon,,5,"Harga sepadan dengan kualitas, rock melon jepang manis banget dan cocok untuk jus maupun dimakan langsung. Anak-anak di rumah doyan banget.",2026-08-25T16:32:05+00:00
+679,192,19,Golden Sweet Pears,,2,Pengemasan kurang tebal sehingga pir golden tergencet dan beberapa bagian mulai berair. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-08-25T23:03:53+00:00
+680,142,24,Sweet Butter Avocado Mentega,,3,"Rasa alpukat mentega standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-08-26T11:55:13+00:00
+681,131,7,Sunkist Navel Oranges,,5,"Harga sepadan dengan kualitas, jeruk sunkist manis banget dan cocok untuk jus maupun dimakan langsung. Cocok banget buat sarapan sehat setiap hari.",2026-08-26T15:02:23+00:00
+682,158,24,Sweet Butter Avocado Mentega,,2,Alpukat menteganya banyak yang belum matang dan terasa asam sekali. Kurang sepadan dengan harga yang dibayarkan.,2026-08-27T19:00:29+00:00
+683,111,21,Autumn Crisp Seedless Grapes,,5,Anggur hijau tanpa bijinya manis banget dan masih segar pas sampai. Kurir ramah dan pengiriman tepat waktu.,2026-08-27T20:31:15+00:00
+684,187,17,Malang Green Apples,,1,"Menyesal beli apel malang ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-08-28T08:50:38+00:00
+685,101,23,Japanese Rock Melon,,2,Sayang sekali ada beberapa rock melon jepang yang sudah terlalu lembek dan hampir busuk. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-08-28T19:21:35+00:00
+686,170,11,Lembang Highland Strawberries,,3,"Pengiriman agak lama jadi sebagian stroberi lembang sedikit lembek, untung rasanya masih lumayan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-08-29T20:33:19+00:00
+687,120,18,Washington Red Delicious Apples,,1,"Parah banget, hampir semua apel merah washington memar parah dan baunya sudah asam. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-08-29T23:55:00+00:00
+688,150,10,Fresh Organic Key Limes,,5,"Mantap jiwa, jeruk nipis organik segar semua tanpa ada yang busuk sedikit pun. Worth it banget dengan harganya.",2026-08-30T03:56:28+00:00
+689,177,23,Japanese Rock Melon,,5,"Recommended banget! Rock melon jepangnya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-08-30T05:11:10+00:00
+690,166,4,Honey Pineapple Subang,,5,"Baru pertama kali order nanas madu subang dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-08-30T21:10:32+00:00
+691,181,16,Sweet Fuji Apples,,4,"Buah apel fuji masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Packaging sudah cukup rapi dan aman.",2026-08-31T10:39:56+00:00
+692,131,13,Fresh Red Raspberries,,5,"Recommended banget! Raspberry merahnya renyah, juicy, dan pengemasan sangat rapi. Kurir ramah dan pengiriman tepat waktu.",2026-08-31T11:12:08+00:00
+693,122,22,Seedless Red Watermelon,,5,"Rasa semangka merah tanpa biji luar biasa manis alami, keluarga di rumah suka banget. Bakal jadi toko buah langganan.",2026-08-31T14:35:40+00:00
+694,106,16,Sweet Fuji Apples,,3,"Sebagian apel fuji segar, sebagian lagi kulitnya agak kusam. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-09-01T02:54:53+00:00
+695,196,13,Fresh Red Raspberries,,3,"Raspberry merah sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-09-02T13:03:04+00:00
+696,196,18,Washington Red Delicious Apples,,3,"Apel merah washingtonnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-09-02T16:42:37+00:00
+697,120,1,Harumanis Mango,,5,"Mantap jiwa, mangga harumanis segar semua tanpa ada yang busuk sedikit pun. Kurir ramah dan pengiriman tepat waktu.",2026-09-02T17:08:58+00:00
+698,181,3,Cavendish Sunpride Banana,,4,Secara keseluruhan pisang cavendish bagus dan layak banget dibeli lagi. Packaging sudah cukup rapi dan aman.,2026-09-03T09:50:20+00:00
+699,178,13,Fresh Red Raspberries,,4,Raspberry merahnya segar dan rasanya manis enak. Harga cukup terjangkau untuk kualitas seperti ini.,2026-09-03T16:17:48+00:00
+700,150,12,Jumbo Fresh Blueberries,,3,"Tidak buruk tapi juga tidak spesial, blueberry jumbo masih bisa dinikmati kalau dibuat jus. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-09-04T13:09:49+00:00
+701,142,19,Golden Sweet Pears,,4,Secara keseluruhan pir golden bagus dan layak banget dibeli lagi. Packaging sudah cukup rapi dan aman.,2026-09-04T13:24:22+00:00
+702,155,3,Cavendish Sunpride Banana,,4,Pelayanan ramah dan pisang cavendish datang dalam kondisi baik. Packaging sudah cukup rapi dan aman.,2026-09-04T22:58:07+00:00
+703,179,24,Sweet Butter Avocado Mentega,,3,"Rasa alpukat mentega standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Lumayan untuk konsumsi harian.",2026-09-05T07:14:57+00:00
+704,105,24,Sweet Butter Avocado Mentega,,1,"Menyesal beli alpukat mentega ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-09-05T23:31:26+00:00
+705,162,3,Cavendish Sunpride Banana,,5,"Kualitas pisang cavendish benar-benar top, ukuran besar dan matang merata. Kurir ramah dan pengiriman tepat waktu.",2026-09-06T02:16:47+00:00
+706,123,5,California Sweet Papaya,,5,"Sangat puas beli pepaya california di sini, kualitasnya premium dan daging buahnya tebal. Kurir ramah dan pengiriman tepat waktu.",2026-09-06T04:21:53+00:00
+707,164,4,Honey Pineapple Subang,,4,"Lumayan puas dengan nanas madu subang ini, manisnya pas dan tidak mengecewakan. Next time mau coba pesan varian buah lainnya.",2026-09-06T08:28:08+00:00
+708,108,1,Harumanis Mango,,3,"Kualitas mangga harumanis biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-09-06T12:28:50+00:00
+709,154,9,California Yellow Lemons,,5,"Harga sepadan dengan kualitas, lemon california manis banget dan cocok untuk jus maupun dimakan langsung. Bakal jadi toko buah langganan.",2026-09-06T14:51:41+00:00
+710,123,22,Seedless Red Watermelon,,4,"Kualitas semangka merah tanpa biji cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Next time mau coba pesan varian buah lainnya.",2026-09-08T04:57:18+00:00
+711,146,17,Malang Green Apples,,4,"Buah apel malang masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-09-08T05:10:19+00:00
+712,164,12,Jumbo Fresh Blueberries,,4,Blueberry jumbonya segar dan rasanya manis enak. Packaging sudah cukup rapi dan aman.,2026-09-08T17:46:42+00:00
+713,194,9,California Yellow Lemons,,5,"Kualitas lemon california benar-benar top, ukuran besar dan matang merata. Kurir ramah dan pengiriman tepat waktu.",2026-09-10T00:20:16+00:00
+714,190,11,Lembang Highland Strawberries,,3,"Kualitas stroberi lembang biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Lumayan untuk konsumsi harian.",2026-09-10T04:41:31+00:00
+715,192,24,Sweet Butter Avocado Mentega,,5,"Harga sepadan dengan kualitas, alpukat mentega manis banget dan cocok untuk jus maupun dimakan langsung. Anak-anak di rumah doyan banget.",2026-09-10T07:24:21+00:00
+716,105,19,Golden Sweet Pears,,3,"Pengiriman agak lama jadi sebagian pir golden sedikit lembek, untung rasanya masih lumayan. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-09-10T21:05:55+00:00
+717,166,13,Fresh Red Raspberries,,3,"Rasa raspberry merah standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-09-10T23:30:21+00:00
+718,181,13,Fresh Red Raspberries,,5,"Rasa raspberry merah luar biasa manis alami, keluarga di rumah suka banget. Kurir ramah dan pengiriman tepat waktu.",2026-09-10T23:41:47+00:00
+719,188,23,Japanese Rock Melon,,5,"Recommended banget! Rock melon jepangnya renyah, juicy, dan pengemasan sangat rapi. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-09-11T11:20:52+00:00
+720,123,13,Fresh Red Raspberries,,4,"Lumayan puas dengan raspberry merah ini, manisnya pas dan tidak mengecewakan. Packaging sudah cukup rapi dan aman.",2026-09-11T18:04:43+00:00
+721,176,23,Japanese Rock Melon,,3,"Tidak buruk tapi juga tidak spesial, rock melon jepang masih bisa dinikmati kalau dibuat jus. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-09-11T19:55:04+00:00
+722,158,10,Fresh Organic Key Limes,,5,Jeruk nipis organiknya manis banget dan masih segar pas sampai. Kurir ramah dan pengiriman tepat waktu.,2026-09-11T21:44:13+00:00
+723,104,12,Jumbo Fresh Blueberries,,2,Blueberry jumbonya banyak yang belum matang dan terasa asam sekali. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-09-12T19:46:12+00:00
+724,200,7,Sunkist Navel Oranges,,5,"Rasa jeruk sunkist luar biasa manis alami, keluarga di rumah suka banget. Pasti bakal repeat order lagi.",2026-09-13T05:40:21+00:00
+725,159,10,Fresh Organic Key Limes,,2,"Kurang puas, berat jeruk nipis organik terasa kurang dan tampilannya tidak sesegar di foto. Agak kapok kalau kualitasnya seperti ini terus.",2026-09-13T17:02:44+00:00
+726,111,14,Sweet Blackberries,,5,Pengiriman super cepat dan blackberry diterima dalam kondisi dingin dan segar. Worth it banget dengan harganya.,2026-09-13T22:29:30+00:00
+727,184,12,Jumbo Fresh Blueberries,,3,"Blueberry jumbo sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-09-14T23:46:48+00:00
+728,165,24,Sweet Butter Avocado Mentega,,3,"Kualitas alpukat mentega biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-09-15T13:44:33+00:00
+729,123,23,Japanese Rock Melon,,5,"Recommended banget! Rock melon jepangnya renyah, juicy, dan pengemasan sangat rapi. Kurir ramah dan pengiriman tepat waktu.",2026-09-16T15:22:47+00:00
+730,156,11,Lembang Highland Strawberries,,5,"Mantap jiwa, stroberi lembang segar semua tanpa ada yang busuk sedikit pun. Cocok banget buat sarapan sehat setiap hari.",2026-09-16T17:39:14+00:00
+731,153,17,Malang Green Apples,,1,"Pelayanan kurang responsif padahal apel malang yang dikirim sudah bonyok dan berjamur. Kecewa berat, padahal belinya untuk acara keluarga.",2026-09-17T03:52:27+00:00
+732,177,16,Sweet Fuji Apples,,3,"Kualitas apel fuji biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-09-17T14:56:08+00:00
+733,118,18,Washington Red Delicious Apples,,5,"Mantap jiwa, apel merah washington segar semua tanpa ada yang busuk sedikit pun. Bakal jadi toko buah langganan.",2026-09-18T00:35:21+00:00
+734,162,8,Santang Honey Mandarins,,4,"Jeruk santang madunya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Harga cukup terjangkau untuk kualitas seperti ini.",2026-09-18T09:17:20+00:00
+735,177,11,Lembang Highland Strawberries,,3,"Tidak buruk tapi juga tidak spesial, stroberi lembang masih bisa dinikmati kalau dibuat jus. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-09-18T12:29:47+00:00
+736,135,2,Red Dragon Fruit,,5,Buah naga merahnya manis banget dan masih segar pas sampai. Kurir ramah dan pengiriman tepat waktu.,2026-09-18T15:32:21+00:00
+737,195,20,Packham Green Pears,,5,"Recommended banget! Pir packhamnya renyah, juicy, dan pengemasan sangat rapi. Kurir ramah dan pengiriman tepat waktu.",2026-09-18T18:08:38+00:00
+738,146,16,Sweet Fuji Apples,,2,"Kondisi apel fuji kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-09-18T22:13:25+00:00
+739,190,6,Valencia Sweet Oranges,,5,"Sangat puas beli jeruk valencia di sini, kualitasnya premium dan daging buahnya tebal. Cocok banget buat sarapan sehat setiap hari.",2026-09-19T07:39:05+00:00
+740,199,8,Santang Honey Mandarins,,5,"Harga sepadan dengan kualitas, jeruk santang madu manis banget dan cocok untuk jus maupun dimakan langsung. Pasti bakal repeat order lagi.",2026-09-19T10:33:50+00:00
+741,110,11,Lembang Highland Strawberries,,5,"Recommended banget! Stroberi lembangnya renyah, juicy, dan pengemasan sangat rapi. Worth it banget dengan harganya.",2026-09-19T23:06:48+00:00
+742,127,6,Valencia Sweet Oranges,,4,"Jeruk valencianya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Harga cukup terjangkau untuk kualitas seperti ini.",2026-09-20T01:58:21+00:00
+743,116,17,Malang Green Apples,,4,"Apel malangnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Harga cukup terjangkau untuk kualitas seperti ini.",2026-09-20T05:35:19+00:00
+744,134,4,Honey Pineapple Subang,,4,"Buah nanas madu subang masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Harga cukup terjangkau untuk kualitas seperti ini.",2026-09-20T07:19:33+00:00
+745,133,21,Autumn Crisp Seedless Grapes,,2,"Agak kecewa dengan anggur hijau tanpa biji kali ini, beberapa buah memar dan rasanya hambar. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-09-20T12:03:26+00:00
+746,106,1,Harumanis Mango,,1,"Parah banget, hampir semua mangga harumanis memar parah dan baunya sudah asam. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-09-20T12:45:52+00:00
+747,191,10,Fresh Organic Key Limes,,3,"Pengiriman agak lama jadi sebagian jeruk nipis organik sedikit lembek, untung rasanya masih lumayan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-09-21T00:02:02+00:00
+748,176,8,Santang Honey Mandarins,,2,"Kurang puas, berat jeruk santang madu terasa kurang dan tampilannya tidak sesegar di foto. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-09-21T15:01:06+00:00
+749,169,12,Jumbo Fresh Blueberries,,5,"Mantap jiwa, blueberry jumbo segar semua tanpa ada yang busuk sedikit pun. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-09-21T15:06:20+00:00
+750,122,11,Lembang Highland Strawberries,,3,"Tidak buruk tapi juga tidak spesial, stroberi lembang masih bisa dinikmati kalau dibuat jus. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-09-21T19:20:58+00:00
+751,130,7,Sunkist Navel Oranges,,5,"Baru pertama kali order jeruk sunkist dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-09-22T00:12:59+00:00
+752,136,5,California Sweet Papaya,,3,"Pepaya california sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Lumayan untuk konsumsi harian.",2026-09-22T07:30:57+00:00
+753,193,12,Jumbo Fresh Blueberries,,1,"Tidak sesuai harapan sama sekali, blueberry jumbo kering, hambar, dan banyak yang rusak. Tolong sangat diperhatikan kontrol kualitasnya.",2026-09-22T11:49:27+00:00
+754,153,14,Sweet Blackberries,,3,"Tidak buruk tapi juga tidak spesial, blackberry masih bisa dinikmati kalau dibuat jus. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-09-22T12:50:14+00:00
+755,120,21,Autumn Crisp Seedless Grapes,,2,Sayang sekali ada beberapa anggur hijau tanpa biji yang sudah terlalu lembek dan hampir busuk. Agak kapok kalau kualitasnya seperti ini terus.,2026-09-22T20:55:34+00:00
+756,106,2,Red Dragon Fruit,,4,Buah naga merahnya segar dan rasanya manis enak. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-09-22T22:27:39+00:00
+757,129,12,Jumbo Fresh Blueberries,,3,"Blueberry jumbo sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Lumayan untuk konsumsi harian.",2026-09-23T04:17:08+00:00
+758,141,5,California Sweet Papaya,,4,Pelayanan ramah dan pepaya california datang dalam kondisi baik. Next time mau coba pesan varian buah lainnya.,2026-09-23T07:53:02+00:00
+759,164,9,California Yellow Lemons,,2,Pengemasan kurang tebal sehingga lemon california tergencet dan beberapa bagian mulai berair. Tolong perbaiki pengecekan kualitas sebelum dikirim.,2026-09-23T13:34:00+00:00
+760,183,22,Seedless Red Watermelon,,5,"Sudah langganan pesan semangka merah tanpa biji, selalu fresh, wangi, dan tidak ada yang memar. Pasti bakal repeat order lagi.",2026-09-23T13:53:18+00:00
+761,116,9,California Yellow Lemons,,4,"Kualitas lemon california cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-09-23T19:58:36+00:00
+762,128,22,Seedless Red Watermelon,,4,"Rasa semangka merah tanpa biji manis segar, pengiriman lumayan cepat sampai rumah. Secara umum oke dan memuaskan.",2026-09-23T21:18:47+00:00
+763,133,6,Valencia Sweet Oranges,,3,"Rasa jeruk valencia standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-09-24T10:06:53+00:00
+764,101,12,Jumbo Fresh Blueberries,,5,"Recommended banget! Blueberry jumbonya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-09-24T15:09:53+00:00
+765,179,5,California Sweet Papaya,,5,"Recommended banget! Pepaya californianya renyah, juicy, dan pengemasan sangat rapi. Worth it banget dengan harganya.",2026-09-24T17:55:35+00:00
+766,197,15,Mixed Berry Breakfast Box,,4,"Kualitas paket mix berry cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Harga cukup terjangkau untuk kualitas seperti ini.",2026-09-24T19:34:09+00:00
+767,159,2,Red Dragon Fruit,,5,"Harga sepadan dengan kualitas, buah naga merah manis banget dan cocok untuk jus maupun dimakan langsung. Cocok banget buat sarapan sehat setiap hari.",2026-09-26T01:33:53+00:00
+768,169,23,Japanese Rock Melon,,4,"Buah rock melon jepang masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-09-26T05:18:04+00:00
+769,192,3,Cavendish Sunpride Banana,,3,"Pisang cavendish sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-09-26T18:10:31+00:00
+770,196,17,Malang Green Apples,,5,"Baru pertama kali order apel malang dan langsung jatuh cinta, rasanya mantap sekali. Worth it banget dengan harganya.",2026-09-26T20:51:24+00:00
+771,120,2,Red Dragon Fruit,,1,Pelayanan kurang responsif padahal buah naga merah yang dikirim sudah bonyok dan berjamur. Mohon segera evaluasi pengemasan dan pemilihan stok buah.,2026-09-27T02:01:24+00:00
+772,152,17,Malang Green Apples,,2,"Kurang puas, berat apel malang terasa kurang dan tampilannya tidak sesegar di foto. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-09-27T08:13:27+00:00
+773,117,9,California Yellow Lemons,,5,"Recommended banget! Lemon californianya renyah, juicy, dan pengemasan sangat rapi. Worth it banget dengan harganya.",2026-09-27T08:21:16+00:00
+774,147,17,Malang Green Apples,,5,"Recommended banget! Apel malangnya renyah, juicy, dan pengemasan sangat rapi. Pasti bakal repeat order lagi.",2026-09-27T19:56:00+00:00
+775,101,7,Sunkist Navel Oranges,,5,"Pengiriman super cepat dan jeruk sunkist diterima dalam kondisi dingin dan segar. Terima kasih penjual, pertahankan kualitasnya!",2026-09-27T20:05:39+00:00
+776,150,1,Harumanis Mango,,5,"Mantap jiwa, mangga harumanis segar semua tanpa ada yang busuk sedikit pun. Terima kasih penjual, pertahankan kualitasnya!",2026-09-28T00:55:26+00:00
+777,149,20,Packham Green Pears,,4,"Lumayan puas dengan pir packham ini, manisnya pas dan tidak mengecewakan. Next time mau coba pesan varian buah lainnya.",2026-09-28T16:28:15+00:00
+778,144,16,Sweet Fuji Apples,,2,"Kualitas apel fuji menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-09-29T15:24:32+00:00
+779,106,24,Sweet Butter Avocado Mentega,,5,"Recommended banget! Alpukat menteganya renyah, juicy, dan pengemasan sangat rapi. Anak-anak di rumah doyan banget.",2026-09-30T10:00:56+00:00
+780,108,22,Seedless Red Watermelon,,4,Semangka merah tanpa bijinya segar dan rasanya manis enak. Harga cukup terjangkau untuk kualitas seperti ini.,2026-10-01T06:59:56+00:00
+781,165,6,Valencia Sweet Oranges,,5,"Baru pertama kali order jeruk valencia dan langsung jatuh cinta, rasanya mantap sekali. Worth it banget dengan harganya.",2026-10-01T11:46:05+00:00
+782,198,16,Sweet Fuji Apples,,3,"Kualitas apel fuji biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Lumayan untuk konsumsi harian.",2026-10-01T17:09:58+00:00
+783,118,3,Cavendish Sunpride Banana,,5,"Sudah langganan pesan pisang cavendish, selalu fresh, wangi, dan tidak ada yang memar. Pasti bakal repeat order lagi.",2026-10-01T22:40:52+00:00
+784,184,6,Valencia Sweet Oranges,,4,Secara keseluruhan jeruk valencia bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-10-02T05:29:04+00:00
+785,114,24,Sweet Butter Avocado Mentega,,4,"Kualitas alpukat mentega cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Harga cukup terjangkau untuk kualitas seperti ini.",2026-10-02T08:43:13+00:00
+786,122,24,Sweet Butter Avocado Mentega,,5,"Mantap jiwa, alpukat mentega segar semua tanpa ada yang busuk sedikit pun. Kurir ramah dan pengiriman tepat waktu.",2026-10-02T14:20:06+00:00
+787,119,6,Valencia Sweet Oranges,,3,"Jeruk valencia sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-10-02T15:22:16+00:00
+788,118,8,Santang Honey Mandarins,,4,Jeruk santang madunya segar dan rasanya manis enak. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-10-03T07:37:15+00:00
+789,191,13,Fresh Red Raspberries,,2,"Kondisi raspberry merah kurang segar saat diterima, sepertinya terlalu lama di perjalanan. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-10-04T09:44:30+00:00
+790,127,2,Red Dragon Fruit,,1,"Tidak sesuai harapan sama sekali, buah naga merah kering, hambar, dan banyak yang rusak. Tolong sangat diperhatikan kontrol kualitasnya.",2026-10-05T15:29:53+00:00
+791,135,20,Packham Green Pears,,2,"Kurang puas, berat pir packham terasa kurang dan tampilannya tidak sesegar di foto. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-10-05T23:56:34+00:00
+792,134,17,Malang Green Apples,,3,"Apel malangnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-10-06T01:48:43+00:00
+793,133,8,Santang Honey Mandarins,,1,"Parah banget, hampir semua jeruk santang madu memar parah dan baunya sudah asam. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-10-06T07:30:48+00:00
+794,129,19,Golden Sweet Pears,,5,"Sangat puas beli pir golden di sini, kualitasnya premium dan daging buahnya tebal. Anak-anak di rumah doyan banget.",2026-10-07T02:58:43+00:00
+795,140,4,Honey Pineapple Subang,,3,"Sebagian nanas madu subang segar, sebagian lagi kulitnya agak kusam. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-10-07T04:28:38+00:00
+796,171,6,Valencia Sweet Oranges,,5,"Sangat puas beli jeruk valencia di sini, kualitasnya premium dan daging buahnya tebal. Cocok banget buat sarapan sehat setiap hari.",2026-10-07T20:58:21+00:00
+797,149,4,Honey Pineapple Subang,,4,Secara keseluruhan nanas madu subang bagus dan layak banget dibeli lagi. Next time mau coba pesan varian buah lainnya.,2026-10-07T22:03:56+00:00
+798,143,20,Packham Green Pears,,5,"Sangat puas beli pir packham di sini, kualitasnya premium dan daging buahnya tebal. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-10-08T14:42:42+00:00
+799,101,15,Mixed Berry Breakfast Box,,3,"Paket mix berry sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-10-08T21:00:52+00:00
+800,173,5,California Sweet Papaya,,4,Secara keseluruhan pepaya california bagus dan layak banget dibeli lagi. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-10-08T21:45:52+00:00
+801,131,16,Sweet Fuji Apples,,1,"Pengiriman sangat lambat sampai apel fuji rusak semua di dalam dus. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-10-09T12:38:28+00:00
+802,145,2,Red Dragon Fruit,,3,"Rasa buah naga merah standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-10-09T17:50:18+00:00
+803,185,6,Valencia Sweet Oranges,,3,"Jeruk valencianya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-10-09T19:04:51+00:00
+804,120,14,Sweet Blackberries,,5,"Rasa blackberry luar biasa manis alami, keluarga di rumah suka banget. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-10-10T14:23:06+00:00
+805,189,16,Sweet Fuji Apples,,2,Sayang sekali ada beberapa apel fuji yang sudah terlalu lembek dan hampir busuk. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-10-10T21:54:57+00:00
+806,148,22,Seedless Red Watermelon,,5,"Kualitas semangka merah tanpa biji benar-benar top, ukuran besar dan matang merata. Pasti bakal repeat order lagi.",2026-10-11T09:51:54+00:00
+807,160,1,Harumanis Mango,,4,"Rasa mangga harumanis manis segar, pengiriman lumayan cepat sampai rumah. Harga cukup terjangkau untuk kualitas seperti ini.",2026-10-12T04:47:11+00:00
+808,169,13,Fresh Red Raspberries,,1,"Sangat kecewa, raspberry merah datang dalam kondisi busuk dan berair, tidak layak makan. Kecewa berat, padahal belinya untuk acara keluarga.",2026-10-12T06:08:27+00:00
+809,180,15,Mixed Berry Breakfast Box,,1,"Menyesal beli paket mix berry ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Tolong sangat diperhatikan kontrol kualitasnya.",2026-10-13T05:31:48+00:00
+810,112,16,Sweet Fuji Apples,,1,"Pengiriman sangat lambat sampai apel fuji rusak semua di dalam dus. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-10-14T02:12:53+00:00
+811,163,6,Valencia Sweet Oranges,,3,"Pengiriman agak lama jadi sebagian jeruk valencia sedikit lembek, untung rasanya masih lumayan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-10-14T14:32:04+00:00
+812,166,14,Sweet Blackberries,,3,"Kualitas blackberry biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Lumayan untuk konsumsi harian.",2026-10-14T19:35:52+00:00
+813,153,22,Seedless Red Watermelon,,2,Sayang sekali ada beberapa semangka merah tanpa biji yang sudah terlalu lembek dan hampir busuk. Semoga ke depannya pengemasan bisa lebih aman lagi.,2026-10-15T10:53:15+00:00
+814,122,2,Red Dragon Fruit,,3,"Kualitas buah naga merah biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-10-16T10:26:44+00:00
+815,142,16,Sweet Fuji Apples,,1,"Tidak sesuai harapan sama sekali, apel fuji kering, hambar, dan banyak yang rusak. Kecewa berat, padahal belinya untuk acara keluarga.",2026-10-16T11:33:53+00:00
+816,153,10,Fresh Organic Key Limes,,3,"Pengiriman agak lama jadi sebagian jeruk nipis organik sedikit lembek, untung rasanya masih lumayan. Lumayan untuk konsumsi harian.",2026-10-16T16:29:16+00:00
+817,128,9,California Yellow Lemons,,5,"Recommended banget! Lemon californianya renyah, juicy, dan pengemasan sangat rapi. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-10-16T20:37:27+00:00
+818,120,10,Fresh Organic Key Limes,,3,"Jeruk nipis organiknya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-10-16T21:41:43+00:00
+819,200,15,Mixed Berry Breakfast Box,,2,Sayang sekali ada beberapa paket mix berry yang sudah terlalu lembek dan hampir busuk. Harap lebih selektif memilih buah yang masih fresh.,2026-10-16T22:06:14+00:00
+820,115,8,Santang Honey Mandarins,,5,"Baru pertama kali order jeruk santang madu dan langsung jatuh cinta, rasanya mantap sekali. Cocok banget buat sarapan sehat setiap hari.",2026-10-17T08:42:29+00:00
+821,167,17,Malang Green Apples,,4,Secara keseluruhan apel malang bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-10-18T01:42:26+00:00
+822,199,10,Fresh Organic Key Limes,,5,"Rasa jeruk nipis organik luar biasa manis alami, keluarga di rumah suka banget. Pasti bakal repeat order lagi.",2026-10-18T03:22:24+00:00
+823,149,15,Mixed Berry Breakfast Box,,4,Pelayanan ramah dan paket mix berry datang dalam kondisi baik. Next time mau coba pesan varian buah lainnya.,2026-10-18T10:55:53+00:00
+824,139,19,Golden Sweet Pears,,4,"Buah pir golden masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Next time mau coba pesan varian buah lainnya.",2026-10-19T21:24:30+00:00
+825,101,10,Fresh Organic Key Limes,,1,"Menyesal beli jeruk nipis organik ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-10-19T23:24:09+00:00
+826,135,21,Autumn Crisp Seedless Grapes,,4,"Anggur hijau tanpa bijinya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Secara umum oke dan memuaskan.",2026-10-20T02:14:48+00:00
+827,185,24,Sweet Butter Avocado Mentega,,4,"Rasa alpukat mentega manis segar, pengiriman lumayan cepat sampai rumah. Next time mau coba pesan varian buah lainnya.",2026-10-20T05:23:50+00:00
+828,181,2,Red Dragon Fruit,,5,"Sudah langganan pesan buah naga merah, selalu fresh, wangi, dan tidak ada yang memar. Cocok banget buat sarapan sehat setiap hari.",2026-10-20T08:07:52+00:00
+829,180,17,Malang Green Apples,,3,"Kualitas apel malang biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-10-20T15:08:54+00:00
+830,198,22,Seedless Red Watermelon,,1,"Pengiriman sangat lambat sampai semangka merah tanpa biji rusak semua di dalam dus. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-10-20T21:01:33+00:00
+831,182,2,Red Dragon Fruit,,3,"Buah naga merah sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-10-21T03:13:21+00:00
+832,187,6,Valencia Sweet Oranges,,2,Sayang sekali ada beberapa jeruk valencia yang sudah terlalu lembek dan hampir busuk. Harap lebih selektif memilih buah yang masih fresh.,2026-10-21T15:05:45+00:00
+833,197,16,Sweet Fuji Apples,,1,"Sangat kecewa, apel fuji datang dalam kondisi busuk dan berair, tidak layak makan. Kecewa berat, padahal belinya untuk acara keluarga.",2026-10-21T16:50:18+00:00
+834,187,20,Packham Green Pears,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan pir packham masih kurang konsisten. Lumayan untuk konsumsi harian.",2026-10-22T20:54:35+00:00
+835,118,20,Packham Green Pears,,5,"Sangat puas beli pir packham di sini, kualitasnya premium dan daging buahnya tebal. Bakal jadi toko buah langganan.",2026-10-23T06:20:31+00:00
+836,192,22,Seedless Red Watermelon,,5,"Sudah langganan pesan semangka merah tanpa biji, selalu fresh, wangi, dan tidak ada yang memar. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-10-23T11:57:13+00:00
+837,160,8,Santang Honey Mandarins,,5,"Baru pertama kali order jeruk santang madu dan langsung jatuh cinta, rasanya mantap sekali. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-10-24T01:26:51+00:00
+838,168,22,Seedless Red Watermelon,,3,"Kualitas semangka merah tanpa biji biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-10-24T06:00:56+00:00
+839,132,13,Fresh Red Raspberries,,5,Pengiriman super cepat dan raspberry merah diterima dalam kondisi dingin dan segar. Bakal jadi toko buah langganan.,2026-10-24T11:04:48+00:00
+840,182,6,Valencia Sweet Oranges,,4,Secara keseluruhan jeruk valencia bagus dan layak banget dibeli lagi. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-10-24T17:56:05+00:00
+841,110,22,Seedless Red Watermelon,,4,Secara keseluruhan semangka merah tanpa biji bagus dan layak banget dibeli lagi. Semoga pengiriman berikutnya bisa lebih cepat lagi.,2026-10-24T21:53:42+00:00
+842,174,22,Seedless Red Watermelon,,5,"Baru pertama kali order semangka merah tanpa biji dan langsung jatuh cinta, rasanya mantap sekali. Terima kasih penjual, pertahankan kualitasnya!",2026-10-25T04:30:55+00:00
+843,128,20,Packham Green Pears,,2,Sayang sekali ada beberapa pir packham yang sudah terlalu lembek dan hampir busuk. Kurang sepadan dengan harga yang dibayarkan.,2026-10-25T09:17:55+00:00
+844,104,20,Packham Green Pears,,1,Pengiriman sangat lambat sampai pir packham rusak semua di dalam dus. Mohon segera evaluasi pengemasan dan pemilihan stok buah.,2026-10-25T12:12:02+00:00
+845,189,7,Sunkist Navel Oranges,,4,Pelayanan ramah dan jeruk sunkist datang dalam kondisi baik. Harga cukup terjangkau untuk kualitas seperti ini.,2026-10-25T22:02:08+00:00
+846,103,13,Fresh Red Raspberries,,4,"Lumayan puas dengan raspberry merah ini, manisnya pas dan tidak mengecewakan. Next time mau coba pesan varian buah lainnya.",2026-10-26T00:35:29+00:00
+847,170,2,Red Dragon Fruit,,4,"Lumayan puas dengan buah naga merah ini, manisnya pas dan tidak mengecewakan. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-10-26T06:54:38+00:00
+848,154,3,Cavendish Sunpride Banana,,4,Pisang cavendishnya segar dan rasanya manis enak. Packaging sudah cukup rapi dan aman.,2026-10-27T02:41:00+00:00
+849,161,22,Seedless Red Watermelon,,3,"Tidak buruk tapi juga tidak spesial, semangka merah tanpa biji masih bisa dinikmati kalau dibuat jus. Lumayan untuk konsumsi harian.",2026-10-27T06:54:09+00:00
+850,167,15,Mixed Berry Breakfast Box,,5,"Kualitas paket mix berry benar-benar top, ukuran besar dan matang merata. Pasti bakal repeat order lagi.",2026-10-27T08:09:15+00:00
+851,133,7,Sunkist Navel Oranges,,4,"Jeruk sunkistnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Packaging sudah cukup rapi dan aman.",2026-10-28T12:00:36+00:00
+852,109,13,Fresh Red Raspberries,,1,"Sangat kecewa, raspberry merah datang dalam kondisi busuk dan berair, tidak layak makan. Kecewa berat, padahal belinya untuk acara keluarga.",2026-10-29T05:54:20+00:00
+853,128,19,Golden Sweet Pears,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan pir golden masih kurang konsisten. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-10-29T10:11:35+00:00
+854,159,18,Washington Red Delicious Apples,,5,"Mantap jiwa, apel merah washington segar semua tanpa ada yang busuk sedikit pun. Pasti bakal repeat order lagi.",2026-10-29T19:10:40+00:00
+855,185,8,Santang Honey Mandarins,,1,"Pelayanan kurang responsif padahal jeruk santang madu yang dikirim sudah bonyok dan berjamur. Kecewa berat, padahal belinya untuk acara keluarga.",2026-10-29T20:14:26+00:00
+856,128,21,Autumn Crisp Seedless Grapes,,5,"Mantap jiwa, anggur hijau tanpa biji segar semua tanpa ada yang busuk sedikit pun. Kurir ramah dan pengiriman tepat waktu.",2026-10-30T10:19:46+00:00
+857,118,9,California Yellow Lemons,,5,"Sangat puas beli lemon california di sini, kualitasnya premium dan daging buahnya tebal. Bakal jadi toko buah langganan.",2026-10-30T12:10:02+00:00
+858,149,14,Sweet Blackberries,,4,Pelayanan ramah dan blackberry datang dalam kondisi baik. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-10-30T22:26:00+00:00
+859,182,23,Japanese Rock Melon,,3,"Pengiriman agak lama jadi sebagian rock melon jepang sedikit lembek, untung rasanya masih lumayan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-10-30T23:41:45+00:00
+860,186,4,Honey Pineapple Subang,,4,Secara keseluruhan nanas madu subang bagus dan layak banget dibeli lagi. Next time mau coba pesan varian buah lainnya.,2026-10-30T23:55:44+00:00
+861,145,20,Packham Green Pears,,4,"Rasa pir packham manis segar, pengiriman lumayan cepat sampai rumah. Harga cukup terjangkau untuk kualitas seperti ini.",2026-10-31T10:24:06+00:00
+862,139,16,Sweet Fuji Apples,,3,"Apel fujinya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-10-31T12:37:50+00:00
+863,173,11,Lembang Highland Strawberries,,5,"Harga sepadan dengan kualitas, stroberi lembang manis banget dan cocok untuk jus maupun dimakan langsung. Anak-anak di rumah doyan banget.",2026-10-31T14:00:06+00:00
+864,160,16,Sweet Fuji Apples,,5,Apel fujinya manis banget dan masih segar pas sampai. Cocok banget buat sarapan sehat setiap hari.,2026-10-31T21:33:13+00:00
+865,153,21,Autumn Crisp Seedless Grapes,,3,"Anggur hijau tanpa biji sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-11-01T02:57:46+00:00
+866,131,15,Mixed Berry Breakfast Box,,4,"Rasa paket mix berry manis segar, pengiriman lumayan cepat sampai rumah. Next time mau coba pesan varian buah lainnya.",2026-11-01T08:32:05+00:00
+867,115,3,Cavendish Sunpride Banana,,5,"Kualitas pisang cavendish benar-benar top, ukuran besar dan matang merata. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-11-01T12:43:52+00:00
+868,118,16,Sweet Fuji Apples,,5,"Sudah langganan pesan apel fuji, selalu fresh, wangi, dan tidak ada yang memar. Cocok banget buat sarapan sehat setiap hari.",2026-11-02T07:17:19+00:00
+869,188,16,Sweet Fuji Apples,,5,"Pengiriman super cepat dan apel fuji diterima dalam kondisi dingin dan segar. Terima kasih penjual, pertahankan kualitasnya!",2026-11-02T08:16:15+00:00
+870,198,23,Japanese Rock Melon,,4,"Rock melon jepangnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Secara umum oke dan memuaskan.",2026-11-02T15:51:46+00:00
+871,110,23,Japanese Rock Melon,,5,"Sudah langganan pesan rock melon jepang, selalu fresh, wangi, dan tidak ada yang memar. Kurir ramah dan pengiriman tepat waktu.",2026-11-02T20:00:51+00:00
+872,189,18,Washington Red Delicious Apples,,2,"Kurang puas, berat apel merah washington terasa kurang dan tampilannya tidak sesegar di foto. Agak kapok kalau kualitasnya seperti ini terus.",2026-11-03T01:48:50+00:00
+873,110,16,Sweet Fuji Apples,,1,"Sangat kecewa, apel fuji datang dalam kondisi busuk dan berair, tidak layak makan. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-11-03T09:20:00+00:00
+874,185,3,Cavendish Sunpride Banana,,2,"Kurang puas, berat pisang cavendish terasa kurang dan tampilannya tidak sesegar di foto. Kurang sepadan dengan harga yang dibayarkan.",2026-11-03T23:28:59+00:00
+875,194,13,Fresh Red Raspberries,,5,Pengiriman super cepat dan raspberry merah diterima dalam kondisi dingin dan segar. Kurir ramah dan pengiriman tepat waktu.,2026-11-04T02:57:53+00:00
+876,103,4,Honey Pineapple Subang,,5,"Sudah langganan pesan nanas madu subang, selalu fresh, wangi, dan tidak ada yang memar. Anak-anak di rumah doyan banget.",2026-11-04T12:40:44+00:00
+877,196,1,Harumanis Mango,,3,"Pengiriman agak lama jadi sebagian mangga harumanis sedikit lembek, untung rasanya masih lumayan. Lumayan untuk konsumsi harian.",2026-11-04T15:24:53+00:00
+878,174,10,Fresh Organic Key Limes,,3,"Kualitas jeruk nipis organik biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-11-04T22:27:42+00:00
+879,182,3,Cavendish Sunpride Banana,,2,Sayang sekali ada beberapa pisang cavendish yang sudah terlalu lembek dan hampir busuk. Harap lebih selektif memilih buah yang masih fresh.,2026-11-05T18:14:52+00:00
+880,196,6,Valencia Sweet Oranges,,5,"Sudah langganan pesan jeruk valencia, selalu fresh, wangi, dan tidak ada yang memar. Pasti bakal repeat order lagi.",2026-11-06T19:17:06+00:00
+881,159,11,Lembang Highland Strawberries,,3,"Rasa stroberi lembang standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-11-06T20:08:53+00:00
+882,105,16,Sweet Fuji Apples,,5,"Sudah langganan pesan apel fuji, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-11-06T21:37:33+00:00
+883,106,21,Autumn Crisp Seedless Grapes,,4,Pelayanan ramah dan anggur hijau tanpa biji datang dalam kondisi baik. Harga cukup terjangkau untuk kualitas seperti ini.,2026-11-07T15:11:28+00:00
+884,112,15,Mixed Berry Breakfast Box,,3,"Paket mix berrynya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Lumayan untuk konsumsi harian.",2026-11-08T03:20:06+00:00
+885,130,17,Malang Green Apples,,3,"Sebagian apel malang segar, sebagian lagi kulitnya agak kusam. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-11-08T09:15:18+00:00
+886,124,24,Sweet Butter Avocado Mentega,,5,"Baru pertama kali order alpukat mentega dan langsung jatuh cinta, rasanya mantap sekali. Kurir ramah dan pengiriman tepat waktu.",2026-11-08T14:27:00+00:00
+887,152,8,Santang Honey Mandarins,,4,"Jeruk santang madunya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Secara umum oke dan memuaskan.",2026-11-08T16:04:58+00:00
+888,123,24,Sweet Butter Avocado Mentega,,4,Pelayanan ramah dan alpukat mentega datang dalam kondisi baik. Secara umum oke dan memuaskan.,2026-11-08T18:05:59+00:00
+889,196,3,Cavendish Sunpride Banana,,5,"Sudah langganan pesan pisang cavendish, selalu fresh, wangi, dan tidak ada yang memar. Terima kasih penjual, pertahankan kualitasnya!",2026-11-09T04:37:11+00:00
+890,109,15,Mixed Berry Breakfast Box,,1,Pengiriman sangat lambat sampai paket mix berry rusak semua di dalam dus. Mohon segera evaluasi pengemasan dan pemilihan stok buah.,2026-11-10T00:25:38+00:00
+891,110,4,Honey Pineapple Subang,,3,"Tidak buruk tapi juga tidak spesial, nanas madu subang masih bisa dinikmati kalau dibuat jus. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-11-10T10:47:01+00:00
+892,121,11,Lembang Highland Strawberries,,4,"Rasa stroberi lembang manis segar, pengiriman lumayan cepat sampai rumah. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-11-10T15:03:59+00:00
+893,161,7,Sunkist Navel Oranges,,5,"Mantap jiwa, jeruk sunkist segar semua tanpa ada yang busuk sedikit pun. Worth it banget dengan harganya.",2026-11-10T18:48:26+00:00
+894,179,10,Fresh Organic Key Limes,,2,"Kualitas jeruk nipis organik menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-11-11T16:41:06+00:00
+895,190,24,Sweet Butter Avocado Mentega,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan alpukat mentega masih kurang konsisten. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-11-12T04:57:18+00:00
+896,119,21,Autumn Crisp Seedless Grapes,,5,"Kualitas anggur hijau tanpa biji benar-benar top, ukuran besar dan matang merata. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-11-12T17:36:31+00:00
+897,115,19,Golden Sweet Pears,,3,"Rasa pir golden standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-11-13T08:49:54+00:00
+898,167,19,Golden Sweet Pears,,3,"Tidak buruk tapi juga tidak spesial, pir golden masih bisa dinikmati kalau dibuat jus. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-11-13T11:29:53+00:00
+899,156,8,Santang Honey Mandarins,,1,"Menyesal beli jeruk santang madu ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Pengalaman belanja yang buruk, tidak akan order lagi.",2026-11-14T00:40:21+00:00
+900,188,11,Lembang Highland Strawberries,,5,Stroberi lembangnya manis banget dan masih segar pas sampai. Kurir ramah dan pengiriman tepat waktu.,2026-11-14T00:42:26+00:00
+901,102,20,Packham Green Pears,,3,"Kualitas pir packham biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-11-14T04:19:33+00:00
+902,113,10,Fresh Organic Key Limes,,5,"Sangat puas beli jeruk nipis organik di sini, kualitasnya premium dan daging buahnya tebal. Cocok banget buat sarapan sehat setiap hari.",2026-11-14T10:20:08+00:00
+903,172,8,Santang Honey Mandarins,,4,"Jeruk santang madunya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Harga cukup terjangkau untuk kualitas seperti ini.",2026-11-14T14:40:44+00:00
+904,135,8,Santang Honey Mandarins,,4,"Rasa jeruk santang madu manis segar, pengiriman lumayan cepat sampai rumah. Secara umum oke dan memuaskan.",2026-11-14T16:32:32+00:00
+905,149,16,Sweet Fuji Apples,,5,"Harga sepadan dengan kualitas, apel fuji manis banget dan cocok untuk jus maupun dimakan langsung. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-11-15T02:22:31+00:00
+906,152,5,California Sweet Papaya,,4,Pelayanan ramah dan pepaya california datang dalam kondisi baik. Packaging sudah cukup rapi dan aman.,2026-11-15T02:25:35+00:00
+907,192,5,California Sweet Papaya,,2,"Agak kecewa dengan pepaya california kali ini, beberapa buah memar dan rasanya hambar. Harap lebih selektif memilih buah yang masih fresh.",2026-11-15T02:28:30+00:00
+908,171,1,Harumanis Mango,,3,"Sebagian mangga harumanis segar, sebagian lagi kulitnya agak kusam. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-11-16T03:54:25+00:00
+909,146,20,Packham Green Pears,,4,"Rasa pir packham manis segar, pengiriman lumayan cepat sampai rumah. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-11-16T06:29:52+00:00
+910,124,5,California Sweet Papaya,,1,Pengiriman sangat lambat sampai pepaya california rusak semua di dalam dus. Sangat merugikan pembeli kalau barang rusak tetap dikirim.,2026-11-17T01:54:11+00:00
+911,162,20,Packham Green Pears,,1,"Menyesal beli pir packham ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Mohon segera evaluasi pengemasan dan pemilihan stok buah.",2026-11-17T18:49:36+00:00
+912,160,17,Malang Green Apples,,5,Pengiriman super cepat dan apel malang diterima dalam kondisi dingin dan segar. Cocok banget buat sarapan sehat setiap hari.,2026-11-18T02:54:59+00:00
+913,197,1,Harumanis Mango,,2,Mangga harumanisnya banyak yang belum matang dan terasa asam sekali. Kurang sepadan dengan harga yang dibayarkan.,2026-11-18T17:48:36+00:00
+914,147,22,Seedless Red Watermelon,,1,"Menyesal beli semangka merah tanpa biji ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-11-19T03:31:50+00:00
+915,144,12,Jumbo Fresh Blueberries,,2,"Agak kecewa dengan blueberry jumbo kali ini, beberapa buah memar dan rasanya hambar. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-11-19T16:01:01+00:00
+916,192,4,Honey Pineapple Subang,,5,"Harga sepadan dengan kualitas, nanas madu subang manis banget dan cocok untuk jus maupun dimakan langsung. Cocok banget buat sarapan sehat setiap hari.",2026-11-20T03:17:10+00:00
+917,134,23,Japanese Rock Melon,,5,"Recommended banget! Rock melon jepangnya renyah, juicy, dan pengemasan sangat rapi. Worth it banget dengan harganya.",2026-11-20T03:53:02+00:00
+918,124,22,Seedless Red Watermelon,,3,"Cukup baik untuk harga segini, tapi tingkat kemanisan semangka merah tanpa biji masih kurang konsisten. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-11-20T05:31:11+00:00
+919,185,18,Washington Red Delicious Apples,,5,"Sangat puas beli apel merah washington di sini, kualitasnya premium dan daging buahnya tebal. Cocok banget buat sarapan sehat setiap hari.",2026-11-20T08:18:48+00:00
+920,142,18,Washington Red Delicious Apples,,3,"Apel merah washingtonnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-11-20T09:56:21+00:00
+921,114,13,Fresh Red Raspberries,,5,"Sangat puas beli raspberry merah di sini, kualitasnya premium dan daging buahnya tebal. Cocok banget buat sarapan sehat setiap hari.",2026-11-20T11:34:34+00:00
+922,186,23,Japanese Rock Melon,,5,"Mantap jiwa, rock melon jepang segar semua tanpa ada yang busuk sedikit pun. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-11-20T13:13:52+00:00
+923,179,14,Sweet Blackberries,,3,"Blackberrynya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-11-21T17:32:36+00:00
+924,179,22,Seedless Red Watermelon,,5,"Recommended banget! Semangka merah tanpa bijinya renyah, juicy, dan pengemasan sangat rapi. Anak-anak di rumah doyan banget.",2026-11-21T18:41:53+00:00
+925,160,13,Fresh Red Raspberries,,4,"Raspberry merahnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Secara umum oke dan memuaskan.",2026-11-21T22:52:45+00:00
+926,185,16,Sweet Fuji Apples,,4,Secara keseluruhan apel fuji bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-11-22T08:21:58+00:00
+927,182,18,Washington Red Delicious Apples,,2,Pengemasan kurang tebal sehingga apel merah washington tergencet dan beberapa bagian mulai berair. Agak kapok kalau kualitasnya seperti ini terus.,2026-11-22T14:22:34+00:00
+928,133,22,Seedless Red Watermelon,,2,Semangka merah tanpa bijinya banyak yang belum matang dan terasa asam sekali. Agak kapok kalau kualitasnya seperti ini terus.,2026-11-22T15:51:28+00:00
+929,113,17,Malang Green Apples,,3,"Tidak buruk tapi juga tidak spesial, apel malang masih bisa dinikmati kalau dibuat jus. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-11-22T21:56:55+00:00
+930,110,15,Mixed Berry Breakfast Box,,3,"Paket mix berry sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-11-23T07:47:04+00:00
+931,158,8,Santang Honey Mandarins,,2,"Kualitas jeruk santang madu menurun dibanding order sebelumnya, ukurannya kecil dan kurang manis. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-11-23T08:03:50+00:00
+932,124,20,Packham Green Pears,,5,"Baru pertama kali order pir packham dan langsung jatuh cinta, rasanya mantap sekali. Anak-anak di rumah doyan banget.",2026-11-23T12:56:40+00:00
+933,195,18,Washington Red Delicious Apples,,4,"Lumayan puas dengan apel merah washington ini, manisnya pas dan tidak mengecewakan. Next time mau coba pesan varian buah lainnya.",2026-11-23T18:49:25+00:00
+934,111,13,Fresh Red Raspberries,,5,"Recommended banget! Raspberry merahnya renyah, juicy, dan pengemasan sangat rapi. Worth it banget dengan harganya.",2026-11-24T06:01:24+00:00
+935,109,5,California Sweet Papaya,,4,"Kualitas pepaya california cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-11-24T08:22:29+00:00
+936,199,17,Malang Green Apples,,5,Pengiriman super cepat dan apel malang diterima dalam kondisi dingin dan segar. Kurir ramah dan pengiriman tepat waktu.,2026-11-24T09:21:26+00:00
+937,127,1,Harumanis Mango,,4,"Lumayan puas dengan mangga harumanis ini, manisnya pas dan tidak mengecewakan. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-11-25T02:24:50+00:00
+938,112,7,Sunkist Navel Oranges,,4,"Jeruk sunkistnya enak dan segar, cuma ada satu dua bagian kulit yang agak lecet sedikit. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-11-25T20:35:08+00:00
+939,130,14,Sweet Blackberries,,3,"Rasa blackberry standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-11-26T04:28:18+00:00
+940,144,17,Malang Green Apples,,5,Pengiriman super cepat dan apel malang diterima dalam kondisi dingin dan segar. Pasti bakal repeat order lagi.,2026-11-26T11:49:01+00:00
+941,189,4,Honey Pineapple Subang,,2,"Agak kecewa dengan nanas madu subang kali ini, beberapa buah memar dan rasanya hambar. Harap lebih selektif memilih buah yang masih fresh.",2026-11-26T12:23:17+00:00
+942,143,5,California Sweet Papaya,,5,"Sangat puas beli pepaya california di sini, kualitasnya premium dan daging buahnya tebal. Bakal jadi toko buah langganan.",2026-11-26T16:02:35+00:00
+943,189,19,Golden Sweet Pears,,3,"Sebagian pir golden segar, sebagian lagi kulitnya agak kusam. Lumayan untuk konsumsi harian.",2026-11-27T00:18:55+00:00
+944,138,1,Harumanis Mango,,4,Secara keseluruhan mangga harumanis bagus dan layak banget dibeli lagi. Ada satu buah yang sedikit memar tapi masih sangat layak makan.,2026-11-27T04:01:59+00:00
+945,161,5,California Sweet Papaya,,2,"Agak kecewa dengan pepaya california kali ini, beberapa buah memar dan rasanya hambar. Harap lebih selektif memilih buah yang masih fresh.",2026-11-27T04:10:17+00:00
+946,167,4,Honey Pineapple Subang,,4,Nanas madu subangnya segar dan rasanya manis enak. Next time mau coba pesan varian buah lainnya.,2026-11-27T06:24:14+00:00
+947,188,10,Fresh Organic Key Limes,,5,"Sangat puas beli jeruk nipis organik di sini, kualitasnya premium dan daging buahnya tebal. Bakal jadi toko buah langganan.",2026-11-27T09:47:55+00:00
+948,192,10,Fresh Organic Key Limes,,4,"Kualitas jeruk nipis organik cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Harga cukup terjangkau untuk kualitas seperti ini.",2026-11-27T21:35:23+00:00
+949,149,2,Red Dragon Fruit,,5,"Recommended banget! Buah naga merahnya renyah, juicy, dan pengemasan sangat rapi. Kurir ramah dan pengiriman tepat waktu.",2026-11-27T22:20:23+00:00
+950,123,18,Washington Red Delicious Apples,,1,"Parah banget, hampir semua apel merah washington memar parah dan baunya sudah asam. Tolong sangat diperhatikan kontrol kualitasnya.",2026-11-28T08:42:50+00:00
+951,139,23,Japanese Rock Melon,,5,"Sudah langganan pesan rock melon jepang, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-11-28T14:46:22+00:00
+952,200,10,Fresh Organic Key Limes,,3,"Jeruk nipis organik sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-11-28T15:42:56+00:00
+953,108,10,Fresh Organic Key Limes,,5,"Recommended banget! Jeruk nipis organiknya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-11-28T15:52:15+00:00
+954,150,21,Autumn Crisp Seedless Grapes,,5,"Kualitas anggur hijau tanpa biji benar-benar top, ukuran besar dan matang merata. Bakal jadi toko buah langganan.",2026-11-29T13:38:28+00:00
+955,185,10,Fresh Organic Key Limes,,1,Pelayanan kurang responsif padahal jeruk nipis organik yang dikirim sudah bonyok dan berjamur. Sangat merugikan pembeli kalau barang rusak tetap dikirim.,2026-11-29T17:43:09+00:00
+956,190,4,Honey Pineapple Subang,,5,Pengiriman super cepat dan nanas madu subang diterima dalam kondisi dingin dan segar. Anak-anak di rumah doyan banget.,2026-11-30T19:22:53+00:00
+957,163,4,Honey Pineapple Subang,,1,"Sangat kecewa, nanas madu subang datang dalam kondisi busuk dan berair, tidak layak makan. Sangat merugikan pembeli kalau barang rusak tetap dikirim.",2026-11-30T19:37:33+00:00
+958,168,6,Valencia Sweet Oranges,,3,"Kualitas jeruk valencia biasa saja, ada beberapa yang kurang matang dan perlu diperam dulu. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-11-30T22:56:27+00:00
+959,200,6,Valencia Sweet Oranges,,5,"Recommended banget! Jeruk valencianya renyah, juicy, dan pengemasan sangat rapi. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-12-01T05:22:15+00:00
+960,124,23,Japanese Rock Melon,,2,Rock melon jepangnya banyak yang belum matang dan terasa asam sekali. Kurang sepadan dengan harga yang dibayarkan.,2026-12-01T21:16:36+00:00
+961,157,15,Mixed Berry Breakfast Box,,3,"Sebagian paket mix berry segar, sebagian lagi kulitnya agak kusam. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-12-02T01:46:18+00:00
+962,123,4,Honey Pineapple Subang,,5,"Harga sepadan dengan kualitas, nanas madu subang manis banget dan cocok untuk jus maupun dimakan langsung. Anak-anak di rumah doyan banget.",2026-12-02T03:58:15+00:00
+963,106,22,Seedless Red Watermelon,,2,Pengemasan kurang tebal sehingga semangka merah tanpa biji tergencet dan beberapa bagian mulai berair. Kurang sepadan dengan harga yang dibayarkan.,2026-12-03T05:40:28+00:00
+964,153,6,Valencia Sweet Oranges,,2,"Agak kecewa dengan jeruk valencia kali ini, beberapa buah memar dan rasanya hambar. Tolong perbaiki pengecekan kualitas sebelum dikirim.",2026-12-03T12:08:16+00:00
+965,199,20,Packham Green Pears,,5,"Mantap jiwa, pir packham segar semua tanpa ada yang busuk sedikit pun. Anak-anak di rumah doyan banget.",2026-12-04T00:23:25+00:00
+966,182,22,Seedless Red Watermelon,,3,"Pengiriman agak lama jadi sebagian semangka merah tanpa biji sedikit lembek, untung rasanya masih lumayan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-12-04T04:27:55+00:00
+967,155,24,Sweet Butter Avocado Mentega,,4,"Buah alpukat mentega masih fresh waktu diterima, cocok buat stok camilan sehat di kulkas. Harga cukup terjangkau untuk kualitas seperti ini.",2026-12-04T17:10:54+00:00
+968,182,1,Harumanis Mango,,5,"Sangat puas beli mangga harumanis di sini, kualitasnya premium dan daging buahnya tebal. Worth it banget dengan harganya.",2026-12-04T19:16:49+00:00
+969,148,16,Sweet Fuji Apples,,4,"Kualitas apel fuji cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Secara umum oke dan memuaskan.",2026-12-06T06:37:20+00:00
+970,161,6,Valencia Sweet Oranges,,1,"Menyesal beli jeruk valencia ini, kualitasnya buruk sekali dan langsung dibuang sebagian besar. Kecewa berat, padahal belinya untuk acara keluarga.",2026-12-06T09:39:10+00:00
+971,172,17,Malang Green Apples,,3,"Apel malangnya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Mohon lebih teliti lagi saat memilih buah sebelum dikirim.",2026-12-06T16:49:58+00:00
+972,127,3,Cavendish Sunpride Banana,,3,"Pisang cavendish sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-12-06T23:41:56+00:00
+973,143,2,Red Dragon Fruit,,3,"Rasa buah naga merah standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-12-07T11:40:34+00:00
+974,149,13,Fresh Red Raspberries,,5,"Mantap jiwa, raspberry merah segar semua tanpa ada yang busuk sedikit pun. Worth it banget dengan harganya.",2026-12-07T17:32:04+00:00
+975,118,13,Fresh Red Raspberries,,4,"Rasa raspberry merah manis segar, pengiriman lumayan cepat sampai rumah. Secara umum oke dan memuaskan.",2026-12-08T03:41:01+00:00
+976,109,17,Malang Green Apples,,5,"Sudah langganan pesan apel malang, selalu fresh, wangi, dan tidak ada yang memar. Kurir ramah dan pengiriman tepat waktu.",2026-12-08T08:15:47+00:00
+977,147,19,Golden Sweet Pears,,3,"Rasa pir golden standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-12-08T14:36:54+00:00
+978,118,15,Mixed Berry Breakfast Box,,4,"Rasa paket mix berry manis segar, pengiriman lumayan cepat sampai rumah. Packaging sudah cukup rapi dan aman.",2026-12-09T07:28:36+00:00
+979,107,12,Jumbo Fresh Blueberries,,5,"Harga sepadan dengan kualitas, blueberry jumbo manis banget dan cocok untuk jus maupun dimakan langsung. Anak-anak di rumah doyan banget.",2026-12-10T13:18:55+00:00
+980,198,11,Lembang Highland Strawberries,,5,"Sudah langganan pesan stroberi lembang, selalu fresh, wangi, dan tidak ada yang memar. Bakal jadi toko buah langganan.",2026-12-10T16:53:32+00:00
+981,114,10,Fresh Organic Key Limes,,5,Jeruk nipis organiknya manis banget dan masih segar pas sampai. Anak-anak di rumah doyan banget.,2026-12-10T16:58:05+00:00
+982,184,2,Red Dragon Fruit,,5,"Buah naga merahnya manis banget dan masih segar pas sampai. Terima kasih penjual, pertahankan kualitasnya!",2026-12-11T02:50:57+00:00
+983,101,20,Packham Green Pears,,5,"Mantap jiwa, pir packham segar semua tanpa ada yang busuk sedikit pun. Kurir ramah dan pengiriman tepat waktu.",2026-12-11T03:05:47+00:00
+984,109,4,Honey Pineapple Subang,,4,"Rasa nanas madu subang manis segar, pengiriman lumayan cepat sampai rumah. Ada satu buah yang sedikit memar tapi masih sangat layak makan.",2026-12-11T07:00:16+00:00
+985,181,21,Autumn Crisp Seedless Grapes,,3,"Sebagian anggur hijau tanpa biji segar, sebagian lagi kulitnya agak kusam. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-12-12T02:20:39+00:00
+986,179,1,Harumanis Mango,,5,"Baru pertama kali order mangga harumanis dan langsung jatuh cinta, rasanya mantap sekali. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-12-12T03:18:10+00:00
+987,195,14,Sweet Blackberries,,4,"Kualitas blackberry cukup memuaskan, ukuran sesuai deskripsi dan pengemasan aman. Semoga pengiriman berikutnya bisa lebih cepat lagi.",2026-12-13T01:02:13+00:00
+988,193,14,Sweet Blackberries,,2,"Kurang puas, berat blackberry terasa kurang dan tampilannya tidak sesegar di foto. Semoga ke depannya pengemasan bisa lebih aman lagi.",2026-12-13T06:57:41+00:00
+989,185,5,California Sweet Papaya,,3,"Pengiriman agak lama jadi sebagian pepaya california sedikit lembek, untung rasanya masih lumayan. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-12-13T11:42:24+00:00
+990,151,14,Sweet Blackberries,,3,"Blackberrynya lumayan oke, hanya saja ukuran buahnya agak lebih kecil dari ekspektasi. Semoga kualitas sortirnya bisa ditingkatkan lagi.",2026-12-13T13:10:27+00:00
+991,130,2,Red Dragon Fruit,,5,"Recommended banget! Buah naga merahnya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-12-13T17:22:35+00:00
+992,150,19,Golden Sweet Pears,,3,"Pengiriman agak lama jadi sebagian pir golden sedikit lembek, untung rasanya masih lumayan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-12-14T16:41:25+00:00
+993,168,18,Washington Red Delicious Apples,,5,Apel merah washingtonnya manis banget dan masih segar pas sampai. Pasti bakal repeat order lagi.,2026-12-14T19:32:29+00:00
+994,117,6,Valencia Sweet Oranges,,5,"Rasa jeruk valencia luar biasa manis alami, keluarga di rumah suka banget. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-12-14T23:57:53+00:00
+995,136,22,Seedless Red Watermelon,,5,Pengiriman super cepat dan semangka merah tanpa biji diterima dalam kondisi dingin dan segar. Anak-anak di rumah doyan banget.,2026-12-15T10:37:36+00:00
+996,176,14,Sweet Blackberries,,5,"Mantap jiwa, blackberry segar semua tanpa ada yang busuk sedikit pun. Cocok banget buat sarapan sehat setiap hari.",2026-12-16T08:36:32+00:00
+997,165,18,Washington Red Delicious Apples,,3,"Rasa apel merah washington standar saja, tidak terlalu manis tapi masih cukup segar untuk dimakan. Mungkin lain kali pilih pengiriman instan supaya lebih segar.",2026-12-16T10:23:48+00:00
+998,183,11,Lembang Highland Strawberries,,5,"Recommended banget! Stroberi lembangnya renyah, juicy, dan pengemasan sangat rapi. Pengemasan rapi pakai kardus tebal dan bubble wrap.",2026-12-16T11:32:09+00:00
+999,143,10,Fresh Organic Key Limes,,5,"Recommended banget! Jeruk nipis organiknya renyah, juicy, dan pengemasan sangat rapi. Bakal jadi toko buah langganan.",2026-12-16T15:08:38+00:00
+1000,153,15,Mixed Berry Breakfast Box,,3,"Paket mix berry sampai dengan aman, rasanya cukup oke walau tidak semanis pesanan sebelumnya. Masih bisa dimakan tapi kurang sesuai ekspektasi awal.",2026-12-17T04:13:47+00:00

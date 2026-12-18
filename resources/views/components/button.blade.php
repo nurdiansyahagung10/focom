@@ -6,15 +6,16 @@
 ])
 
 @php
-    $base = 'inline-flex items-center justify-center gap-2 font-semibold transition duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer';
+    $base = 'inline-flex items-center justify-center gap-2 font-semibold transition duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-obsidian focus-visible:ring-offset-2 focus-visible:ring-offset-canvas disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer';
 
     $variants = [
-        'primary' => 'bg-brand-600 text-white hover:bg-brand-800 shadow-xs',
-        'dark' => 'bg-brand-600 text-white hover:bg-brand-800 shadow-xs',
-        'secondary' => 'bg-brand-50 text-brand-800 hover:bg-brand-600 hover:text-white',
-        'outline' => 'border border-line bg-surface text-ink hover:border-obsidian hover:text-obsidian',
+        'primary' => 'bg-obsidian text-[#F5EFE5] hover:bg-brand-700',
+        'dark' => 'bg-obsidian text-[#F5EFE5] hover:bg-brand-700',
+        'light' => 'bg-[#F5EFE5] text-obsidian hover:bg-white',
+        'secondary' => 'bg-canvas-subtle text-ink hover:bg-obsidian hover:text-[#F5EFE5]',
+        'outline' => 'border border-line bg-surface text-ink hover:border-obsidian hover:bg-obsidian hover:text-[#F5EFE5]',
         'ghost' => 'text-ink-muted hover:bg-canvas-subtle hover:text-ink',
-        'danger' => 'bg-danger text-white hover:bg-red-700 shadow-xs',
+        'danger' => 'bg-danger text-white hover:bg-red-700',
     ];
 
     $sizes = [

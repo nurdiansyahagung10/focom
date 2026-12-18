@@ -90,4 +90,64 @@ class SentimentDashboardController extends Controller
             'Content-Type' => 'text/csv; charset=UTF-8',
         ]);
     }
+
+    /**
+     * Export manually annotated reviews (ground-truth labels) for Naive Bayes training & evaluation.
+     */
+    public function exportLabeledCsv(): StreamedResponse
+    {
+        $filename = 'freshmart-labeled-sentiment-dataset-'.now()->format('Ymd').'.csv';
+
+        return response()->streamDownload(function (): void {
+            $handle = fopen('php://output', 'w');
+            if ($handle === false) {
+                return;
+            }
+
+            fputcsv($handle, [
+                'review_id',
+                'product_id',
+                'product_name',
+                'rating',
+                'original_review_text',
+                'annotated_sentiment_label',
+                'annotator_count',
+                'agreement_status',
+                'annotated_at',
+            ]);
+
+            Review::query()
+                ->whereHas('annotations')
+                ->with(['product:id,name', 'annotations'])
+                ->orderBy('id')
+                ->chunk(200, function ($reviews) use ($handle): void {
+                    foreach ($reviews as $review) {
+                        $labels = $review->annotations
+                            ->pluck('sentiment_label')
+                            ->map(fn (SentimentLabel $label): string => $label->value);
+
+                        $counts = $labels->countBy();
+                        $topLabel = $counts->sortDesc()->keys()->first() ?? '';
+                        $agreement = $counts->count() === 1 ? 'unanimous' : 'split';
+                        $latestAnnotatedAt = $review->annotations->max('annotated_at');
+
+                        fputcsv($handle, [
+                            $review->id,
+                            $review->product_id,
+                            $review->product?->name ?? '',
+                            $review->rating,
+                            $review->original_review_text,
+                            $topLabel,
+                            $review->annotations->count(),
+                            $agreement,
+                            $latestAnnotatedAt?->toIso8601String() ?? '',
+                        ]);
+                    }
+                });
+
+            fclose($handle);
+        }, $filename, [
+            'Content-Type' => 'text/csv; charset=UTF-8',
+        ]);
+    }
 }

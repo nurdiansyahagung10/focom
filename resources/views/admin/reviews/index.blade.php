@@ -61,7 +61,7 @@
                         @forelse ($reviews as $review)
                             <tr class="hover:bg-canvas/60">
                                 <td class="px-6 py-4">
-                                    <p class="font-semibold text-ink">{{ $review->product?->name ?? 'Deleted Product' }}</p>
+                                    <p class="font-semibold text-ink">{{ $review->isStoreReview() ? 'Store Review' : ($review->product?->name ?? 'Deleted Product') }}</p>
                                     <p class="text-xs text-ink-muted">{{ $review->user?->name }} &middot; {{ $review->created_at->format('d M Y') }}</p>
                                 </td>
                                 <td class="px-6 py-4">

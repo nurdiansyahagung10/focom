@@ -12,7 +12,7 @@ use Illuminate\Validation\ValidationException;
 
 class CartService
 {
-    private const string SESSION_KEY = 'freshmart_cart';
+    private const SESSION_KEY = 'freshmart_cart';
 
     /**
      * Get normalized cart lines with eager-loaded product + images.
@@ -31,8 +31,8 @@ class CartService
             }
 
             return $cart->items
-                ->filter(fn (CartItem $item): bool => $item->product !== null && $item->product->is_active)
-                ->map(fn (CartItem $item): array => [
+                ->filter(fn(CartItem $item): bool => $item->product !== null && $item->product->is_active)
+                ->map(fn(CartItem $item): array => [
                     'product' => $item->product,
                     'quantity' => $item->quantity,
                     'line_total' => $item->product->price * $item->quantity,
@@ -40,33 +40,33 @@ class CartService
                 ->values();
         }
 
-        /** @var array<int, int> $sessionCart */
         $sessionCart = session(self::SESSION_KEY, []);
 
         if ($sessionCart === []) {
             return collect();
+        } else {
+            $products = Product::query()
+                ->active()
+                ->with(['images', 'category'])
+                ->whereIn('id', array_keys($sessionCart))
+                ->get()
+                ->keyBy('id');
+
+            return collect($sessionCart)
+                ->filter(fn(int $qty, int $productId): bool => $qty > 0 && $products->has($productId))
+                ->map(function (int $qty, int $productId) use ($products): array {
+                    /** @var Product $product */
+                    $product = $products->get($productId);
+
+                    return [
+                        'product' => $product,
+                        'quantity' => $qty,
+                        'line_total' => $product->price * $qty,
+                    ];
+                })
+                ->values();
         }
 
-        $products = Product::query()
-            ->active()
-            ->with(['images', 'category'])
-            ->whereIn('id', array_keys($sessionCart))
-            ->get()
-            ->keyBy('id');
-
-        return collect($sessionCart)
-            ->filter(fn (int $qty, int $productId): bool => $qty > 0 && $products->has($productId))
-            ->map(function (int $qty, int $productId) use ($products): array {
-                /** @var Product $product */
-                $product = $products->get($productId);
-
-                return [
-                    'product' => $product,
-                    'quantity' => $qty,
-                    'line_total' => $product->price * $qty,
-                ];
-            })
-            ->values();
     }
 
     public function count(?User $user = null): int
@@ -97,7 +97,7 @@ class CartService
     {
         $user ??= Auth::user();
 
-        if (! $product->is_active || ! $product->isInStock()) {
+        if (!$product->is_active || !$product->isInStock()) {
             throw ValidationException::withMessages([
                 'quantity' => "{$product->name} is currently out of stock.",
             ]);

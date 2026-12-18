@@ -52,12 +52,15 @@
                             @endif
                             <div class="space-y-1">
                                 <div class="flex flex-wrap items-center gap-2">
-                                    @if ($review->product)
+                                    @if ($review->isStoreReview())
+                                        <span class="text-sm font-semibold text-ink">FreshMart Store Review</span>
+                                        <x-badge variant="brand">Store Review</x-badge>
+                                    @elseif ($review->product)
                                         <a href="{{ route('products.show', $review->product) }}" class="text-sm font-semibold text-ink hover:text-brand-600">
                                             {{ $review->product->name }}
                                         </a>
+                                        <x-badge variant="brand">Verified Purchase</x-badge>
                                     @endif
-                                    <x-badge variant="brand">Verified Purchase</x-badge>
                                     @if ($review->is_edited)
                                         <x-badge variant="neutral">Edited</x-badge>
                                     @endif
@@ -65,7 +68,10 @@
                                 <div class="flex items-center gap-2">
                                     <x-rating-stars :rating="$review->rating" />
                                     <span class="text-xs text-ink-muted">
-                                        {{ $review->created_at->format('d M Y') }} &middot; Order {{ $review->order?->order_number }}
+                                        {{ $review->created_at->format('d M Y') }}
+                                        @if ($review->order)
+                                            &middot; Order {{ $review->order->order_number }}
+                                        @endif
                                     </span>
                                 </div>
                             </div>

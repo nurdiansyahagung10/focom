@@ -110,6 +110,47 @@ class ReviewService
     }
 
     /**
+     * Submit a general store review, preserving original_review_text immutably for ML research.
+     */
+    public function submitStoreReview(User $user, int $rating, string $reviewText): Review
+    {
+        $cleanText = trim($reviewText);
+
+        return Review::query()->create([
+            'user_id' => $user->id,
+            'product_id' => null,
+            'order_id' => null,
+            'source' => 'store_review',
+            'rating' => $rating,
+            'original_review_text' => $cleanText,
+            'review_text' => $cleanText,
+            'is_edited' => false,
+            'is_visible' => true,
+        ]);
+    }
+
+    /**
+     * Compute average rating and total count for visible store reviews.
+     *
+     * @return array{average: float, total: int}
+     */
+    public function storeRatingSummary(): array
+    {
+        $aggregate = Review::query()
+            ->visible()
+            ->storeReviews()
+            ->selectRaw('COUNT(*) as total_count, AVG(rating) as avg_rating')
+            ->first();
+
+        $total = (int) ($aggregate->total_count ?? 0);
+
+        return [
+            'average' => $total > 0 ? round((float) $aggregate->avg_rating, 1) : 0.0,
+            'total' => $total,
+        ];
+    }
+
+    /**
      * Update a review's display text & rating within the edit window without mutating original_review_text.
      *
      * @throws ValidationException

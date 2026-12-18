@@ -5,10 +5,16 @@ namespace App\Http\Controllers\Store;
 use App\Http\Controllers\Controller;
 use App\Models\Category;
 use App\Models\Product;
+use App\Models\Review;
+use App\Services\ReviewService;
 use Illuminate\View\View;
 
 class HomeController extends Controller
 {
+    public function __construct(
+        private readonly ReviewService $reviewService,
+    ) {}
+
     public function index(): View
     {
         $categories = Category::query()
@@ -29,9 +35,19 @@ class HomeController extends Controller
             ->limit(8)
             ->get();
 
+        $storeReviews = Review::query()
+            ->visible()
+            ->storeReviews()
+            ->with('user')
+            ->latest('created_at')
+            ->limit(6)
+            ->get();
+
         return view('store.home', [
             'categories' => $categories,
             'bestSellers' => $bestSellers,
+            'storeReviews' => $storeReviews,
+            'storeRatingSummary' => $this->reviewService->storeRatingSummary(),
         ]);
     }
 

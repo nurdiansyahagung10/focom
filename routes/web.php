@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\CustomerController as AdminCustomerController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\OrderController as AdminOrderController;
 use App\Http\Controllers\Admin\ProductController as AdminProductController;
+use App\Http\Controllers\Admin\ReviewAnnotationController;
 use App\Http\Controllers\Admin\ReviewController as AdminReviewController;
 use App\Http\Controllers\Admin\SentimentDashboardController;
 use App\Http\Controllers\Auth\LoginController;
@@ -55,6 +56,7 @@ Route::middleware('auth')->group(function (): void {
     Route::post('/orders/{order}/cancel', [OrderController::class, 'cancel'])->name('orders.cancel');
 
     Route::get('/reviews', [ReviewController::class, 'index'])->name('reviews.index');
+    Route::post('/store-reviews', [ReviewController::class, 'storeShopReview'])->name('store-reviews.store');
     Route::post('/products/{product:slug}/reviews', [ReviewController::class, 'store'])->name('reviews.store');
     Route::put('/reviews/{review}', [ReviewController::class, 'update'])->name('reviews.update');
 
@@ -94,4 +96,10 @@ Route::prefix('admin')
 
         Route::get('/sentiment', [SentimentDashboardController::class, 'index'])->name('sentiment.index');
         Route::get('/sentiment/export-csv', [SentimentDashboardController::class, 'exportCsv'])->name('sentiment.export');
+        Route::get('/sentiment/export-labeled-csv', [SentimentDashboardController::class, 'exportLabeledCsv'])->name('sentiment.export-labeled');
+        Route::get('/sentiment/annotations', [ReviewAnnotationController::class, 'index'])->name('sentiment.annotations.index');
+        Route::post('/sentiment/annotations/{review}', [ReviewAnnotationController::class, 'store'])->name('sentiment.annotations.store');
+        Route::delete('/sentiment/annotations/{review}', [ReviewAnnotationController::class, 'destroy'])->name('sentiment.annotations.destroy');
+        Route::post('/sentiment/import-csv', [ReviewAnnotationController::class, 'import'])->name('sentiment.import');
+        Route::get('/sentiment/import-template', [ReviewAnnotationController::class, 'downloadImportTemplate'])->name('sentiment.import-template');
     });

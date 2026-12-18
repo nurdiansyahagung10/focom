@@ -8,9 +8,17 @@
                     Structured review storage, manual ground-truth annotation (`review_annotations`), model registry (`sentiment_models`), and prediction storage (`review_sentiments`) are ready for Python FastAPI + Sastrawi + TF-IDF + Multinomial Naive Bayes integration.
                 </p>
             </div>
-            <x-button :href="route('admin.sentiment.export')" size="md">
-                Export Immutable Reviews (CSV)
-            </x-button>
+            <div class="flex flex-wrap items-center gap-2.5">
+                <x-button :href="route('admin.sentiment.annotations.index')" size="md">
+                    Open Annotation Workspace
+                </x-button>
+                <x-button :href="route('admin.sentiment.export-labeled')" variant="outline" size="md">
+                    Export Labeled CSV
+                </x-button>
+                <x-button :href="route('admin.sentiment.export')" variant="ghost" size="md">
+                    Raw CSV
+                </x-button>
+            </div>
         </div>
 
         {{-- Live Dataset & Prediction KPIs --}}

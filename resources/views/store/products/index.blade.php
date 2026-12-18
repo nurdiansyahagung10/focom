@@ -4,12 +4,12 @@
         x-data="{ filtersOpen: {{ $filters['min_price'] !== null || $filters['max_price'] !== null ? 'true' : 'false' }} }"
     >
         {{-- Open Minimalist Header --}}
-        <div class="flex flex-wrap items-end justify-between gap-3">
+        <div class="flex flex-wrap items-end justify-between gap-3 border-b border-line pb-6">
             <div class="space-y-1.5">
-                <span class="inline-flex items-center rounded-full bg-lime-soft px-3 py-1 text-[11px] font-semibold text-brand-800">
+                <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">
                     FreshMart Marketplace
-                </span>
-                <h1 class="font-display text-3xl font-semibold tracking-tight text-ink sm:text-5xl">
+                </p>
+                <h1 class="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
                     {{ $activeCategory ? $activeCategory->name : 'All Fresh Fruits' }}
                 </h1>
                 <p class="hidden sm:block max-w-2xl text-sm leading-relaxed text-ink-muted">
@@ -17,7 +17,7 @@
                 </p>
             </div>
 
-            <span class="hidden sm:inline-flex rounded-full bg-canvas-subtle px-4 py-2 text-xs font-semibold text-ink tabular-nums">
+            <span class="hidden sm:inline-flex rounded-full border border-line bg-surface px-4 py-2 text-xs font-semibold text-ink tabular-nums">
                 {{ $products->total() }} {{ \Illuminate\Support\Str::plural('fruit', $products->total()) }} available
             </span>
         </div>
@@ -91,17 +91,17 @@
         <div class="-mx-4 px-4 sm:mx-0 sm:px-0 flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
             <a
                 href="{{ route('shop.index', array_filter(['search' => $filters['search'], 'sort' => $filters['sort']])) }}"
-                class="shrink-0 rounded-full px-4 py-2 text-xs font-semibold transition {{ $activeCategory === null ? 'bg-brand-600 text-white shadow-xs' : 'bg-surface text-ink-muted border border-white/90 bento-shadow hover:text-ink' }}"
+                class="shrink-0 rounded-full px-4 py-2 text-xs font-semibold transition {{ $activeCategory === null ? 'bg-obsidian text-[#F5EFE5]' : 'bg-surface text-ink-muted border border-line hover:border-obsidian hover:text-ink' }}"
             >
                 All Fruits
             </a>
             @foreach ($categories as $category)
                 <a
                     href="{{ route('shop.index', array_filter(['category' => $category->slug, 'search' => $filters['search'], 'sort' => $filters['sort']])) }}"
-                    class="shrink-0 inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition {{ $activeCategory?->id === $category->id ? 'bg-brand-600 text-white shadow-xs' : 'bg-surface text-ink-muted border border-white/90 bento-shadow hover:text-ink' }}"
+                    class="shrink-0 inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition {{ $activeCategory?->id === $category->id ? 'bg-obsidian text-[#F5EFE5]' : 'bg-surface text-ink-muted border border-line hover:border-obsidian hover:text-ink' }}"
                 >
                     <span>{{ $category->name }}</span>
-                    <span class="{{ $activeCategory?->id === $category->id ? 'text-white/80' : 'text-ink-muted/70' }} tabular-nums">{{ $category->products_count }}</span>
+                    <span class="{{ $activeCategory?->id === $category->id ? 'text-[#EAE0D0]/80' : 'text-ink-muted/70' }} tabular-nums">{{ $category->products_count }}</span>
                 </a>
             @endforeach
         </div>
@@ -194,7 +194,7 @@
                             id="sort-select"
                             name="sort"
                             onchange="this.form.submit()"
-                            class="rounded-full border border-white/90 bg-surface px-3.5 py-2 text-xs font-semibold text-ink bento-shadow focus:border-brand-600 focus:outline-none cursor-pointer"
+                            class="rounded-full border border-line bg-surface px-3.5 py-2 text-xs font-semibold text-ink focus:border-obsidian focus:outline-none cursor-pointer"
                         >
                             <option value="popular" @selected($filters['sort'] === 'popular')>Most Popular</option>
                             <option value="newest" @selected($filters['sort'] === 'newest')>Newest Harvest</option>
@@ -205,7 +205,7 @@
                 </div>
 
                 @if ($products->isNotEmpty())
-                    <div class="grid grid-cols-2 gap-3 sm:gap-5 xl:grid-cols-3">
+                    <div class="grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 sm:gap-y-10 xl:grid-cols-3">
                         @foreach ($products as $product)
                             <x-product-card :product="$product" />
                         @endforeach

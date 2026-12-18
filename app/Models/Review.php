@@ -14,6 +14,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
     'user_id',
     'product_id',
     'order_id',
+    'source',
     'rating',
     'original_review_text',
     'review_text',
@@ -91,9 +92,28 @@ class Review extends Model
         return $query->where('is_visible', true);
     }
 
+    /**
+     * @param  Builder<Review>  $query
+     * @return Builder<Review>
+     */
+    public function scopeStoreReviews(Builder $query): Builder
+    {
+        return $query->whereNull('product_id');
+    }
+
+    public function isStoreReview(): bool
+    {
+        return $this->product_id === null;
+    }
+
     public function canBeEdited(): bool
     {
         return $this->created_at !== null
             && $this->created_at->greaterThanOrEqualTo(now()->subDays(self::EDIT_WINDOW_DAYS));
+    }
+
+    public function isVerifiedPurchase(): bool
+    {
+        return $this->order_id !== null;
     }
 }

@@ -1,0 +1,68 @@
+{
+    "version": "1.0.0",
+    "total_data": 1000,
+    "train_data": 800,
+    "test_data": 200,
+    "accuracy": 1.0,
+    "classification_report": {
+        "negative": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+        },
+        "neutral": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 40.0
+        },
+        "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 120.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 200.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 200.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            40,
+            0,
+            0
+        ],
+        [
+            0,
+            40,
+            0
+        ],
+        [
+            0,
+            0,
+            120
+        ]
+    ],
+    "labels": [
+        "negative",
+        "neutral",
+        "positive"
+    ],
+    "evaluation_performed": true,
+    "sentiment_distribution": {
+        "positive": 600,
+        "neutral": 200,
+        "negative": 200
+    }
+}

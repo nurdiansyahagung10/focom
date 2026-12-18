@@ -11,182 +11,292 @@
     <title>{{ $title }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen flex flex-col bg-canvas text-ink pb-20 md:pb-0">
-    {{-- Floating Modern Pill Header --}}
-    <header x-data="{ mobileMenuOpen: false }" class="sticky top-0 z-40 pt-3 px-4 sm:px-6 lg:px-8">
-        <div class="mx-auto max-w-7xl glass-panel bento-shadow rounded-full border border-white/80 px-4 sm:px-5 h-16 flex items-center justify-between gap-4">
-            <a href="{{ route('home') }}" aria-label="FreshMart Home" class="shrink-0">
-                <x-brand-logo />
-            </a>
+    {{-- Top Matte Charcoal Guarantee Bar --}}
+    <div class="bg-obsidian text-[#EAE0D0]/85 border-b border-obsidian-line">
+        <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-1 text-[11px] font-medium tracking-wide md:justify-between">
+                <span class="inline-flex items-center gap-1.5">
+                    <svg class="h-3.5 w-3.5 text-lime-fresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                    100% Locally Sourced Orchards
+                </span>
+                <span class="hidden sm:inline-flex items-center gap-1.5">
+                    <svg class="h-3.5 w-3.5 text-lime-fresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                    Same-Day Cold Pack Delivery
+                </span>
+                <span class="hidden md:inline-flex items-center gap-1.5">
+                    <svg class="h-3.5 w-3.5 text-lime-fresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                    Plastic-Conscious Packaging
+                </span>
+                <span class="hidden lg:inline-flex items-center gap-1.5">
+                    <svg class="h-3.5 w-3.5 text-lime-fresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6 9 17l-5-5"/></svg>
+                    Verified Buyer Reviews
+                </span>
+            </div>
+        </div>
+    </div>
 
-            {{-- Centered Floating Pill Navigation --}}
-            <nav class="hidden md:flex items-center gap-1 rounded-full bg-canvas-subtle/90 p-1 text-xs font-semibold" aria-label="Main navigation">
-                <a href="{{ route('home') }}" class="rounded-full px-4 py-2 transition {{ request()->routeIs('home') ? 'bg-surface text-brand-800 shadow-xs' : 'text-ink-muted hover:text-ink' }}">
-                    Home
-                </a>
-                <a href="{{ route('shop.index') }}" class="rounded-full px-4 py-2 transition {{ request()->routeIs('shop.*', 'products.*') ? 'bg-surface text-brand-800 shadow-xs' : 'text-ink-muted hover:text-ink' }}">
-                    Shop
-                </a>
-                <a href="{{ route('categories.index') }}" class="rounded-full px-4 py-2 transition {{ request()->routeIs('categories.*') ? 'bg-surface text-brand-800 shadow-xs' : 'text-ink-muted hover:text-ink' }}">
-                    Categories
-                </a>
-                <a href="{{ route('about') }}" class="rounded-full px-4 py-2 transition {{ request()->routeIs('about') ? 'bg-surface text-brand-800 shadow-xs' : 'text-ink-muted hover:text-ink' }}">
-                    About Us
-                </a>
-            </nav>
-
-            {{-- Right Utilities --}}
-            <div class="flex items-center gap-2">
-                {{-- Pill Quick Search (Desktop) --}}
-                <form method="GET" action="{{ route('shop.index') }}" class="hidden xl:flex items-center relative">
-                    <svg class="pointer-events-none absolute left-3.5 h-4 w-4 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                    <input
-                        type="text"
-                        name="search"
-                        value="{{ request('search') }}"
-                        placeholder="Search fresh fruits..."
-                        class="w-48 rounded-full border border-line bg-surface py-2 pl-9 pr-4 text-xs text-ink placeholder:text-ink-muted/75 transition focus:w-56 focus:border-brand-600 focus:outline-none"
-                    >
-                </form>
-
-                {{-- Circular Cart Pill --}}
-                <a href="{{ route('cart.index') }}" class="relative inline-flex h-10 w-10 items-center justify-center rounded-full border border-line/80 bg-surface text-ink transition hover:border-brand-600 hover:text-brand-600" aria-label="Shopping cart">
-                    <svg class="h-4.5 w-4.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                    <span class="absolute -top-1 -right-1 flex h-4.5 min-w-4.5 items-center justify-center rounded-full bg-brand-600 px-1 text-[10px] font-bold text-white tabular-nums">{{ $cartCount ?? 0 }}</span>
-                </a>
-
-                @auth
-                    <div x-data="{ open: false }" class="relative">
-                        <button
-                            type="button"
-                            @click="open = !open"
-                            @click.outside="open = false"
-                            class="inline-flex items-center gap-2 rounded-full border border-line/80 bg-surface py-1 pl-1 pr-3 text-xs font-semibold text-ink transition hover:border-brand-600 cursor-pointer"
-                        >
-                            <span class="flex h-8 w-8 items-center justify-center rounded-full bg-brand-600 text-xs font-bold text-white">
-                                {{ strtoupper(substr(auth()->user()->name, 0, 1)) }}
-                            </span>
-                            <span class="hidden sm:inline max-w-24 truncate">{{ auth()->user()->name }}</span>
-                            <svg class="h-3.5 w-3.5 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
-                        </button>
-
-                        <div
-                            x-cloak
-                            x-show="open"
-                            x-transition
-                            class="absolute right-0 mt-2.5 w-56 rounded-3xl border border-line bg-surface p-2 bento-shadow"
-                        >
-                            <div class="border-b border-line px-3.5 py-2.5">
-                                <p class="truncate text-sm font-semibold text-ink">{{ auth()->user()->name }}</p>
-                                <p class="truncate text-xs text-ink-muted">{{ auth()->user()->email }}</p>
-                            </div>
-                            <div class="mt-1 space-y-0.5">
-                                @if (auth()->user()->isAdmin())
-                                    <a href="{{ route('admin.dashboard') }}" class="flex items-center gap-2 rounded-2xl px-3.5 py-2 text-sm font-semibold text-brand-700 hover:bg-brand-50">
-                                        Admin Dashboard
-                                    </a>
-                                @endif
-                                <a href="{{ route('orders.index') }}" class="flex items-center gap-2 rounded-2xl px-3.5 py-2 text-sm text-ink hover:bg-brand-50">
-                                    My Orders
-                                </a>
-                                <a href="{{ route('reviews.index') }}" class="flex items-center gap-2 rounded-2xl px-3.5 py-2 text-sm text-ink hover:bg-brand-50">
-                                    My Reviews
-                                </a>
-                                <a href="{{ route('profile.edit') }}" class="flex items-center gap-2 rounded-2xl px-3.5 py-2 text-sm text-ink hover:bg-brand-50">
-                                    Profile &amp; Addresses
-                                </a>
-                            </div>
-                            <form method="POST" action="{{ route('logout') }}" class="mt-1 border-t border-line pt-1">
-                                @csrf
-                                <button type="submit" class="flex w-full items-center gap-2 rounded-2xl px-3.5 py-2 text-left text-sm font-medium text-danger hover:bg-red-50 cursor-pointer">
-                                    Sign Out
-                                </button>
-                            </form>
-                        </div>
-                    </div>
-                @else
-                    <a href="{{ route('login') }}" class="hidden sm:inline-flex rounded-full px-3 py-2 text-xs font-semibold text-ink-muted hover:text-brand-700">
-                        Sign In
+    {{-- Clean Editorial Sticky Header --}}
+    <header x-data="{ searchOpen: false }" class="sticky top-0 z-40 border-b border-line/90 bg-canvas/92 backdrop-blur-md">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid h-16 grid-cols-2 items-center gap-4 md:grid-cols-3">
+                {{-- Left Navigation (Desktop) / Brand (Mobile) --}}
+                <div class="flex items-center">
+                    <a href="{{ route('home') }}" aria-label="FreshMart Home" class="shrink-0 md:hidden">
+                        <x-brand-logo />
                     </a>
-                    <x-button :href="route('register')" variant="dark" size="sm">
-                        Join
-                    </x-button>
-                @endauth
+
+                    <nav class="hidden md:flex items-center gap-6 text-[11px] font-semibold uppercase tracking-[0.14em]" aria-label="Main navigation">
+                        <a href="{{ route('home') }}" class="py-1 transition border-b-2 {{ request()->routeIs('home') ? 'border-obsidian text-ink' : 'border-transparent text-ink-muted hover:text-ink' }}">
+                            Home
+                        </a>
+                        <a href="{{ route('shop.index') }}" class="py-1 transition border-b-2 {{ request()->routeIs('shop.*', 'products.*') ? 'border-obsidian text-ink' : 'border-transparent text-ink-muted hover:text-ink' }}">
+                            Shop
+                        </a>
+                        <a href="{{ route('categories.index') }}" class="py-1 transition border-b-2 {{ request()->routeIs('categories.*') ? 'border-obsidian text-ink' : 'border-transparent text-ink-muted hover:text-ink' }}">
+                            Categories
+                        </a>
+                        <a href="{{ route('about') }}" class="py-1 transition border-b-2 {{ request()->routeIs('about') ? 'border-obsidian text-ink' : 'border-transparent text-ink-muted hover:text-ink' }}">
+                            About
+                        </a>
+                    </nav>
+                </div>
+
+                {{-- Centered Clean Wordmark (Desktop) --}}
+                <div class="hidden md:flex items-center justify-center">
+                    <a href="{{ route('home') }}" aria-label="FreshMart Home" class="shrink-0">
+                        <x-brand-logo />
+                    </a>
+                </div>
+
+                {{-- Right Utilities --}}
+                <div class="flex items-center justify-end gap-2">
+                    {{-- Compact Quick Search (Desktop) --}}
+                    <form method="GET" action="{{ route('shop.index') }}" class="hidden xl:flex items-center relative">
+                        <svg class="pointer-events-none absolute left-3 h-3.5 w-3.5 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        <input
+                            type="text"
+                            name="search"
+                            value="{{ request('search') }}"
+                            placeholder="Search fruits..."
+                            class="w-40 rounded-full border border-line bg-surface py-1.5 pl-8.5 pr-3.5 text-xs text-ink placeholder:text-ink-muted/75 transition focus:w-48 focus:border-obsidian focus:outline-none"
+                        >
+                    </form>
+
+                    @auth
+                        <div x-data="{ open: false }" class="relative">
+                            <button
+                                type="button"
+                                @click="open = !open"
+                                @click.outside="open = false"
+                                class="inline-flex h-9 items-center gap-1.5 rounded-full border border-line bg-surface py-1 pl-1 pr-2.5 text-xs font-semibold text-ink transition hover:border-obsidian cursor-pointer"
+                            >
+                                <span class="flex h-7 w-7 items-center justify-center rounded-full bg-obsidian text-[11px] font-bold text-[#F5EFE5]">
+                                    {{ strtoupper(substr(auth()->user()->name, 0, 1)) }}
+                                </span>
+                                <span class="hidden lg:inline max-w-20 truncate">{{ auth()->user()->name }}</span>
+                                <svg class="h-3.5 w-3.5 text-ink-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+                            </button>
+
+                            <div
+                                x-cloak
+                                x-show="open"
+                                x-transition
+                                class="absolute right-0 mt-2 w-56 rounded-2xl border border-line bg-surface p-2 bento-shadow"
+                            >
+                                <div class="border-b border-line px-3 py-2">
+                                    <p class="truncate text-sm font-semibold text-ink">{{ auth()->user()->name }}</p>
+                                    <p class="truncate text-xs text-ink-muted">{{ auth()->user()->email }}</p>
+                                </div>
+                                <div class="mt-1 space-y-0.5">
+                                    @if (auth()->user()->isAdmin())
+                                        <a href="{{ route('admin.dashboard') }}" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-brand-700 hover:bg-canvas-subtle">
+                                            Admin Dashboard
+                                        </a>
+                                    @endif
+                                    <a href="{{ route('orders.index') }}" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm text-ink hover:bg-canvas-subtle">
+                                        My Orders
+                                    </a>
+                                    <a href="{{ route('reviews.index') }}" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm text-ink hover:bg-canvas-subtle">
+                                        My Reviews
+                                    </a>
+                                    <a href="{{ route('profile.edit') }}" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm text-ink hover:bg-canvas-subtle">
+                                        Profile &amp; Addresses
+                                    </a>
+                                </div>
+                                <form method="POST" action="{{ route('logout') }}" class="mt-1 border-t border-line pt-1">
+                                    @csrf
+                                    <button type="submit" class="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-sm font-medium text-danger hover:bg-red-50 cursor-pointer">
+                                        Sign Out
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    @else
+                        <a href="{{ route('login') }}" class="hidden sm:inline-flex rounded-full px-3 py-1.5 text-xs font-semibold text-ink-muted transition hover:text-ink">
+                            Sign In
+                        </a>
+                        <a href="{{ route('register') }}" class="hidden sm:inline-flex rounded-full border border-line bg-surface px-3.5 py-1.5 text-xs font-semibold text-ink transition hover:border-obsidian hover:bg-canvas-subtle">
+                            Join
+                        </a>
+                    @endauth
+
+                    {{-- Signature Matte Charcoal Cart Pill --}}
+                    <a
+                        href="{{ route('cart.index') }}"
+                        data-cart-target="desktop"
+                        class="inline-flex h-9 items-center gap-2 rounded-full bg-obsidian px-3.5 text-xs font-semibold text-[#F5EFE5] transition hover:bg-brand-700"
+                        aria-label="Shopping cart"
+                    >
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                        <span data-cart-count class="tabular-nums">{{ $cartCount ?? 0 }}</span>
+                    </a>
+                </div>
             </div>
         </div>
     </header>
 
-    {{-- Flash Messages --}}
-    @if (session('success') || session('error') || session('info'))
-        <div class="mx-auto w-full max-w-7xl px-4 pt-4 sm:px-6 lg:px-8">
-            @if (session('success'))
-                <x-alert type="success" :message="session('success')" />
-            @endif
-            @if (session('error'))
-                <x-alert type="error" :message="session('error')" />
-            @endif
-            @if (session('info'))
-                <x-alert type="info" :message="session('info')" />
-            @endif
-        </div>
-    @endif
+    {{-- Cozy Floating Toast Stack (Handles Flash + Live Add-to-Cart Toasts) --}}
+    @php
+        $initialToasts = [];
+        if (session('success')) {
+            $initialToasts[] = ['type' => 'success', 'message' => session('success')];
+        }
+        if (session('error')) {
+            $initialToasts[] = ['type' => 'error', 'message' => session('error')];
+        }
+        if (session('info')) {
+            $initialToasts[] = ['type' => 'info', 'message' => session('info')];
+        }
+    @endphp
+    <div
+        x-data="freshmartToasts(@js($initialToasts))"
+        @freshmart:toast.window="push($event.detail)"
+        aria-live="polite"
+        class="pointer-events-none fixed top-20 right-4 left-4 z-50 flex flex-col items-center gap-2.5 sm:top-auto sm:bottom-6 sm:left-auto sm:right-6 sm:items-end"
+    >
+        <template x-for="toast in toasts" :key="toast.id">
+            <div
+                x-show="toast.visible"
+                x-transition:enter="transition ease-out duration-300"
+                x-transition:enter-start="opacity-0 translate-y-3 scale-[0.97]"
+                x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+                x-transition:leave="transition ease-in duration-200"
+                x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+                x-transition:leave-end="opacity-0 translate-y-2 scale-[0.97]"
+                @mouseenter="pause(toast.id)"
+                @mouseleave="resume(toast.id)"
+                :class="toast.type === 'error'
+                    ? 'border-danger/30 bg-[#FBF1EF] text-[#7A2218]'
+                    : 'border-obsidian-line bg-obsidian text-[#F5EFE5]'"
+                class="pointer-events-auto relative w-full max-w-sm overflow-hidden rounded-2xl border px-3.5 py-3 shadow-xl shadow-obsidian/15"
+            >
+                <div class="flex items-center gap-3">
+                    {{-- Thumbnail or Status Icon --}}
+                    <template x-if="toast.image">
+                        <img :src="toast.image" alt="" class="h-10 w-10 shrink-0 rounded-xl border border-white/10 object-cover bg-white">
+                    </template>
+                    <template x-if="!toast.image">
+                        <span
+                            :class="toast.type === 'error' ? 'bg-danger/12 text-danger' : 'bg-white/10 text-lime-fresh'"
+                            class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full"
+                        >
+                            <template x-if="toast.type === 'error'">
+                                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                            </template>
+                            <template x-if="toast.type !== 'error'">
+                                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg>
+                            </template>
+                        </span>
+                    </template>
+
+                    <div class="min-w-0 flex-1">
+                        <p class="text-xs sm:text-[13px] font-medium leading-snug" x-text="toast.message"></p>
+                        <template x-if="toast.actionUrl">
+                            <a
+                                :href="toast.actionUrl"
+                                class="mt-1 inline-flex items-center gap-1 text-[11px] font-semibold text-lime-fresh transition hover:text-white"
+                            >
+                                <span x-text="toast.actionLabel || 'View Cart'"></span>
+                                <span>&rarr;</span>
+                            </a>
+                        </template>
+                    </div>
+
+                    <button
+                        type="button"
+                        @click="dismiss(toast.id)"
+                        class="shrink-0 rounded-full p-1 opacity-55 transition hover:opacity-100 cursor-pointer"
+                        aria-label="Dismiss notification"
+                    >
+                        <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                    </button>
+                </div>
+
+                {{-- Subtle Auto-Dismiss Progress Bar --}}
+                <div
+                    :class="toast.type === 'error' ? 'bg-danger/40' : 'bg-lime-fresh/55'"
+                    class="toast-progress absolute bottom-0 left-0 h-0.5 w-full origin-left"
+                    :style="toast.paused ? 'animation-play-state: paused' : ''"
+                ></div>
+            </div>
+        </template>
+    </div>
 
     {{-- Main Content --}}
     <main class="flex-1">
         {{ $slot }}
     </main>
 
-    {{-- Floating Mobile Bottom Dock (Inspired by Minimalist Mobile App Mockup) --}}
+    {{-- Floating Mobile Bottom Dock --}}
     <nav class="fixed bottom-4 inset-x-4 z-40 md:hidden" aria-label="Mobile quick navigation">
-        <div class="mx-auto max-w-md glass-panel bento-shadow flex items-center justify-around rounded-full border border-white/90 px-3 py-2">
-            <a href="{{ route('home') }}" class="flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('home') ? 'bg-brand-600 text-white' : 'text-ink-muted hover:text-ink' }}" aria-label="Home">
+        <div class="mx-auto max-w-md glass-panel bento-shadow flex items-center justify-around rounded-full border border-line px-3 py-2">
+            <a href="{{ route('home') }}" class="flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('home') ? 'bg-obsidian text-[#F5EFE5]' : 'text-ink-muted hover:text-ink' }}" aria-label="Home">
                 <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
             </a>
-            <a href="{{ route('shop.index') }}" class="flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('shop.*', 'products.*') ? 'bg-brand-600 text-white' : 'text-ink-muted hover:text-ink' }}" aria-label="Shop">
+            <a href="{{ route('shop.index') }}" class="flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('shop.*', 'products.*') ? 'bg-obsidian text-[#F5EFE5]' : 'text-ink-muted hover:text-ink' }}" aria-label="Shop">
                 <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
             </a>
-            <a href="{{ route('cart.index') }}" class="relative flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('cart.*') ? 'bg-brand-600 text-white' : 'text-ink-muted hover:text-ink' }}" aria-label="Cart">
+            <a href="{{ route('cart.index') }}" data-cart-target="mobile" class="relative flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('cart.*') ? 'bg-obsidian text-[#F5EFE5]' : 'text-ink-muted hover:text-ink' }}" aria-label="Cart">
                 <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-                @if (($cartCount ?? 0) > 0)
-                    <span class="absolute top-1 right-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-brand-600 px-1 text-[9px] font-bold text-white">{{ $cartCount }}</span>
-                @endif
+                <span data-cart-count class="{{ ($cartCount ?? 0) > 0 ? 'flex' : 'hidden' }} absolute top-1 right-1 h-4 min-w-4 items-center justify-center rounded-full bg-brand-600 px-1 text-[9px] font-bold text-white">{{ $cartCount ?? 0 }}</span>
             </a>
-            <a href="{{ auth()->check() ? route('orders.index') : route('login') }}" class="flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('orders.*') ? 'bg-brand-600 text-white' : 'text-ink-muted hover:text-ink' }}" aria-label="Orders">
+            <a href="{{ auth()->check() ? route('orders.index') : route('login') }}" class="flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('orders.*') ? 'bg-obsidian text-[#F5EFE5]' : 'text-ink-muted hover:text-ink' }}" aria-label="Orders">
                 <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
             </a>
-            <a href="{{ auth()->check() ? route('profile.edit') : route('login') }}" class="flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('profile.*') ? 'bg-brand-600 text-white' : 'text-ink-muted hover:text-ink' }}" aria-label="Account">
+            <a href="{{ auth()->check() ? route('profile.edit') : route('login') }}" class="flex h-10 w-10 items-center justify-center rounded-full transition {{ request()->routeIs('profile.*') ? 'bg-obsidian text-[#F5EFE5]' : 'text-ink-muted hover:text-ink' }}" aria-label="Account">
                 <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
             </a>
         </div>
     </nav>
 
-    {{-- Modern Bento Rounded Footer --}}
-    <footer class="mt-10 sm:mt-14 px-4 pb-6 sm:px-6 sm:pb-8 lg:px-8">
-        <div class="mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-obsidian text-white px-6 py-10 sm:px-12 sm:py-12">
-            <div class="grid gap-8 md:grid-cols-4">
-                <div class="md:col-span-2 space-y-4">
+    {{-- Editorial Matte Charcoal Footer --}}
+    <footer class="mt-14 bg-obsidian text-[#F5EFE5] border-t border-obsidian-line">
+        <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+            <div class="grid gap-10 md:grid-cols-12">
+                <div class="md:col-span-5 space-y-4">
                     <x-brand-logo variant="light" />
-                    <p class="max-w-md text-sm leading-relaxed text-white/70">
+                    <p class="max-w-sm text-sm leading-relaxed text-[#EAE0D0]/70">
                         Hand-selected fresh fruits harvested from trusted local orchards and delivered straight to your kitchen with cold-chain care and transparent verified reviews.
                     </p>
                 </div>
 
-                <div>
-                    <h3 class="text-xs font-semibold uppercase tracking-wider text-lime-fresh">Explore</h3>
-                    <ul class="mt-4 space-y-2.5 text-sm text-white/75">
-                        <li><a href="{{ route('home') }}" class="hover:text-white">Home</a></li>
-                        <li><a href="{{ route('shop.index') }}" class="hover:text-white">Shop Fruits</a></li>
-                        <li><a href="{{ route('categories.index') }}" class="hover:text-white">Categories</a></li>
-                        <li><a href="{{ route('about') }}" class="hover:text-white">About Us</a></li>
+                <div class="md:col-span-3">
+                    <h3 class="text-[11px] font-semibold uppercase tracking-[0.16em] text-lime-fresh">Explore</h3>
+                    <ul class="mt-4 space-y-2.5 text-sm text-[#EAE0D0]/75">
+                        <li><a href="{{ route('home') }}" class="transition hover:text-white">Home</a></li>
+                        <li><a href="{{ route('shop.index') }}" class="transition hover:text-white">Shop Fruits</a></li>
+                        <li><a href="{{ route('categories.index') }}" class="transition hover:text-white">Categories</a></li>
+                        <li><a href="{{ route('about') }}" class="transition hover:text-white">About Us</a></li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="text-xs font-semibold uppercase tracking-wider text-lime-fresh">Contact</h3>
-                    <ul class="mt-4 space-y-2.5 text-sm text-white/75">
+                <div class="md:col-span-4">
+                    <h3 class="text-[11px] font-semibold uppercase tracking-[0.16em] text-lime-fresh">Contact</h3>
+                    <ul class="mt-4 space-y-2.5 text-sm text-[#EAE0D0]/75">
                         <li>hello@freshmart.test</li>
                         <li>+62 21 5550 1234</li>
                         <li>Jakarta Selatan, Indonesia</li>
@@ -195,9 +305,9 @@
                 </div>
             </div>
 
-            <div class="mt-8 sm:mt-10 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-5 text-xs text-white/55 sm:flex-row">
+            <div class="mt-10 flex flex-col items-center justify-between gap-2 border-t border-obsidian-line pt-6 text-xs text-[#EAE0D0]/55 sm:flex-row">
                 <p>&copy; {{ date('Y') }} FreshMart. All rights reserved.</p>
-                <p>Fresh Quality &middot; Fast Delivery &middot; Trusted Products</p>
+                <p>Fresh Quality &middot; Fast Delivery &middot; Trusted Local Orchards</p>
             </div>
         </div>
     </footer>

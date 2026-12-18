@@ -8,6 +8,7 @@ use App\Http\Requests\Store\AddToCartRequest;
 use App\Http\Requests\Store\UpdateCartItemRequest;
 use App\Models\Product;
 use App\Services\CartService;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\View\View;
 
@@ -31,13 +32,27 @@ class CartController extends Controller
         ]);
     }
 
-    public function store(AddToCartRequest $request): RedirectResponse
+    public function store(AddToCartRequest $request): RedirectResponse|JsonResponse
     {
         $product = Product::query()->findOrFail($request->integer('product_id'));
 
         $this->cartService->add($product, $request->integer('quantity'));
 
-        return back()->with('success', "{$product->name} added to your shopping cart.");
+        $message = "{$product->name} added to your basket.";
+
+        if ($request->expectsJson()) {
+            return response()->json([
+                'message' => $message,
+                'cart_count' => $this->cartService->count(),
+                'cart_url' => route('cart.index'),
+                'product' => [
+                    'name' => $product->name,
+                    'image' => $product->primaryImageUrl(),
+                ],
+            ]);
+        }
+
+        return back()->with('success', $message);
     }
 
     public function update(UpdateCartItemRequest $request, Product $product): RedirectResponse

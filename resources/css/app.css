@@ -7,34 +7,36 @@
 
 @theme {
     --font-sans: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
-    --font-display: 'Playfair Display', Georgia, Cambria, 'Times New Roman', Times, serif;
+    --font-display: 'Plus Jakarta Sans', 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
 
-    /* FreshMart Brand Palette */
-    --color-brand-50: #F2F7F4;
-    --color-brand-100: #DFECE4;
-    --color-brand-200: #C0DACB;
-    --color-brand-500: #2E8055;
-    --color-brand-600: #246B45;
-    --color-brand-700: #1D5838;
-    --color-brand-800: #174B32;
-    --color-brand-900: #113825;
+    /* Warm Cozy Organic Brand Palette */
+    --color-brand-50: #F2ECE2;
+    --color-brand-100: #E6DDD0;
+    --color-brand-200: #D2C5B1;
+    --color-brand-500: #4B6350;
+    --color-brand-600: #2F4536;
+    --color-brand-700: #25382B;
+    --color-brand-800: #1C2A20;
+    --color-brand-900: #141E17;
 
-    --color-lime-fresh: #B8D986;
-    --color-lime-soft: #EBF4DC;
+    --color-lime-fresh: #DED1BC;
+    --color-lime-soft: #EAE0D0;
 
-    /* Minimalist + Modern Bento Surfaces */
-    --color-canvas: #F5F7F3;
-    --color-canvas-subtle: #EAEFE7;
-    --color-surface: #FFFFFF;
-    --color-promo: #181D1A;
-    --color-obsidian: #1B1F1C;
+    /* Cozy Sand & Matte Charcoal Surfaces */
+    --color-canvas: #F5EFE5;
+    --color-canvas-subtle: #EBE1D2;
+    --color-surface: #FFFDF9;
+    --color-promo: #181A18;
+    --color-obsidian: #181A18;
+    --color-obsidian-soft: #222522;
+    --color-obsidian-line: #303430;
 
-    --color-ink: #1F2937;
-    --color-ink-muted: #6B7280;
-    --color-line: #E4E8E1;
+    --color-ink: #1A1917;
+    --color-ink-muted: #686259;
+    --color-line: #DFD5C5;
 
-    --color-danger: #DC2626;
-    --color-success: #16A34A;
+    --color-danger: #C93B2B;
+    --color-success: #2F6F4E;
 }
 
 @layer base {
@@ -56,19 +58,19 @@
 
 @layer utilities {
     .glass-panel {
-        background: rgba(255, 255, 255, 0.84);
+        background: rgba(245, 239, 229, 0.88);
         backdrop-filter: blur(16px);
         -webkit-backdrop-filter: blur(16px);
     }
 
     .glass-dark {
-        background: rgba(24, 29, 26, 0.72);
+        background: rgba(24, 26, 24, 0.78);
         backdrop-filter: blur(16px);
         -webkit-backdrop-filter: blur(16px);
     }
 
     .bento-shadow {
-        box-shadow: 0 12px 32px -12px rgba(23, 75, 50, 0.08), 0 2px 6px -1px rgba(17, 24, 39, 0.04);
+        box-shadow: 0 10px 28px -14px rgba(26, 25, 23, 0.10), 0 1px 3px rgba(26, 25, 23, 0.04);
     }
 
     .no-scrollbar::-webkit-scrollbar {
@@ -78,5 +80,25 @@
     .no-scrollbar {
         -ms-overflow-style: none;
         scrollbar-width: none;
+    }
+
+    @keyframes cart-bump {
+        0% { transform: scale(1); }
+        30% { transform: scale(1.16); }
+        60% { transform: scale(0.95); }
+        100% { transform: scale(1); }
+    }
+
+    .animate-cart-bump {
+        animation: cart-bump 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes toast-shrink {
+        from { transform: scaleX(1); }
+        to { transform: scaleX(0); }
+    }
+
+    .toast-progress {
+        animation: toast-shrink 4s linear forwards;
     }
 }

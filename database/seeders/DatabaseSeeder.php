@@ -87,7 +87,9 @@ class DatabaseSeeder extends Seeder
             CategorySeeder::class,
             ProductSeeder::class,
             OrderSeeder::class,
-            ReviewSeeder::class,
+            // ReviewSeeder::class,
+            ReviewTestSeeder::class,
+            ZmBuahReviewSeeder::class,
         ]);
     }
 }

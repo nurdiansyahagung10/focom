@@ -3,8 +3,8 @@
     'description' => null,
 ])
 
-<div {{ $attributes->merge(['class' => 'flex flex-col items-center justify-center rounded-[1.75rem] border border-dashed border-line bg-canvas-subtle/40 px-6 py-12 text-center']) }}>
-    <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-surface text-brand-600 bento-shadow">
+<div {{ $attributes->merge(['class' => 'flex flex-col items-center justify-center rounded-2xl border border-dashed border-line bg-canvas-subtle/45 px-6 py-12 text-center']) }}>
+    <div class="mb-4 flex h-12 w-12 items-center justify-center rounded-full border border-line bg-surface text-ink">
         {{ $icon ?? '' }}
         @if (! isset($icon))
             <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">

@@ -107,8 +107,10 @@
                 <form
                     method="POST"
                     action="{{ route('cart.store') }}"
+                    data-cart-add
+                    data-product-image="{{ $product->primaryImageUrl() }}"
                     x-data="{ qty: 1, max: {{ max(1, $product->stock) }} }"
-                    class="rounded-[1.75rem] border border-white/90 bg-surface p-5 bento-shadow space-y-4"
+                    class="rounded-3xl border border-line bg-surface p-5 space-y-4"
                 >
                     @csrf
                     <input type="hidden" name="product_id" value="{{ $product->id }}">
@@ -170,127 +172,22 @@
             </div>
         </div>
 
-        {{-- Customer Reviews & Rating Distribution --}}
-        <section id="write-review" class="border-t border-line pt-12 space-y-8">
-            <div class="flex flex-wrap items-end justify-between gap-4">
-                <div>
-                    <p class="text-xs font-semibold uppercase tracking-widest text-brand-600">Verified Buyer Feedback</p>
-                    <h2 class="mt-1 font-display text-3xl font-semibold text-ink">Customer Reviews ({{ $ratingSummary['total'] }})</h2>
-                </div>
-            </div>
-
-            <div class="grid gap-8 lg:grid-cols-12">
-                {{-- Rating Breakdown Summary --}}
-                <div class="lg:col-span-4 space-y-5">
-                    <x-card class="space-y-5">
-                        <div class="flex items-center gap-4">
-                            <p class="font-display text-5xl font-bold text-ink tabular-nums">
-                                {{ $ratingSummary['total'] > 0 ? number_format($ratingSummary['average'], 1) : '—' }}
-                            </p>
-                            <div class="space-y-1">
-                                <x-rating-stars :rating="$ratingSummary['average']" size="md" />
-                                <p class="text-xs text-ink-muted">
-                                    Based on {{ $ratingSummary['total'] }} verified {{ \Illuminate\Support\Str::plural('review', $ratingSummary['total']) }}
-                                </p>
-                            </div>
-                        </div>
-
-                        <div class="space-y-2">
-                            @foreach ($ratingSummary['distribution'] as $star => $stats)
-                                <div class="flex items-center gap-2.5 text-xs">
-                                    <span class="w-8 font-medium text-ink tabular-nums">{{ $star }} &#9733;</span>
-                                    <div class="h-2 flex-1 overflow-hidden rounded-full bg-canvas-subtle">
-                                        <div class="h-full rounded-full bg-obsidian" style="width: {{ $stats['percentage'] }}%"></div>
-                                    </div>
-                                    <span class="w-8 text-right text-ink-muted tabular-nums">{{ $stats['count'] }}</span>
-                                </div>
-                            @endforeach
-                        </div>
-                    </x-card>
-
-                    {{-- Verified Review Submission Form --}}
-                    @if ($eligibleOrder !== null)
-                        <x-card x-data="{ rating: {{ old('rating', 5) }} }" class="space-y-4 bg-canvas-subtle/60">
-                            <div>
-                                <x-badge variant="lime">Verified Buyer</x-badge>
-                                <h3 class="mt-2 text-base font-semibold text-ink">Review Your Purchase</h3>
-                                <p class="text-xs text-ink-muted font-mono">{{ $eligibleOrder->order_number }}</p>
-                            </div>
-
-                            <form method="POST" action="{{ route('reviews.store', $product) }}" class="space-y-4">
-                                @csrf
-                                <input type="hidden" name="order_id" value="{{ $eligibleOrder->id }}">
-
-                                <div class="space-y-1.5">
-                                    <label class="block text-xs font-semibold text-ink">Your Rating</label>
-                                    <div class="flex items-center gap-1.5">
-                                        @for ($star = 1; $star <= 5; $star++)
-                                            <button type="button" @click="rating = {{ $star }}" class="cursor-pointer" aria-label="{{ $star }} stars">
-                                                <svg class="h-7 w-7 transition" :class="rating >= {{ $star }} ? 'text-amber-400 fill-amber-400' : 'text-gray-300 fill-gray-300'" viewBox="0 0 20 20">
-                                                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 0 0 .95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 0 0-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 0 0-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 0 0-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 0 0 .951-.69l1.07-3.292Z" />
-                                                </svg>
-                                            </button>
-                                        @endfor
-                                        <input type="hidden" name="rating" :value="rating">
-                                    </div>
-                                    <x-form.error name="rating" />
-                                </div>
-
-                                <x-form.textarea
-                                    label="Write Your Review"
-                                    name="review_text"
-                                    rows="3"
-                                    placeholder="How was the freshness, sweetness, packaging, and delivery?"
-                                    required
-                                />
-
-                                <x-button type="submit" variant="dark" size="md" class="w-full">
-                                    Submit Review
-                                </x-button>
-                            </form>
-                        </x-card>
-                    @else
-                        <div class="rounded-[1.5rem] bg-canvas-subtle/70 p-5">
-                            <p class="text-xs leading-relaxed text-ink-muted">
-                                Only customers with a delivered order containing <strong class="text-ink">{{ $product->name }}</strong> can submit a review.
-                            </p>
-                        </div>
-                    @endif
+        {{-- Store Reviews Callout (Reviews are centralized as Store Reviews on Home) --}}
+        <section id="write-review" class="border-t border-line pt-12">
+            <div class="flex flex-col gap-6 rounded-3xl border border-line bg-surface p-6 sm:p-8 sm:flex-row sm:items-center sm:justify-between">
+                <div class="max-w-xl space-y-2">
+                    <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted">Store Reviews</p>
+                    <h2 class="font-display text-2xl font-semibold tracking-tight text-ink">
+                        Enjoyed shopping at FreshMart?
+                    </h2>
+                    <p class="text-sm leading-relaxed text-ink-muted">
+                        Read honest customer stories or share your own experience with our fruit freshness, packaging, and delivery on the home page.
+                    </p>
                 </div>
 
-                {{-- Review List --}}
-                <div class="lg:col-span-8 space-y-4">
-                    @forelse ($reviews as $review)
-                        <x-card padding="p-5" class="space-y-3">
-                            <div class="flex flex-wrap items-start justify-between gap-2">
-                                <div class="flex items-center gap-3">
-                                    <span class="flex h-9 w-9 items-center justify-center rounded-full bg-brand-600 text-xs font-bold text-white">
-                                        {{ strtoupper(substr($review->user?->name ?? 'C', 0, 1)) }}
-                                    </span>
-                                    <div>
-                                        <div class="flex flex-wrap items-center gap-2">
-                                            <p class="text-sm font-semibold text-ink">{{ $review->user?->name ?? 'Customer' }}</p>
-                                            <x-badge variant="brand">Verified Purchase</x-badge>
-                                            @if ($review->is_edited)
-                                                <span class="text-[11px] text-ink-muted">(Edited)</span>
-                                            @endif
-                                        </div>
-                                        <p class="text-xs text-ink-muted">{{ $review->created_at->format('d M Y') }}</p>
-                                    </div>
-                                </div>
-                                <x-rating-stars :rating="$review->rating" />
-                            </div>
-                            <p class="text-sm leading-relaxed text-ink">{{ $review->review_text }}</p>
-                        </x-card>
-                    @empty
-                        <x-empty-state
-                            title="No reviews for {{ $product->name }} yet"
-                            description="Be the first verified buyer to share how fresh and tasty this harvest is."
-                        />
-                    @endforelse
-
-                    <div>{{ $reviews->links() }}</div>
-                </div>
+                <x-button :href="route('home').'#store-reviews'" variant="dark" size="md" class="shrink-0">
+                    Write a Store Review &rarr;
+                </x-button>
             </div>
         </section>
 

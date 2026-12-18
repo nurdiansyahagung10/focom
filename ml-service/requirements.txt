@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn[standard]
+pydantic-settings
+scikit-learn
+pandas
+numpy
+Sastrawi
+joblib
+pytest
+httpx
