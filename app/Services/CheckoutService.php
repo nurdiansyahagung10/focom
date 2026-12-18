@@ -6,12 +6,16 @@ use App\Enums\OrderStatus;
 use App\Enums\PaymentMethod;
 use App\Enums\PaymentStatus;
 use App\Enums\ShippingMethod;
+use App\Mail\OrderConfirmationMail;
 use App\Models\Order;
 use App\Models\Product;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
+use Throwable;
 
 class CheckoutService
 {
@@ -41,7 +45,7 @@ class CheckoutService
             ]);
         }
 
-        return DB::transaction(function () use ($user, $cartItems, $shippingAddress, $shippingMethod, $paymentMethod, $notes): Order {
+        $order = DB::transaction(function () use ($user, $cartItems, $shippingAddress, $shippingMethod, $paymentMethod, $notes): Order {
             $productIds = $cartItems->pluck('product.id')->all();
 
             // Lock product rows to prevent concurrent overselling
@@ -140,6 +144,18 @@ class CheckoutService
 
             return $order->load(['items', 'payment']);
         });
+
+        try {
+            Mail::to($user->email)->send(new OrderConfirmationMail($order));
+        } catch (Throwable $exception) {
+            Log::warning('Failed to send order confirmation email.', [
+                'order_id' => $order->id,
+                'email' => $user->email,
+                'reason' => $exception->getMessage(),
+            ]);
+        }
+
+        return $order;
     }
 
     private function generateOrderNumber(): string
